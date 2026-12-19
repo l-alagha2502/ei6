@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="33.75 60.75 243 243" width="243" height="243">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 33.75 60.75 L 276.75 60.75 L 276.75 303.75 L 33.75 303.75 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Board,_Backgammon_(2)" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Board, Backgammon (2)</title>
+    <g id="Board,_Backgammon_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_69">
+        <g id="Graphic_76">
+          <path d="M 38.25 295.14474 L 268.14474 65.25 L 272.25 69.35526 L 272.25 299.25 L 42.355263 299.25 Z" fill="#e1e1e1"/>
+          <path d="M 38.25 295.14474 L 268.14474 65.25 L 272.25 69.35526 L 272.25 299.25 L 42.355263 299.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_75">
+          <rect x="38.25" y="65.25" width="229.89474" height="229.89474" fill="#e1e1e1"/>
+          <rect x="38.25" y="65.25" width="229.89474" height="229.89474" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_74">
+          <rect x="62.88158" y="89.88158" width="180.63158" height="180.63158" fill="#f3f3f3"/>
+          <rect x="62.88158" y="89.88158" width="180.63158" height="180.63158" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_73">
+          <rect x="62.88158" y="171.98684" width="180.63158" height="16.421053" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_72">
+          <path d="M 62.88158 258.19737 L 62.88158 270.51316 L 243.51316 270.51316 L 243.51316 258.19737 L 243.51316 258.19737 L 225.45 217.14474 L 207.38684 258.19737 M 135.13421 258.19737 L 117.07105 217.14474 L 99.0079 258.19737 L 80.94474 217.14474 L 62.88158 258.19737 M 135.13421 258.19737 L 135.13421 258.19737 M 171.26053 258.19737 L 153.19737 217.14474 L 135.13421 258.19737 M 207.38684 258.19737 L 189.32368 217.14474 L 171.26053 258.19737" fill="#ccc"/>
+          <path d="M 62.88158 258.19737 L 62.88158 270.51316 L 243.51316 270.51316 L 243.51316 258.19737 L 243.51316 258.19737 L 225.45 217.14474 L 207.38684 258.19737 M 135.13421 258.19737 L 117.07105 217.14474 L 99.0079 258.19737 L 80.94474 217.14474 L 62.88158 258.19737 M 135.13421 258.19737 L 135.13421 258.19737 M 171.26053 258.19737 L 153.19737 217.14474 L 135.13421 258.19737 M 207.38684 258.19737 L 189.32368 217.14474 L 171.26053 258.19737" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_71">
+          <path d="M 62.88158 102.19737 L 80.94474 143.25 L 99.0079 102.19737 L 117.07105 143.25 L 135.13421 102.19737 L 135.13421 102.19737 L 153.19737 143.25 L 171.26053 102.19737 M 171.26053 102.19737 L 189.32368 143.25 L 207.38684 102.19737 M 243.51316 102.19737 L 243.51316 89.88158 L 62.88158 89.88158 L 62.88158 102.19737 L 62.88158 102.19737 M 207.38684 102.19737 L 225.45 143.25 L 243.51316 102.19737 L 243.51316 102.19737" fill="#ccc"/>
+          <path d="M 62.88158 102.19737 L 80.94474 143.25 L 99.0079 102.19737 L 117.07105 143.25 L 135.13421 102.19737 L 135.13421 102.19737 L 153.19737 143.25 L 171.26053 102.19737 M 171.26053 102.19737 L 189.32368 143.25 L 207.38684 102.19737 M 243.51316 102.19737 L 243.51316 89.88158 L 62.88158 89.88158 L 62.88158 102.19737 L 62.88158 102.19737 M 207.38684 102.19737 L 225.45 143.25 L 243.51316 102.19737 L 243.51316 102.19737" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_70">
+          <line x1="268.14474" y1="295.14474" x2="272.25" y2="299.25" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

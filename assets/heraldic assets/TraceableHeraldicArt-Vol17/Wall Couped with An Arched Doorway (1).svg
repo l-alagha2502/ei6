@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="81 81 202.5 256.5" width="202.5" height="256.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 81 81 L 283.5 81 L 283.5 337.5 L 81 337.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Wall_Couped_with_An_Arched_Doorway_(1)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Wall Couped with An Arched Doorway (1)</title>
+    <g id="Wall_Couped_with_An_Arched_Doorway_(1)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_134">
+        <g id="Graphic_133">
+          <path d="M 138.52644 334.83894 L 138.52644 232.5072 C 138.52644 205.79042 158.10218 184.13221 182.25 184.13221 C 206.39782 184.13221 225.97356 205.79042 225.97356 232.5072 L 225.97356 334.83894 L 279 334.83894 L 279 119.01202 L 249.23077 119.01202 L 249.23077 83.66106 L 115.26923 83.66106 L 115.26923 119.01202 L 85.5 119.01202 L 85.5 334.83894 Z" fill="#f3f3f3"/>
+          <path d="M 138.52644 334.83894 L 138.52644 232.5072 C 138.52644 205.79042 158.10218 184.13221 182.25 184.13221 C 206.39782 184.13221 225.97356 205.79042 225.97356 232.5072 L 225.97356 334.83894 L 279 334.83894 L 279 119.01202 L 249.23077 119.01202 L 249.23077 83.66106 L 115.26923 83.66106 L 115.26923 119.01202 L 85.5 119.01202 L 85.5 334.83894 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_132">
+          <line x1="115.26923" y1="119.01202" x2="249.23077" y2="119.01202" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_131">
+          <line x1="85.5" y1="159.94471" x2="279" y2="159.94471" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_130">
+          <line x1="85.5" y1="210.1803" x2="143.17788" y2="210.1803" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_129">
+          <line x1="85.5" y1="260.41587" x2="137.59615" y2="260.41587" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_128">
+          <line x1="85.5" y1="295.76683" x2="137.59615" y2="295.76683" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_127">
+          <line x1="226.90385" y1="260.41587" x2="279" y2="260.41587" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_126">
+          <line x1="226.90385" y1="295.76683" x2="279" y2="295.76683" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_125">
+          <line x1="221.32212" y1="210.1803" x2="279" y2="210.1803" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_124">
+          <line x1="150.6202" y1="83.66106" x2="150.6202" y2="119.01202" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_123">
+          <line x1="212.01923" y1="83.66106" x2="212.01923" y2="119.01202" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_122">
+          <line x1="122.71154" y1="119.01202" x2="122.71154" y2="159.94471" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_121">
+          <line x1="182.25" y1="119.01202" x2="182.25" y2="159.94471" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_120">
+          <line x1="245.50962" y1="119.01202" x2="245.50962" y2="159.94471" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_119">
+          <line x1="228.76442" y1="159.94471" x2="228.76442" y2="210.1803" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_118">
+          <line x1="137.1827" y1="159.94471" x2="137.1827" y2="210.1803" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_117">
+          <line x1="102.24519" y1="210.1803" x2="102.24519" y2="260.41587" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_116">
+          <line x1="258.53365" y1="210.1803" x2="258.53365" y2="260.41587" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_115">
+          <line x1="243.64904" y1="260.41587" x2="243.64904" y2="295.76683" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_114">
+          <line x1="265.97596" y1="295.76683" x2="265.97596" y2="334.83894" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_113">
+          <line x1="118.99038" y1="260.41587" x2="118.99038" y2="295.76683" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_112">
+          <line x1="100.38462" y1="295.76683" x2="100.38462" y2="334.83894" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

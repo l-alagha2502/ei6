@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="58.5 96.75 306 76.5" width="306" height="76.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 58.5 96.75 L 364.5 96.75 L 364.5 173.25 L 58.5 173.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Label_Dovetailed_(4)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Label Dovetailed (4)</title>
+    <g id="Label_Dovetailed_(4)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_385">
+        <path d="M 118.4807 122.26103 L 196.98254 122.26103 L 172.78676 165.27574 L 250.21324 165.27574 L 226.01746 122.26103 L 304.5193 122.26103 L 280.32353 165.27574 L 357.75 165.27574 L 323.4375 104.72426 L 99.5625 104.72426 L 65.25 165.27574 L 142.67647 165.27574 Z" fill="#f3f3f3"/>
+        <path d="M 118.4807 122.26103 L 196.98254 122.26103 L 172.78676 165.27574 L 250.21324 165.27574 L 226.01746 122.26103 L 304.5193 122.26103 L 280.32353 165.27574 L 357.75 165.27574 L 323.4375 104.72426 L 99.5625 104.72426 L 65.25 165.27574 L 142.67647 165.27574 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

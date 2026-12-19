@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="119.25452 178.875 373.4955 436.21735" width="373.4955" height="436.21735">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 119.25452 178.875 L 492.75 178.875 L 492.75 615.09235 L 119.25452 615.09235 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Heater_Shield_(2)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Heater Shield (2)</title>
+    <g id="Heater_Shield_(2)_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_69">
+        <path d="M 489.7782 181.5709 C 489.7782 181.5709 506.34 481.05 306.004 610.4291 C 105.66 484.83 122.22985 181.5709 122.22985 181.5709 Z" fill="white"/>
+        <path d="M 489.7782 181.5709 C 489.7782 181.5709 506.34 481.05 306.004 610.4291 C 105.66 484.83 122.22985 181.5709 122.22985 181.5709 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

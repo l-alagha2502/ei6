@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Bend_Dovetailed_(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Bend Dovetailed (2)</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Bend_Dovetailed_(2)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_36">
+        <path d="M 721.3933 392.46875 L 684.2567 355.32753 L 732.7715 328.44176 L 732.647 328.31726 L 675.47925 271.14954 L 662.0329 295.4069 L 661.9983 295.3654 L 648.552 319.6297 L 591.2943 262.37206 L 639.816 235.4863 L 639.7745 235.4448 L 582.5238 178.18715 L 555.6311 226.7088 L 498.4357 169.50651 L 546.95045 142.62074 L 546.91586 142.57924 L 489.6582 85.32852 L 462.77245 133.84326 L 426.5 97.85393 L 426.5 392.46875 Z" fill="#e1e1e1"/>
+        <path d="M 721.3933 392.46875 L 684.2567 355.32753 L 732.7715 328.44176 L 732.647 328.31726 L 675.47925 271.14954 L 662.0329 295.4069 L 661.9983 295.3654 L 648.552 319.6297 L 591.2943 262.37206 L 639.816 235.4863 L 639.7745 235.4448 L 582.5238 178.18715 L 555.6311 226.7088 L 498.4357 169.50651 L 546.95045 142.62074 L 546.91586 142.57924 L 489.6582 85.32852 L 462.77245 133.84326 L 426.5 97.85393 L 426.5 392.46875 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

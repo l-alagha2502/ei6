@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="85.5 63 54 351" width="54" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 85.5 63 L 139.5 63 L 139.5 414 L 85.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-12-26 22:38:34 +0000</dc:date>
+  </metadata>
+  <g id="Rod_(2)" stroke="none" fill-opacity="1" stroke-opacity="1" fill="none" stroke-dasharray="none">
+    <title>Rod (2)</title>
+    <g id="Rod_(2): Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_768">
+          <path d="M 89.9641 394.7138 C 89.91828 399.08397 92.11832 403.46494 96.56425 406.79937 C 105.36532 413.4002 119.63468 413.4002 128.43575 406.79937 C 132.88168 403.46494 135.08172 399.08397 135.0359 394.7138 L 135.03658 394.7138 L 135.03658 82.01867 L 89.96342 82.01867 L 89.96342 394.7138 Z" fill="#f3f3f3"/>
+          <path d="M 89.9641 394.7138 C 89.91828 399.08397 92.11832 403.46494 96.56425 406.79937 C 105.36532 413.4002 119.63468 413.4002 128.43575 406.79937 C 132.88168 403.46494 135.08172 399.08397 135.0359 394.7138 L 135.03658 394.7138 L 135.03658 82.01867 L 89.96342 82.01867 L 89.96342 394.7138 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_767">
+          <ellipse cx="112.5" cy="82.15244" rx="22.5366208274324" ry="16.9024656205742" fill="#f3f3f3"/>
+          <ellipse cx="112.5" cy="82.15244" rx="22.5366208274324" ry="16.9024656205742" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

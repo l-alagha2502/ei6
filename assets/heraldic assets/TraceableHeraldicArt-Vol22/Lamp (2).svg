@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="36 72 292.5 333" width="292.5" height="333">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 72 L 328.5 72 L 328.5 353.76923 L 216 405 L 36 405 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Lamp_(2)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Lamp (2)</title>
+    <g id="Lamp_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <g id="Graphic_66">
+          <path d="M 290.96924 102.16943 C 346.92076 138.77182 332.0995 233.4844 276.148 270.0868 C 220.19677 306.68938 182.25 401.1176 182.25 401.1176 C 182.25 401.1176 144.30323 306.68938 88.35201 270.0868 C 32.400496 233.4844 17.579244 138.77182 73.530755 102.16943 C 129.48198 65.566844 178.68616 97.95969 178.68616 97.95969 C 178.68616 97.95969 235.01802 65.566844 290.96924 102.16943 Z" fill="#f3f3f3"/>
+          <path d="M 290.96924 102.16943 C 346.92076 138.77182 332.0995 233.4844 276.148 270.0868 C 220.19677 306.68938 182.25 401.1176 182.25 401.1176 C 182.25 401.1176 144.30323 306.68938 88.35201 270.0868 C 32.400496 233.4844 17.579244 138.77182 73.530755 102.16943 C 129.48198 65.566844 178.68616 97.95969 178.68616 97.95969 C 178.68616 97.95969 235.01802 65.566844 290.96924 102.16943 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_65">
+          <ellipse cx="182.25" cy="122.92242" rx="123.789671487645" ry="47.0400751653052" fill="#f3f3f3"/>
+          <ellipse cx="182.25" cy="122.92242" rx="123.789671487645" ry="47.0400751653052" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_64">
+          <path d="M 60.474366 131.92915 C 64.98862 140.84342 76.32791 149.35722 94.49224 156.25963 C 142.835 174.62997 221.21404 174.62997 269.5568 156.25963 C 287.48375 149.44742 298.76288 141.06567 303.3942 132.27843 C 298.87995 123.36416 287.54066 114.85036 269.37633 107.94795 C 221.03357 89.57761 142.65453 89.57761 94.31177 107.94795 C 76.38482 114.76016 65.10569 123.14191 60.474375 131.92915 Z" fill="#e1e1e1"/>
+          <path d="M 60.474366 131.92915 C 64.98862 140.84342 76.32791 149.35722 94.49224 156.25963 C 142.835 174.62997 221.21404 174.62997 269.5568 156.25963 C 287.48375 149.44742 298.76288 141.06567 303.3942 132.27843 C 298.87995 123.36416 287.54066 114.85036 269.37633 107.94795 C 221.03357 89.57761 142.65453 89.57761 94.31177 107.94795 C 76.38482 114.76016 65.10569 123.14191 60.474375 131.92915 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_63">
+          <path d="M 182.25 144.87337 L 320.66863 140.5644 C 327.35683 167.76545 270.80656 191.74545 194.36006 194.12524 C 117.91356 196.50502 50.51957 176.3834 43.83137 149.18235 C 43.126386 146.31518 43.126386 143.43157 43.83137 140.5644 L 182.25 144.87337 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_62">
+          <path d="M 182.25 169.68593 L 326.25 169.68593 C 326.25 190.24704 291.70706 208.81672 238.51528 216.8506 L 182.25 169.68593 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_61">
+          <path d="M 182.38122 196.07688 L 320.66703 206.53564 C 313.40333 218.69502 293.74366 229.46678 265.47947 236.77356 L 182.38122 196.07688 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_60">
+          <path d="M 60.71211 132.06768 C 60.71211 132.06768 117.73726 105.81934 117.73726 105.81934" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_59">
+          <path d="M 72.71211 144.69926 C 72.71211 144.69926 128.41613 118.32887 128.41613 118.32887" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_58">
+          <path d="M 90.39632 154.17294 C 90.39632 154.17294 145.19722 128.39752 145.19722 128.39752" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_57">
+          <path d="M 111.87 161.75189 C 111.87 161.75189 167.16518 136.02529 167.16518 136.02529" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_56">
+          <path d="M 138.39632 167.4361 C 138.39632 167.4361 197.06602 139.99173 197.06602 139.99173" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_55">
+          <path d="M 173.13316 169.96242 C 173.13316 169.96242 234.2895 141.21217 234.2895 141.21217" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_54">
+          <path d="M 212.92263 168.69926 C 212.92263 168.69926 282.497 135.72018 282.497 135.72018" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

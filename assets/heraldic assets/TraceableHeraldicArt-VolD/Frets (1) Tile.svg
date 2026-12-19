@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="36 369 144 144" width="144" height="144">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 369 L 180 369 L 180 513 L 36 513 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Frets_(1)" stroke-dasharray="none" fill-opacity="1" stroke-opacity="1" fill="none" stroke="none">
+    <title>Frets (1)</title>
+    <g id="Frets_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_157">
+        <rect x="36" y="369" width="144" height="144" fill="#f3f3f3"/>
+      </g>
+      <g id="Graphic_439">
+        <rect x="31.201172" y="364.20117" width="153.5625" height="9.597656" fill="#ccc"/>
+      </g>
+      <g id="Graphic_438">
+        <rect x="31.201172" y="383.3965" width="153.5625" height="9.597656" fill="#ccc"/>
+      </g>
+      <g id="Graphic_437">
+        <rect x="31.734375" y="364.20117" width="9.597656" height="153.5625" fill="#ccc"/>
+      </g>
+      <g id="Graphic_436">
+        <rect x="50.92969" y="364.20117" width="9.597656" height="153.5625" fill="#ccc"/>
+      </g>
+      <g id="Graphic_435">
+        <rect x="156.53906" y="364.20117" width="9.597656" height="153.5625" fill="#ccc"/>
+      </g>
+      <g id="Graphic_434">
+        <rect x="175.73437" y="364.20117" width="9.597656" height="153.5625" fill="#ccc"/>
+      </g>
+      <g id="Graphic_433">
+        <rect x="31.201172" y="489.00586" width="153.5625" height="9.597656" fill="#ccc"/>
+      </g>
+      <g id="Graphic_432">
+        <rect x="31.201172" y="508.2012" width="153.5625" height="9.597656" fill="#ccc"/>
+      </g>
+      <g id="Line_431">
+        <line x1="40.79883" y1="383.3965" x2="155.9707" y2="383.3965" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_430">
+        <line x1="40.79883" y1="392.99414" x2="155.9707" y2="392.99414" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_429">
+        <line x1="40.79883" y1="488.9707" x2="40.79883" y2="373.79883" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_428">
+        <line x1="31.5" y1="373.79883" x2="50.396484" y2="373.79883" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_427">
+        <line x1="59.99414" y1="373.79883" x2="155.9707" y2="373.79883" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_426">
+        <line x1="50.396484" y1="383.3965" x2="50.396484" y2="360" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_425">
+        <line x1="59.99414" y1="383.3965" x2="59.99414" y2="360" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_424">
+        <line x1="50.396484" y1="488.9707" x2="50.396484" y2="392.99414" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_423">
+        <line x1="59.99414" y1="488.9707" x2="59.99414" y2="392.99414" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_422">
+        <line x1="146.4082" y1="373.79883" x2="156.00586" y2="373.79883" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_421">
+        <line x1="175.20117" y1="455.3789" x2="175.20117" y2="426.58594" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_420">
+        <line x1="146.4082" y1="383.3965" x2="175.20117" y2="383.3965" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_419">
+        <line x1="146.4082" y1="392.99414" x2="175.20117" y2="392.99414" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_418">
+        <line x1="175.20117" y1="488.9707" x2="175.20117" y2="373.79883" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_417">
+        <line x1="156.00586" y1="383.3965" x2="156.00586" y2="360" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_416">
+        <line x1="165.60352" y1="383.3965" x2="165.60352" y2="360" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_415">
+        <line x1="156.00586" y1="488.9707" x2="156.00586" y2="392.99414" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_414">
+        <line x1="165.60352" y1="488.9707" x2="165.60352" y2="392.99414" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_413">
+        <line x1="165.60352" y1="373.79883" x2="184.5" y2="373.79883" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_412">
+        <line x1="146.4082" y1="508.2012" x2="156.00586" y2="508.2012" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_411">
+        <line x1="146.4082" y1="489.00586" x2="175.20117" y2="489.00586" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_410">
+        <line x1="146.4082" y1="498.6035" x2="175.20117" y2="498.6035" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_409">
+        <line x1="175.20117" y1="508.2012" x2="175.20117" y2="479.4082" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_408">
+        <line x1="156.00586" y1="489.00586" x2="156.00586" y2="479.4082" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_407">
+        <line x1="165.60352" y1="489.00586" x2="165.60352" y2="479.4082" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_406">
+        <line x1="156.00586" y1="517.5" x2="156.00586" y2="498.6035" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_405">
+        <line x1="165.60352" y1="517.5" x2="165.60352" y2="498.6035" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_404">
+        <line x1="165.60352" y1="508.2012" x2="184.5" y2="508.2012" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_403">
+        <line x1="40.79883" y1="508.2012" x2="40.79883" y2="479.4082" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_402">
+        <line x1="40.79883" y1="489.00586" x2="155.9707" y2="489.00586" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_401">
+        <line x1="40.79883" y1="498.6035" x2="155.9707" y2="498.6035" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_400">
+        <line x1="31.5" y1="508.2012" x2="50.396484" y2="508.2012" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_399">
+        <line x1="59.99414" y1="508.2012" x2="155.9707" y2="508.2012" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_398">
+        <line x1="50.396484" y1="489.00586" x2="50.396484" y2="479.4082" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_397">
+        <line x1="59.99414" y1="489.00586" x2="59.99414" y2="479.4082" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_396">
+        <line x1="50.396484" y1="517.5" x2="50.396484" y2="498.6035" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_395">
+        <line x1="59.99414" y1="517.5" x2="59.99414" y2="498.6035" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_393">
+        <path d="M 88.20491 445.78125 L 69.5918 464.39437 L 69.5918 479.37305 L 87.38157 479.37305 L 103.18359 463.571 L 103.18359 445.78125 Z M 130.57102 445.78125 L 112.78125 445.78125 L 112.78125 460.75993 L 131.39437 479.37305 L 146.37305 479.37305 L 146.37305 461.5833 Z M 130.57102 436.1836 L 146.37305 420.38157 L 146.37305 402.5918 L 131.39437 402.5918 L 112.78125 421.2049 L 112.78125 436.1836 Z M 88.20491 436.1836 L 103.18359 436.1836 L 103.18359 418.39383 L 87.38157 402.5918 L 69.5918 402.5918 L 69.5918 417.5705 Z" fill="#e1e1e1"/>
+        <path d="M 88.20491 445.78125 L 69.5918 464.39437 L 69.5918 479.37305 L 87.38157 479.37305 L 103.18359 463.571 L 103.18359 445.78125 Z M 130.57102 445.78125 L 112.78125 445.78125 L 112.78125 460.75993 L 131.39437 479.37305 L 146.37305 479.37305 L 146.37305 461.5833 Z M 130.57102 436.1836 L 146.37305 420.38157 L 146.37305 402.5918 L 131.39437 402.5918 L 112.78125 421.2049 L 112.78125 436.1836 Z M 88.20491 436.1836 L 103.18359 436.1836 L 103.18359 418.39383 L 87.38157 402.5918 L 69.5918 402.5918 L 69.5918 417.5705 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_331">
+        <path d="M 27 360 L 27 522 L 189 522 L 189 360 Z M 36 369 L 180 369 L 180 513 L 36 513 Z" fill="white"/>
+      </g>
+    </g>
+  </g>
+</svg>

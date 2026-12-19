@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="37 62 162 310" width="162" height="310">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 37 62 L 199 62 L 199 372 L 37 372 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Ermine_Spot_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Ermine Spot (2)</title>
+    <g id="Ermine_Spot_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_153">
+        <g id="Group_155">
+          <g id="Graphic_158">
+            <circle cx="118.17788" cy="92.46402" r="29.4640695301184" fill="#f3f3f3"/>
+            <circle cx="118.17788" cy="92.46402" r="29.4640695301184" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+          <g id="Graphic_157">
+            <circle cx="161.03464" cy="145.00915" r="29.4640695301184" fill="#f3f3f3"/>
+            <circle cx="161.03464" cy="145.00915" r="29.4640695301184" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+          <g id="Graphic_156">
+            <circle cx="75.32112" cy="145.00915" r="29.4640695301184" fill="#f3f3f3"/>
+            <circle cx="75.32112" cy="145.00915" r="29.4640695301184" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+        <g id="Graphic_154">
+          <path d="M 124.90274 134.89872 C 124.90274 134.89872 123.37024 132.00666 118.6338 132.00666 C 113.89736 132.00666 111.51 134.89872 111.51 134.89872 C 111.51 134.89872 105.583 188.2698 91.3924 236.66097 C 77.2018 285.05213 40.5 367.9098 40.5 367.9098 L 87.46007 325.05304 L 118.17788 367.9098 L 149.06666 325.05304 L 195.85575 367.9098 C 195.85575 367.9098 160.29376 290.39656 145.02034 236.547 C 129.74692 182.69742 124.90274 134.89872 124.90274 134.89872 Z" fill="#f3f3f3"/>
+          <path d="M 124.90274 134.89872 C 124.90274 134.89872 123.37024 132.00666 118.6338 132.00666 C 113.89736 132.00666 111.51 134.89872 111.51 134.89872 C 111.51 134.89872 105.583 188.2698 91.3924 236.66097 C 77.2018 285.05213 40.5 367.9098 40.5 367.9098 L 87.46007 325.05304 L 118.17788 367.9098 L 149.06666 325.05304 L 195.85575 367.9098 C 195.85575 367.9098 160.29376 290.39656 145.02034 236.547 C 129.74692 182.69742 124.90274 134.89872 124.90274 134.89872 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

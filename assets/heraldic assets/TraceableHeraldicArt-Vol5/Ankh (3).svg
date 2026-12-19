@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="78.75 63 207 346.5" width="207" height="346.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 78.75 63 L 285.75 63 L 285.75 409.5 L 78.75 409.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Ankh_(3)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Ankh (3)</title>
+    <g id="Ankh_(3)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_3">
+        <title>layer1</title>
+        <g id="Graphic_4">
+          <title>path2818</title>
+          <path d="M 182.25 65.25 C 168 65.25 132.375 72.375 132.375 115.125 C 132.375 150.75 160.18601 172.125 168 200.625 L 82.5 200.625 L 82.5 229.125 L 168 229.125 L 168 407.25 L 196.5 407.25 L 196.5 229.125 L 282 229.125 L 282 200.625 L 196.5 200.625 C 203.1903 170.71069 232.125 150.75 232.125 115.125 C 232.125 72.375 196.5 65.25 182.25 65.25 Z M 182.25 93.75 C 192.9375 93.75 203.625 100.875 203.625 115.125 C 203.625 132.9375 185.8125 150.75 182.25 172.125 C 178.6875 150.75 160.875 132.9375 160.875 115.125 C 160.875 100.875 171.5625 93.75 182.25 93.75 Z" fill="#f3f3f3"/>
+          <path d="M 182.25 65.25 C 168 65.25 132.375 72.375 132.375 115.125 C 132.375 150.75 160.18601 172.125 168 200.625 L 82.5 200.625 L 82.5 229.125 L 168 229.125 L 168 407.25 L 196.5 407.25 L 196.5 229.125 L 282 229.125 L 282 200.625 L 196.5 200.625 C 203.1903 170.71069 232.125 150.75 232.125 115.125 C 232.125 72.375 196.5 65.25 182.25 65.25 Z M 182.25 93.75 C 192.9375 93.75 203.625 100.875 203.625 115.125 C 203.625 132.9375 185.8125 150.75 182.25 172.125 C 178.6875 150.75 160.875 132.9375 160.875 115.125 C 160.875 100.875 171.5625 93.75 182.25 93.75 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

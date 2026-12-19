@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="54 63 310.5 234" width="310.5" height="234">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 54 63 L 364.5 63 L 364.5 297 L 54 297 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-03-13 22:47:32 +0000</dc:date>
+  </metadata>
+  <g id="Bathtub" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none" fill-opacity="1">
+    <title>Bathtub</title>
+    <g id="Bathtub: Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_25">
+        <g id="Graphic_35">
+          <path d="M 58.5 90.19091 C 58.5 90.19091 103.31757 183.90037 103.31757 289.8328 L 119.61486 289.8328 C 119.61486 289.8328 119.61486 257.2382 152.20946 257.2382 C 184.80405 257.2382 184.80405 289.8328 184.80405 289.8328 L 217.39865 289.8328 C 217.39865 289.8328 217.39865 257.2382 249.99324 257.2382 C 282.58784 257.2382 282.58784 289.8328 282.58784 289.8328 L 298.88514 289.8328 C 311.1081 183.90037 360 77.96794 360 77.96794 C 360 77.96794 351.85135 69.81929 335.55405 69.81929 C 319.25676 69.81929 291.8172 98.51158 282.9092 126.85983 C 274.00116 155.20808 131.83784 159.45442 123.68919 130.93415 C 115.54054 102.41388 95.16892 90.19091 78.87162 86.11658 C 62.574324 82.04226 58.5 90.19091 58.5 90.19091 Z" fill="#f3f3f3"/>
+          <path d="M 58.5 90.19091 C 58.5 90.19091 103.31757 183.90037 103.31757 289.8328 L 119.61486 289.8328 C 119.61486 289.8328 119.61486 257.2382 152.20946 257.2382 C 184.80405 257.2382 184.80405 289.8328 184.80405 289.8328 L 217.39865 289.8328 C 217.39865 289.8328 217.39865 257.2382 249.99324 257.2382 C 282.58784 257.2382 282.58784 289.8328 282.58784 289.8328 L 298.88514 289.8328 C 311.1081 183.90037 360 77.96794 360 77.96794 C 360 77.96794 351.85135 69.81929 335.55405 69.81929 C 319.25676 69.81929 291.8172 98.51158 282.9092 126.85983 C 274.00116 155.20808 131.83784 159.45442 123.68919 130.93415 C 115.54054 102.41388 95.16892 90.19091 78.87162 86.11658 C 62.574324 82.04226 58.5 90.19091 58.5 90.19091 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_34">
+          <line x1="119.56276" y1="119.88734" x2="128.11381" y2="267.0157" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_33">
+          <line x1="149.663" y1="257.2382" x2="147.37443" y2="145.57956" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_32">
+          <line x1="285.38283" y1="120.58934" x2="275.0032" y2="267.65037" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_31">
+          <line x1="252.70946" y1="257.36222" x2="256.15494" y2="143.28796" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_30">
+          <line x1="175.63682" y1="149.7779" x2="175.63682" y2="265.38685" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_29">
+          <line x1="226.9054" y1="148.87594" x2="226.9054" y2="265.38685" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_28">
+          <line x1="200.64865" y1="150.41425" x2="200.64865" y2="290.1807" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_27">
+          <path d="M 98.09161 224.6436 C 98.91908 229.99082 99.6684 235.4278 100.32456 240.9409 L 306.8989 240.9409 C 308.0414 235.45698 309.24976 230.01928 310.51118 224.6436 Z" fill="#f3f3f3"/>
+          <path d="M 98.09161 224.6436 C 98.91908 229.99082 99.6684 235.4278 100.32456 240.9409 L 306.8989 240.9409 C 308.0414 235.45698 309.24976 230.01928 310.51118 224.6436 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_26">
+          <path d="M 88.04416 175.75172 C 89.38638 181.01654 90.69047 186.4557 91.9342 192.04902 L 318.9557 192.04902 C 320.52536 186.4947 322.1271 181.05526 323.74393 175.75172 Z" fill="#f3f3f3"/>
+          <path d="M 88.04416 175.75172 C 89.38638 181.01654 90.69047 186.4557 91.9342 192.04902 L 318.9557 192.04902 C 320.52536 186.4947 322.1271 181.05526 323.74393 175.75172 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

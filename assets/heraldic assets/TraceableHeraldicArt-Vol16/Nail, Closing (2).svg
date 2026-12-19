@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="94.5 63 175.5 351" width="175.5" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 94.5 63 L 270 63 L 270 360 L 245.7 414 L 94.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Nail,_Closing_(2)" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Nail, Closing (2)</title>
+    <g id="Nail,_Closing_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_55">
+        <g id="Graphic_53">
+          <path d="M 151.22015 65.25 C 151.22015 65.25 130.53358 96.27985 99.50373 116.96642 L 155.01533 116.96642 C 160.5618 190.24127 171.4059 324.9972 182.25 411.75 C 193.0941 324.9972 203.9382 190.24127 209.48467 116.96642 L 264.99627 116.96642 C 233.96642 96.27985 213.27985 65.25 213.27985 65.25 Z" fill="#f3f3f3"/>
+          <path d="M 151.22015 65.25 C 151.22015 65.25 130.53358 96.27985 99.50373 116.96642 L 155.01533 116.96642 C 160.5618 190.24127 171.4059 324.9972 182.25 411.75 C 193.0941 324.9972 203.9382 190.24127 209.48467 116.96642 L 264.99627 116.96642 C 233.96642 96.27985 213.27985 65.25 213.27985 65.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_54">
+          <path d="M 153 117 C 153 117 211.39696 117.38444 211.5 117" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

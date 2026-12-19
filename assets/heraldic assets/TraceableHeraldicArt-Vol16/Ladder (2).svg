@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="63 63 99 351" width="99" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 63 L 162 63 L 162 414 L 63 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Ladder_(2)" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Ladder (2)</title>
+    <g id="Ladder_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_130">
+        <g id="Graphic_138">
+          <path d="M 140.14894 67.5 L 150.34043 67.5 C 152.54956 67.5 154.34043 69.29086 154.34043 71.5 L 154.34043 405.5 C 154.34043 407.70914 152.54956 409.5 150.34043 409.5 L 140.14894 409.5 C 137.9398 409.5 136.14894 407.70914 136.14894 405.5 L 136.14894 71.5 C 136.14894 69.29086 137.9398 67.5 140.14894 67.5 Z" fill="#f3f3f3"/>
+          <path d="M 140.14894 67.5 L 150.34043 67.5 C 152.54956 67.5 154.34043 69.29086 154.34043 71.5 L 154.34043 405.5 C 154.34043 407.70914 152.54956 409.5 150.34043 409.5 L 140.14894 409.5 C 137.9398 409.5 136.14894 407.70914 136.14894 405.5 L 136.14894 71.5 C 136.14894 69.29086 137.9398 67.5 140.14894 67.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_137">
+          <title>Rectangle</title>
+          <path d="M 74.659574 67.5 L 84.85106 67.5 C 87.0602 67.5 88.85106 69.29086 88.85106 71.5 L 88.85106 405.5 C 88.85106 407.70914 87.0602 409.5 84.85106 409.5 L 74.659574 409.5 C 72.450435 409.5 70.659574 407.70914 70.659574 405.5 L 70.659574 71.5 C 70.659574 69.29086 72.450435 67.5 74.659574 67.5 Z" fill="#f3f3f3"/>
+          <path d="M 74.659574 67.5 L 84.85106 67.5 C 87.0602 67.5 88.85106 69.29086 88.85106 71.5 L 88.85106 405.5 C 88.85106 407.70914 87.0602 409.5 84.85106 409.5 L 74.659574 409.5 C 72.450435 409.5 70.659574 407.70914 70.659574 405.5 L 70.659574 71.5 C 70.659574 69.29086 72.450435 67.5 74.659574 67.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_136">
+          <rect x="88.85106" y="365.84043" width="47.29787" height="18.19149" fill="#f3f3f3"/>
+          <rect x="88.85106" y="365.84043" width="47.29787" height="18.19149" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_135">
+          <rect x="88.85106" y="92.96809" width="47.29787" height="14.553191" fill="#f3f3f3"/>
+          <rect x="88.85106" y="92.96809" width="47.29787" height="14.553191" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_134">
+          <rect x="88.85106" y="147.54255" width="47.29787" height="14.553191" fill="#f3f3f3"/>
+          <rect x="88.85106" y="147.54255" width="47.29787" height="14.553191" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_133">
+          <rect x="88.85106" y="202.11702" width="47.29787" height="14.553191" fill="#f3f3f3"/>
+          <rect x="88.85106" y="202.11702" width="47.29787" height="14.553191" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_132">
+          <rect x="88.85106" y="311.26596" width="47.29787" height="14.553191" fill="#f3f3f3"/>
+          <rect x="88.85106" y="311.26596" width="47.29787" height="14.553191" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_131">
+          <rect x="88.85106" y="256.6915" width="47.29787" height="14.553191" fill="#f3f3f3"/>
+          <rect x="88.85106" y="256.6915" width="47.29787" height="14.553191" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

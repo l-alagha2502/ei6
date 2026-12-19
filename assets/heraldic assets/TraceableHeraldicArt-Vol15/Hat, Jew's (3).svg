@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="58.5 90 247.5 297" width="247.5" height="297">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 58.5 90 L 306 90 L 306 363.58533 L 306 387 L 58.5 387 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Hat,_Jew_s_(3)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Hat, Jew&apos;s (3)</title>
+    <g id="Hat,_Jew_s_(3)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_278">
+        <g id="Graphic_277">
+          <path d="M 63.29348 307.36957 L 301.20652 307.36957 L 263.6413 382.5 L 100.8587 382.5 Z" fill="#f3f3f3"/>
+          <path d="M 63.29348 307.36957 L 301.20652 307.36957 L 263.6413 382.5 L 100.8587 382.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_276">
+          <path d="M 100.8587 307.36957 L 182.25 94.5 L 263.6413 307.36957 Z" fill="#f3f3f3"/>
+          <path d="M 100.8587 307.36957 L 182.25 94.5 L 263.6413 307.36957 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

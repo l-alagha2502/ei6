@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="90 63 184.5 351" width="184.5" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 90 63 L 274.5 63 L 274.5 360 L 248.95385 414 L 90 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Pan,_Frying_(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Pan, Frying (2)</title>
+    <g id="Pan,_Frying_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <g id="Graphic_55">
+          <circle cx="182.25" cy="153.13043" r="87.8805752069221" fill="#f3f3f3"/>
+          <circle cx="182.25" cy="153.13043" r="87.8805752069221" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_54">
+          <path d="M 172.20652 240.43857 L 172.20652 401.7065 C 172.20652 407.2534 176.70314 411.75 182.25 411.75 C 187.79686 411.75 192.29348 407.2534 192.29348 401.7065 L 192.29348 240.43857 C 185.6214 241.2017 178.8786 241.2017 172.20652 240.43857 Z" fill="#f3f3f3"/>
+          <path d="M 172.20652 240.43857 L 172.20652 401.7065 C 172.20652 407.2534 176.70314 411.75 182.25 411.75 C 187.79686 411.75 192.29348 407.2534 192.29348 401.7065 L 192.29348 240.43857 C 185.6214 241.2017 178.8786 241.2017 172.20652 240.43857 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

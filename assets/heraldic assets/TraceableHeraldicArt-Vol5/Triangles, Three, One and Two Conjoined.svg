@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="41.96 68 276.08 238" width="276.08" height="238">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 41.96 68 L 318.04 68 L 318.04 306 L 41.96 306 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Triangles,_Three,_One_and_Two_Conjoined" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Triangles, Three, One and Two Conjoined</title>
+    <g id="Triangles,_Three,_One_and_Two_Conjoined_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_20">
+        <g id="Graphic_3">
+          <path d="M 113.36287 187.04165 L 180 72.42578 L 246.63713 187.04165 Z" fill="#f3f3f3"/>
+          <path d="M 113.36287 187.04165 L 180 72.42578 L 246.63713 187.04165 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_18">
+          <path d="M 46.725736 301.57422 L 113.36287 186.95835 L 180 301.57422 Z" fill="#f3f3f3"/>
+          <path d="M 46.725736 301.57422 L 113.36287 186.95835 L 180 301.57422 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_19">
+          <path d="M 180 301.57422 L 246.63713 186.95835 L 313.27426 301.57422 Z" fill="#f3f3f3"/>
+          <path d="M 180 301.57422 L 246.63713 186.95835 L 313.27426 301.57422 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

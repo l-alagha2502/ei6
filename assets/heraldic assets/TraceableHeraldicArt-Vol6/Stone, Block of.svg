@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="58.5 72 306 126" width="306" height="126">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 58.5 72 L 364.5 72 L 364.5 198 L 58.5 198 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Stone,_Block_of" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Stone, Block of</title>
+    <g id="Stone,_Block_of_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_385">
+        <g id="Graphic_394">
+          <path d="M 87.75 77.25 L 339.375 77.25 L 360 159.75 L 108.375 159.75 Z" fill="#f3f3f3"/>
+          <path d="M 87.75 77.25 L 339.375 77.25 L 360 159.75 L 108.375 159.75 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_393">
+          <path d="M 87.75 77.25 L 63 114.375 L 83.625 192.75 L 108.375 159.75 Z" fill="#f3f3f3"/>
+          <path d="M 87.75 77.25 L 63 114.375 L 83.625 192.75 L 108.375 159.75 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_392">
+          <path d="M 83.625 192.75 L 343.5 192.75 L 360 159.75 L 108.375 159.75 Z" fill="#f3f3f3"/>
+          <path d="M 83.625 192.75 L 343.5 192.75 L 360 159.75 L 108.375 159.75 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Group_386">
+          <g id="Line_391">
+            <line x1="100.125" y1="172.125" x2="112.5" y2="192.75" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_390">
+            <line x1="111.39736" y1="159.75" x2="131.0625" y2="192.75" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_389">
+            <line x1="129.95986" y1="159.75" x2="149.625" y2="192.75" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_388">
+            <line x1="148.52236" y1="159.75" x2="168.1875" y2="192.75" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_387">
+            <line x1="167.08486" y1="159.75" x2="186.75" y2="192.75" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

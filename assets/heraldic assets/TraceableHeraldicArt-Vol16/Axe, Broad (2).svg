@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="67.5 63 90 351" width="90" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 67.5 63 L 157.5 63 L 157.5 414 L 67.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Axe,_Broad_(2)" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Axe, Broad (2)</title>
+    <g id="Axe,_Broad_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_26">
+        <g id="Graphic_28">
+          <path d="M 145.1413 95.38043 L 145.1413 95.38043 C 149.30145 95.38043 152.67391 98.7529 152.67391 102.91304 L 152.67391 404.2174 C 152.67391 408.37754 149.30145 411.75 145.1413 411.75 L 145.1413 411.75 C 140.98116 411.75 137.6087 408.37754 137.6087 404.2174 L 137.6087 102.91304 C 137.6087 98.7529 140.98116 95.38043 145.1413 95.38043 Z" fill="#f3f3f3"/>
+          <path d="M 145.1413 95.38043 L 145.1413 95.38043 C 149.30145 95.38043 152.67391 98.7529 152.67391 102.91304 L 152.67391 404.2174 C 152.67391 408.37754 149.30145 411.75 145.1413 411.75 L 145.1413 411.75 C 140.98116 411.75 137.6087 408.37754 137.6087 404.2174 L 137.6087 102.91304 C 137.6087 98.7529 140.98116 95.38043 145.1413 95.38043 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_27">
+          <path d="M 107.47826 200.83696 L 137.6087 200.83696 L 137.6087 165.68478 L 107.47826 165.68478 L 107.47826 105.42391 L 72.32609 65.25 L 72.32609 301.27174 L 107.47826 261.09783 Z" fill="#f3f3f3"/>
+          <path d="M 107.47826 200.83696 L 137.6087 200.83696 L 137.6087 165.68478 L 107.47826 165.68478 L 107.47826 105.42391 L 72.32609 65.25 L 72.32609 301.27174 L 107.47826 261.09783 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="76.5 63 72 351" width="72" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 76.5 63 L 148.5 63 L 148.5 414 L 76.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Lozenge_(4)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Lozenge (4)</title>
+    <g id="Lozenge_(4)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_766">
+        <path d="M 112.5 65.25 C 112.5 65.25 142.89474 101.72368 142.89474 238.5 C 142.89474 375.2763 112.5 411.75 112.5 411.75 C 112.5 411.75 82.10526 375.2763 82.10526 238.5 C 82.10526 101.72368 112.5 65.25 112.5 65.25 Z" fill="#f3f3f3"/>
+        <path d="M 112.5 65.25 C 112.5 65.25 142.89474 101.72368 142.89474 238.5 C 142.89474 375.2763 112.5 411.75 112.5 411.75 C 112.5 411.75 82.10526 375.2763 82.10526 238.5 C 82.10526 101.72368 112.5 65.25 112.5 65.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

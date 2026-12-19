@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Bend_Sinister_Wavy" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Bend Sinister Wavy</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Bend_Sinister_Wavy_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_8">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 440.2034 392.46875 C 443.3606 377.4624 426.6828 364.69254 443.195 348.18036 C 463.86593 327.50942 478.6721 358.85234 499.34303 338.1814 C 520.014 317.51045 488.67106 302.7043 509.342 282.03335 C 530.01294 261.3624 544.8191 292.70532 565.49005 272.03438 C 586.161 251.36344 554.8181 236.55728 575.489 215.88634 C 596.15996 195.2154 610.9661 226.5583 631.63706 205.88737 C 652.308 185.21643 620.9651 170.41027 641.636 149.73932 C 662.307 129.06838 677.1131 160.4113 697.7841 139.74036 C 718.455 119.06942 687.1121 104.26325 707.783 83.59231 C 724.44075 66.9346 737.2899 84.05452 752.46875 80.51256 L 752.46875 392.46875 Z" fill="#e1e1e1"/>
+        <path d="M 440.2034 392.46875 C 443.3606 377.4624 426.6828 364.69254 443.195 348.18036 C 463.86593 327.50942 478.6721 358.85234 499.34303 338.1814 C 520.014 317.51045 488.67106 302.7043 509.342 282.03335 C 530.01294 261.3624 544.8191 292.70532 565.49005 272.03438 C 586.161 251.36344 554.8181 236.55728 575.489 215.88634 C 596.15996 195.2154 610.9661 226.5583 631.63706 205.88737 C 652.308 185.21643 620.9651 170.41027 641.636 149.73932 C 662.307 129.06838 677.1131 160.4113 697.7841 139.74036 C 718.455 119.06942 687.1121 104.26325 707.783 83.59231 C 724.44075 66.9346 737.2899 84.05452 752.46875 80.51256 L 752.46875 392.46875 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

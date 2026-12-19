@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="40.5 63 144 351" width="144" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 63 L 184.5 63 L 184.5 414 L 40.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Arrow_(6)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Arrow (6)</title>
+    <g id="Arrow_(6)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_786">
+        <g id="Graphic_785">
+          <path d="M 118.79764 134.57156 C 139.5263 111.33939 145.38443 90.38541 145.38443 90.38541 C 145.38443 90.38541 152.4943 66.15195 137.97421 65.2506 C 121.45128 65.1505 118.54725 77.56764 118.54725 77.56764 M 106.45274 77.56764 C 106.45274 77.56764 103.54871 65.1505 87.02578 65.2506 C 72.50572 66.15195 79.61556 90.38541 79.61556 90.38541 C 79.61556 90.38541 85.47369 111.33939 106.20235 134.57156" fill="#f3f3f3"/>
+          <path d="M 118.79764 134.57156 C 139.5263 111.33939 145.38443 90.38541 145.38443 90.38541 C 145.38443 90.38541 152.4943 66.15195 137.97421 65.2506 C 121.45128 65.1505 118.54725 77.56764 118.54725 77.56764 M 106.45274 77.56764 C 106.45274 77.56764 103.54871 65.1505 87.02578 65.2506 C 72.50572 66.15195 79.61556 90.38541 79.61556 90.38541 C 79.61556 90.38541 85.47369 111.33939 106.20235 134.57156" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_784">
+          <path d="M 112.5 411.75 L 140.66728 367.77656 L 132.7367 362.96156 L 119.14139 382.64637 C 119.70788 357.15526 126.36386 348.94138 126.36386 348.94138 L 112.469 349.00862 M 112.53104 349.00862 L 98.63613 348.94138 C 98.63613 348.94138 105.29211 357.15526 105.8586 382.64637 L 92.26334 362.96156 L 84.3327 367.77656 L 112.5 411.75" fill="#e1e1e1"/>
+          <path d="M 112.5 411.75 L 140.66728 367.77656 L 132.7367 362.96156 L 119.14139 382.64637 C 119.70788 357.15526 126.36386 348.94138 126.36386 348.94138 L 112.469 349.00862 M 112.53104 349.00862 L 98.63613 348.94138 C 98.63613 348.94138 105.29211 357.15526 105.8586 382.64637 L 92.26334 362.96156 L 84.3327 367.77656 L 112.5 411.75" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_783">
+          <path d="M 118.66342 116.83057 L 118.66342 113.40514 L 147.08 77.55135" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_782">
+          <path d="M 118.66342 109.97982 L 118.66342 106.55445 L 146.22572 71.82277" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_781">
+          <path d="M 118.66342 103.12907 L 118.66342 99.70369 L 143.85363 67.698116" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_780">
+          <path d="M 118.66342 96.27832 L 118.66342 92.85294 L 140.1008 65.62698" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_779">
+          <path d="M 118.66342 89.42756 L 118.66342 86.00219 L 134.89548 65.36162" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_778">
+          <path d="M 118.66342 82.57681 L 118.66342 79.15149 L 128.55083 66.917986" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_777">
+          <path d="M 118.66342 130.53203 L 118.66342 127.1067 L 143.70032 95.05812" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_776">
+          <path d="M 118.66342 123.68133 L 118.66342 120.25595 L 146.57934 84.57735" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_775">
+          <path d="M 106.33657 116.83057 L 106.33657 113.40514 L 77.91998 77.55135" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_774">
+          <path d="M 106.33657 109.97982 L 106.33657 106.55445 L 78.77427 71.82277" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_773">
+          <path d="M 106.33657 103.12907 L 106.33657 99.70369 L 81.14636 67.698116" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_772">
+          <path d="M 106.33657 96.27832 L 106.33657 92.85294 L 84.89919 65.62698" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_771">
+          <path d="M 106.33657 89.42756 L 106.33657 86.00219 L 90.1045 65.36162" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_770">
+          <path d="M 106.33657 82.57681 L 106.33657 79.15149 L 96.44916 66.917986" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_769">
+          <path d="M 106.33657 130.53203 L 106.33657 127.1067 L 81.29967 95.05812" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_768">
+          <path d="M 106.33657 123.68133 L 106.33657 120.25595 L 78.42065 84.57735" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_767">
+          <path d="M 106.37381 77.55135 L 109.67084 65.25 L 114.89875 65.25 L 118.62618 77.55135 L 118.79759 136.21206 L 118.79759 348.94138 L 106.2024 348.94138 L 106.2024 136.21206 Z" fill="#f3f3f3"/>
+          <path d="M 106.37381 77.55135 L 109.67084 65.25 L 114.89875 65.25 L 118.62618 77.55135 L 118.79759 136.21206 L 118.79759 348.94138 L 106.2024 348.94138 L 106.2024 136.21206 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

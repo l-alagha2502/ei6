@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="121.55 211.46545 369.03455 369.03455" width="369.03455" height="369.03455">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 121.55 211.46545 L 490.58455 211.46545 L 490.58455 580.5 L 121.55 580.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Circular_Field" stroke="none" stroke-dasharray="none" fill="none" stroke-opacity="1" fill-opacity="1">
+    <title>Circular Field</title>
+    <g id="Circular_Field_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_5">
+        <circle cx="306.06727" cy="395.98273" r="180.188569173196" fill="white"/>
+        <circle cx="306.06727" cy="395.98273" r="180.188569173196" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

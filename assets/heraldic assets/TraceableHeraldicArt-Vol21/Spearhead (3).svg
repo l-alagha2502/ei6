@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="58.5 63 108 351" width="108" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 58.5 63 L 166.5 63 L 166.5 414 L 58.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Spearhead_(3)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Spearhead (3)</title>
+    <g id="Spearhead_(3)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_770">
+          <path d="M 95.73675 375.9586 L 129.26325 375.9586 C 137.90412 375.9586 144.90894 382.96343 144.90894 391.6043 L 144.90894 391.6043 C 144.90894 400.2452 137.90412 407.25 129.26325 407.25 L 95.73675 407.25 C 87.09588 407.25 80.09106 400.2452 80.09106 391.6043 L 80.09106 391.6043 C 80.09106 382.96343 87.09588 375.9586 95.73675 375.9586 Z" fill="#f3f3f3"/>
+          <path d="M 95.73675 375.9586 L 129.26325 375.9586 C 137.90412 375.9586 144.90894 382.96343 144.90894 391.6043 L 144.90894 391.6043 C 144.90894 400.2452 137.90412 407.25 129.26325 407.25 L 95.73675 407.25 C 87.09588 407.25 80.09106 400.2452 80.09106 391.6043 L 80.09106 391.6043 C 80.09106 382.96343 87.09588 375.9586 95.73675 375.9586 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_769">
+          <rect x="97.97185" y="320.08113" width="29.05629" height="55.877483" fill="#f3f3f3"/>
+          <rect x="97.97185" y="320.08113" width="29.05629" height="55.877483" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_768">
+          <path d="M 112.5 69.75 C 123.6755 124.16981 161.67219 167.70566 161.67219 217.77188 C 161.67219 260.2675 129.26325 298.3132 127.02815 320.08113 L 97.97185 320.08113 C 95.73675 298.3132 63.327815 262.4828 63.327815 217.77188 C 63.327815 165.52887 101.3245 124.16981 112.5 69.75 Z" fill="#f3f3f3"/>
+          <path d="M 112.5 69.75 C 123.6755 124.16981 161.67219 167.70566 161.67219 217.77188 C 161.67219 260.2675 129.26325 298.3132 127.02815 320.08113 L 97.97185 320.08113 C 95.73675 298.3132 63.327815 262.4828 63.327815 217.77188 C 63.327815 165.52887 101.3245 124.16981 112.5 69.75 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_767">
+          <line x1="112.5" y1="71.92679" x2="112.5" y2="320.08113" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

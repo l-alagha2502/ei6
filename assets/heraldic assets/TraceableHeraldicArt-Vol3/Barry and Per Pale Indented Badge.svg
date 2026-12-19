@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Barry_and_Per_Pale_Indented" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Barry and Per Pale Indented</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Barry_and_Per_Pale_Indented_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_30">
+        <path d="M 426.5064 283.81775 L 606.4619 283.81775 L 606.4619 283.81775 L 572.50684 310.9818 L 606.4619 338.14587 L 426.5064 338.14587 L 426.5064 392.46875 L 606.45535 392.46875 L 572.50684 365.30994 L 606.4619 338.14587 L 752.4804 338.14587 L 752.4804 283.81775 L 606.4619 283.81775 L 572.50684 256.6537 L 606.4619 229.48962 L 752.4804 229.48962 L 752.4804 175.1615 L 606.4619 175.1615 L 572.50684 147.99744 L 606.4619 120.83337 L 752.4804 120.83337 L 752.4804 66.5 L 426.5064 66.5 L 426.5064 66.50525 L 606.4619 66.50525 L 606.4619 66.50525 L 572.50684 93.66931 L 606.4619 120.83337 L 606.4619 120.83337 L 426.5064 120.83337 L 426.5064 175.1615 L 606.4619 175.1615 L 606.4619 175.1615 L 572.50684 202.32556 L 606.4619 229.48962 L 606.4619 229.48962 L 426.5064 229.48962 Z" fill="#e1e1e1"/>
+        <path d="M 426.5064 283.81775 L 606.4619 283.81775 L 606.4619 283.81775 L 572.50684 310.9818 L 606.4619 338.14587 L 426.5064 338.14587 L 426.5064 392.46875 L 606.45535 392.46875 L 572.50684 365.30994 L 606.4619 338.14587 L 752.4804 338.14587 L 752.4804 283.81775 L 606.4619 283.81775 L 572.50684 256.6537 L 606.4619 229.48962 L 752.4804 229.48962 L 752.4804 175.1615 L 606.4619 175.1615 L 572.50684 147.99744 L 606.4619 120.83337 L 752.4804 120.83337 L 752.4804 66.5 L 426.5064 66.5 L 426.5064 66.50525 L 606.4619 66.50525 L 606.4619 66.50525 L 572.50684 93.66931 L 606.4619 120.83337 L 606.4619 120.83337 L 426.5064 120.83337 L 426.5064 175.1615 L 606.4619 175.1615 L 606.4619 175.1615 L 572.50684 202.32556 L 606.4619 229.48962 L 606.4619 229.48962 L 426.5064 229.48962 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

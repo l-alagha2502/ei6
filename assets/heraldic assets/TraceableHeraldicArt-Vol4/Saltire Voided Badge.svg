@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Saltire_Voided" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Saltire Voided</title>
+    <g id="Saltire_Voided_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_70">
+        <path d="M 483.65065 66.375 L 589.3594 172.08373 L 695.0681 66.375 L 671.34375 66.375 L 589.3594 148.35938 L 507.375 66.375 Z M 426.375 123.65065 L 426.375 147.375 L 508.3594 229.35937 L 426.375 311.34375 L 426.375 335.0681 L 532.0837 229.35937 Z M 483.65065 392.34375 L 507.375 392.34375 L 589.3594 310.35938 L 671.34375 392.34375 L 695.0681 392.34375 L 589.3594 286.63502 Z M 752.34375 335.0681 L 752.34375 311.34375 L 670.3594 229.35937 L 752.34375 147.375 L 752.34375 123.65065 L 646.635 229.35937 Z" fill="#f3f3f3"/>
+        <path d="M 483.65065 66.375 L 589.3594 172.08373 L 695.0681 66.375 L 671.34375 66.375 L 589.3594 148.35938 L 507.375 66.375 Z M 426.375 123.65065 L 426.375 147.375 L 508.3594 229.35937 L 426.375 311.34375 L 426.375 335.0681 L 532.0837 229.35937 Z M 483.65065 392.34375 L 507.375 392.34375 L 589.3594 310.35938 L 671.34375 392.34375 L 695.0681 392.34375 L 589.3594 286.63502 Z M 752.34375 335.0681 L 752.34375 311.34375 L 670.3594 229.35937 L 752.34375 147.375 L 752.34375 123.65065 L 646.635 229.35937 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_14">
+        <line x1="427.5" y1="67.5" x2="420.75" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_13">
+        <line x1="589.5" y1="67.5" x2="589.5" y2="58.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_12">
+        <line x1="751.5" y1="67.5" x2="758.25" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="420.75" y1="398.25" x2="427.5" y2="391.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="758.25" y1="398.25" x2="751.5" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="589.5" y1="400.5" x2="589.5" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="427.5" y1="229.5" x2="418.5" y2="229.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="760.5" y1="229.48438" x2="751.5" y2="229.48438" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_6">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_5">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="129 170.75 354 450.5" width="354" height="450.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 129 170.75 L 483 170.75 L 483 621.25 L 129 621.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="German_Tournament" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>German Tournament</title>
+    <g id="German_Tournament_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Group_35">
+        <g id="Line_18">
+          <line x1="400.7111" y1="553.5" x2="197.7889" y2="206.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_19">
+          <line x1="306" y1="621" x2="306" y2="171" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_17">
+          <line x1="187.375" y1="391.5" x2="424.625" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_34">
+          <line x1="211.2889" y1="553.5" x2="414.2111" y2="206.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+      </g>
+    </g>
+    <g id="German_Tournament_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_33">
+        <path d="M 306 612 C 306 612 315 589.5 333 580.5 C 351 571.5 373.5 580.5 373.5 580.5 C 373.5 580.5 378 553.5 396 544.5 C 414 535.5 445.5 549 445.5 549 C 445.5 549 405 495 409.5 405 C 414 315 481.5 274.5 481.5 274.5 L 481.5 274.5 C 481.5 274.5 450 274.5 432 261 C 414 247.5 409.5 216 409.5 216 C 409.5 216 368.68812 228.0792 346.5 220.5 C 324.3119 212.9208 306 180.00002 306 180 C 306 180.00002 290.099 212.78218 265.5 220.5 C 240.90098 228.21782 202.5 216 202.5 216 C 202.5 216 198 247.5 180 261 C 162 274.5 130.5 274.5 130.5 274.5 L 130.5 274.5 C 130.5 274.5 157.5 292.5 162 315 C 189 306 207 319.5 207 333 C 207 346.5 198 355.5 175.5 346.5 C 175.5 346.5 198 360 202.5 405 C 207 495 166.5 549 166.5 549 C 166.5 549 198 535.5 216 544.5 C 234 553.5 238.5 580.5 238.5 580.5 C 238.5 580.5 261 571.5 279 580.5 C 297 589.5 306 612 306 612 Z" fill="white"/>
+        <path d="M 306 612 C 306 612 315 589.5 333 580.5 C 351 571.5 373.5 580.5 373.5 580.5 C 373.5 580.5 378 553.5 396 544.5 C 414 535.5 445.5 549 445.5 549 C 445.5 549 405 495 409.5 405 C 414 315 481.5 274.5 481.5 274.5 L 481.5 274.5 C 481.5 274.5 450 274.5 432 261 C 414 247.5 409.5 216 409.5 216 C 409.5 216 368.68812 228.0792 346.5 220.5 C 324.3119 212.9208 306 180.00002 306 180 C 306 180.00002 290.099 212.78218 265.5 220.5 C 240.90098 228.21782 202.5 216 202.5 216 C 202.5 216 198 247.5 180 261 C 162 274.5 130.5 274.5 130.5 274.5 L 130.5 274.5 C 130.5 274.5 157.5 292.5 162 315 C 189 306 207 319.5 207 333 C 207 346.5 198 355.5 175.5 346.5 C 175.5 346.5 198 360 202.5 405 C 207 495 166.5 549 166.5 549 C 166.5 549 198 535.5 216 544.5 C 234 553.5 238.5 580.5 238.5 580.5 C 238.5 580.5 261 571.5 279 580.5 C 297 589.5 306 612 306 612 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

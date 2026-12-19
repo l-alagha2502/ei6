@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="161 189 290 434" width="290" height="434">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 161 189 L 451 189 L 451 623 L 161 623 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Narrow_English" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Narrow English</title>
+    <g id="Narrow_English_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_54">
+        <path d="M 450 190 L 162 190 L 162 478 L 306 622 L 450 478 Z" fill="white"/>
+        <path d="M 450 190 L 162 190 L 162 478 L 306 622 L 450 478 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

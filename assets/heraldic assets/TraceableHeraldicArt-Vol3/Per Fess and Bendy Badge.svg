@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Fess_and_Bendy" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Fess and Bendy</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Fess_and_Bendy_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_20">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#e1e1e1"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_52">
+        <title>rect13</title>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f3f3f3"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_50">
+        <title>rect5</title>
+        <rect x="426.5" y="229.49996" width="325.96875" height="162.96876" fill="#e1e1e1"/>
+        <rect x="426.5" y="229.49996" width="325.96875" height="162.96876" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_40">
+        <title>rect8</title>
+        <path d="M 426.5 229.49998 L 426.5 229.5332 L 589.43554 392.46874 L 679.8926 392.46875 L 516.92384 229.5 Z M 607.3789 229.5 L 752.4688 374.58985 L 752.46875 284.1328 L 697.8359 229.49999 Z M 426.5 319.98632 L 426.5 392.46875 L 498.9824 392.46875 Z" fill="#f3f3f3"/>
+        <path d="M 426.5 229.49998 L 426.5 229.5332 L 589.43554 392.46874 L 679.8926 392.46875 L 516.92384 229.5 Z M 607.3789 229.5 L 752.4688 374.58985 L 752.46875 284.1328 L 697.8359 229.49999 Z M 426.5 319.98632 L 426.5 392.46875 L 498.9824 392.46875 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

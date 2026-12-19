@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Bendy_and_Per_Pale_(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Bendy and Per Pale (2)</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Bendy_and_Per_Pale_(2)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 529)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Multi-part field division. Must use two contrasting tinctures.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Source: Viking Answer Lady SVG Images For Heralds. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="44" xml:space="preserve">Artist: Gunnvôr silfrahárr. Adapted by Mathghamhain Ua Ruadháin.</tspan>
+        </text>
+      </g>
+      <g id="Graphic_40">
+        <title>path18</title>
+        <path d="M 401.5451 66.50325 L 401.5451 66.56817 L 401.4802 66.50325 Z" fill="white"/>
+        <path d="M 401.5451 66.50325 L 401.5451 66.56817 L 401.4802 66.50325 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.16"/>
+      </g>
+      <g id="Graphic_116">
+        <path d="M 322.67606 66.5 L 401.46933 145.29327 C 401.4517 90.31722 401.4167 66.5 401.4167 66.5 Z M 220.48603 123.22166 L 386.9435 289.67913 C 394.6968 267.69543 399.6152 245.7073 401.0451 224.32488 L 243.22022 66.5 L 220.48603 66.5 Z M 220.48603 282.13334 L 330.79824 392.44556 C 342.3573 376.8578 352.87195 360.69966 362.0512 344.2427 L 220.48603 202.6775 Z M 220.48603 441.04503 L 254.03338 474.5924 C 268.1158 462.5974 281.74518 449.57014 294.6557 435.75885 L 220.48603 361.5892 Z" fill="#e1e1e1"/>
+        <path d="M 322.67606 66.5 L 401.46933 145.29327 C 401.4517 90.31722 401.4167 66.5 401.4167 66.5 Z M 220.48603 123.22166 L 386.9435 289.67913 C 394.6968 267.69543 399.6152 245.7073 401.0451 224.32488 L 243.22022 66.5 L 220.48603 66.5 Z M 220.48603 282.13334 L 330.79824 392.44556 C 342.3573 376.8578 352.87195 360.69966 362.0512 344.2427 L 220.48603 202.6775 Z M 220.48603 441.04503 L 254.03338 474.5924 C 268.1158 462.5974 281.74518 449.57014 294.6557 435.75885 L 220.48603 361.5892 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+      <g id="Graphic_115">
+        <path d="M 84.30853 66.5 L 220.48603 202.6775 L 220.48603 123.22166 L 163.76437 66.5 Z M 39.414904 180.51807 L 220.48603 361.5892 L 220.48603 282.13334 L 39.389244 101.03656 C 39.40005 119.37938 39.410775 145.5023 39.414904 180.51807 Z M 220.48603 441.04503 L 47.07248 267.6315 C 70.01032 355.25637 141.48162 445.5936 220.32417 500.6979 C 220.37812 500.6602 220.43208 500.62243 220.48603 500.58466 Z" fill="#e1e1e1"/>
+        <path d="M 84.30853 66.5 L 220.48603 202.6775 L 220.48603 123.22166 L 163.76437 66.5 Z M 39.414904 180.51807 L 220.48603 361.5892 L 220.48603 282.13334 L 39.389244 101.03656 C 39.40005 119.37938 39.410775 145.5023 39.414904 180.51807 Z M 220.48603 441.04503 L 47.07248 267.6315 C 70.01032 355.25637 141.48162 445.5936 220.32417 500.6979 C 220.37812 500.6602 220.43208 500.62243 220.48603 500.58466 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

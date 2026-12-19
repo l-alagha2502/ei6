@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Chauss" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Chaussé</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Chauss_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_4">
+        <path d="M 220.4449 499.1068 C 219.20335 490.2838 39.410662 65.88076 39.410655 65.88075 L 39.410655 65.88075 C 39.410734 66.22603 39.410812 66.61378 39.41089 67.042216 C 39.41587 72.14441 39.41474 86.74707 39.4138 104.9078 C 39.4138 104.91249 39.4138 104.91719 39.4138 104.92189 C 39.411807 143.30949 39.410655 197.58444 39.410655 211.5 C 39.410655 211.50232 39.410655 211.50464 39.410655 211.50696 C 39.416667 216.32572 39.60325 221.18693 39.96879 226.0766 C 47.40539 325.55187 128.91009 436.8072 220.32415 500.6979 C 220.3644 500.66976 220.40467 500.6416 220.44492 500.6134 C 220.48517 500.6416 220.52542 500.66977 220.56567 500.6979 C 311.97974 436.8072 393.48444 325.55185 400.92103 226.07657 C 401.2901 221.1869 401.479 216.32794 401.47917 211.50696 C 401.47917 211.50464 401.47917 211.50232 401.47917 211.5 C 401.47917 197.58444 401.478 143.30948 401.476 104.92189 C 401.476 104.91718 401.476 104.91248 401.476 104.90778 C 401.47685 87.45516 401.4778 73.13462 401.47893 67.04221 C 401.479 66.61378 401.4791 66.22603 401.47917 65.88075 C 401.47917 65.88075 221.68646 490.28385 220.4449 499.1068 Z" fill="#e1e1e1"/>
+        <path d="M 220.4449 499.1068 C 219.20335 490.2838 39.410662 65.88076 39.410655 65.88075 L 39.410655 65.88075 C 39.410734 66.22603 39.410812 66.61378 39.41089 67.042216 C 39.41587 72.14441 39.41474 86.74707 39.4138 104.9078 C 39.4138 104.91249 39.4138 104.91719 39.4138 104.92189 C 39.411807 143.30949 39.410655 197.58444 39.410655 211.5 C 39.410655 211.50232 39.410655 211.50464 39.410655 211.50696 C 39.416667 216.32572 39.60325 221.18693 39.96879 226.0766 C 47.40539 325.55187 128.91009 436.8072 220.32415 500.6979 C 220.3644 500.66976 220.40467 500.6416 220.44492 500.6134 C 220.48517 500.6416 220.52542 500.66977 220.56567 500.6979 C 311.97974 436.8072 393.48444 325.55185 400.92103 226.07657 C 401.2901 221.1869 401.479 216.32794 401.47917 211.50696 C 401.47917 211.50464 401.47917 211.50232 401.47917 211.5 C 401.47917 197.58444 401.478 143.30948 401.476 104.92189 C 401.476 104.91718 401.476 104.91248 401.476 104.90778 C 401.47685 87.45516 401.4778 73.13462 401.47893 67.04221 C 401.479 66.61378 401.4791 66.22603 401.47917 65.88075 C 401.47917 65.88075 221.68646 490.28385 220.4449 499.1068 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+      <g id="Graphic_3">
+        <text transform="translate(36 501)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Unequal field division. Must use two contrasting tinctures.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">The central area is blazoned first, then the corners, as “</tspan>
+          <tspan font-family="Cochin" font-style="italic" font-size="12" fill="black" y="30" xml:space="preserve">tincture</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" y="30" xml:space="preserve"> chaussé </tspan>
+          <tspan font-family="Cochin" font-style="italic" font-size="12" fill="black" y="30" xml:space="preserve">tincture</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" y="30" xml:space="preserve">.” Term is French, </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="44" xml:space="preserve">suggesting the lower corners are “shod.” Corners are typically not charged. Issues from chief corners </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="58" xml:space="preserve">of device and reaches the center base. Similar to a pile throughout, but stretches the full width of the </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="72" xml:space="preserve">chief and is treated as a field division rather than a charge.</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

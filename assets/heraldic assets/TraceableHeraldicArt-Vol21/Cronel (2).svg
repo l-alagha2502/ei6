@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="63 81 238.5 315" width="238.5" height="315">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 81 L 301.5 81 L 301.5 396 L 63 396 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cronel_(2)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Cronel (2)</title>
+    <g id="Cronel_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_339">
+        <g id="Graphic_338">
+          <path d="M 104.20597 372.68176 C 106.1589 369.4648 113.65687 366.3454 126.69985 363.87784 C 157.37936 358.07358 207.12064 358.07358 237.80015 363.87784 C 250.84313 366.3454 258.3411 369.4648 260.29403 372.68176 L 218.34507 236.37676 L 294.7817 108.9824 L 214.0986 155.69366 L 182.48592 87.75 L 150.4014 155.69366 L 69.71831 108.9824 L 146.15493 236.37676 Z M 103.69026 374.35783 C 103.69026 374.3577 103.69026 374.3576 103.69026 374.35745 Z M 260.80974 374.35745 C 260.80974 374.3576 260.80974 374.3577 260.80974 374.35783 Z" fill="#f3f3f3"/>
+          <path d="M 104.20597 372.68176 C 106.1589 369.4648 113.65687 366.3454 126.69985 363.87784 C 157.37936 358.07358 207.12064 358.07358 237.80015 363.87784 C 250.84313 366.3454 258.3411 369.4648 260.29403 372.68176 L 218.34507 236.37676 L 294.7817 108.9824 L 214.0986 155.69366 L 182.48592 87.75 L 150.4014 155.69366 L 69.71831 108.9824 L 146.15493 236.37676 Z M 103.69026 374.35783 C 103.69026 374.3577 103.69026 374.3576 103.69026 374.35745 Z M 260.80974 374.35745 C 260.80974 374.3576 260.80974 374.3577 260.80974 374.35783 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_337">
+          <line x1="146.15493" y1="164.18662" x2="150.4014" y2="155.69366" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_336">
+          <line x1="218.34507" y1="164.18662" x2="214.0986" y2="155.69366" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_335">
+          <path d="M 214.0986 223.63732 C 214.0986 223.63732 218.34507 236.37676 218.34507 236.37676" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_334">
+          <path d="M 150.4014 223.63732 C 150.4014 223.63732 146.15493 236.37676 146.15493 236.37676" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_333">
+          <ellipse cx="182.25" cy="374.38732" rx="78.5599846858775" ry="14.8626998054363" fill="#e1e1e1"/>
+          <ellipse cx="182.25" cy="374.38732" rx="78.5599846858775" ry="14.8626998054363" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

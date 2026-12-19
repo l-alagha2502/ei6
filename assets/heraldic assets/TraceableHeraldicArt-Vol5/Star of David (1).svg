@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="49.5 60.74866 265.5 308.25134" width="265.5" height="308.25134">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 49.5 60.74866 L 315 60.74866 L 315 369 L 49.5 369 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Star_of_David_(1)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Star of David (1)</title>
+    <g id="Star_of_David_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_3">
+        <g id="Group_7">
+          <g id="Graphic_9">
+            <path d="M 67.5 281.42038 L 182.1013 81.4037 L 296.7026 281.42038 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="20"/>
+          </g>
+          <g id="Graphic_8">
+            <path d="M 67.7974 148.32828 L 182.3987 348.34496 L 297 148.32828 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="20"/>
+          </g>
+        </g>
+        <g id="Group_4">
+          <g id="Graphic_6">
+            <path d="M 67.5 281.42038 L 182.1013 81.4037 L 296.7026 281.42038 Z" stroke="#f3f3f3" stroke-linecap="round" stroke-linejoin="miter" stroke-width="16"/>
+          </g>
+          <g id="Graphic_5">
+            <path d="M 67.7974 148.32828 L 182.3987 348.34496 L 297 148.32828 Z" stroke="#f3f3f3" stroke-linecap="round" stroke-linejoin="miter" stroke-width="16"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

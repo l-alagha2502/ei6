@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="63 81 238.5 315" width="238.5" height="315">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 81 L 301.5 81 L 301.5 347.53846 L 268.47692 396 L 63 396 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Pennon_(5)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Pennon (5)</title>
+    <g id="Pennon_(5)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <g id="Graphic_59">
+          <path d="M 77.47826 87.5788 C 125.67188 93.10614 121.04076 109.21104 139.21875 110.20014 C 157.39674 111.18924 161.76223 102.70624 181.00272 105.80154 C 200.2432 108.89685 203.62704 121.90644 218.4212 123.39591 C 233.21535 124.88538 237.75408 116.48384 255.21603 118.99732 C 272.678 121.5108 282.15965 147.79763 297 130.30799 C 287.64538 157.39773 267.7235 132.6702 250.85054 137.22006 C 233.97758 141.76993 233.6542 155.36135 216.55027 158.58465 C 199.44633 161.80796 192.07813 145.76124 173.51902 149.78747 C 154.95992 153.8137 154.25543 170.19787 133.60598 169.89532 C 112.95652 169.59277 110.67114 165.0285 77.47826 168.0102 C 77.47826 168.0102 77.49847 87.79699 77.47826 87.5788 Z" fill="#f3f3f3"/>
+          <path d="M 77.47826 87.5788 C 125.67188 93.10614 121.04076 109.21104 139.21875 110.20014 C 157.39674 111.18924 161.76223 102.70624 181.00272 105.80154 C 200.2432 108.89685 203.62704 121.90644 218.4212 123.39591 C 233.21535 124.88538 237.75408 116.48384 255.21603 118.99732 C 272.678 121.5108 282.15965 147.79763 297 130.30799 C 287.64538 157.39773 267.7235 132.6702 250.85054 137.22006 C 233.97758 141.76993 233.6542 155.36135 216.55027 158.58465 C 199.44633 161.80796 192.07813 145.76124 173.51902 149.78747 C 154.95992 153.8137 154.25543 170.19787 133.60598 169.89532 C 112.95652 169.59277 110.67114 165.0285 77.47826 168.0102 C 77.47826 168.0102 77.49847 87.79699 77.47826 87.5788 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_58">
+          <line x1="109.28397" y1="114.39538" x2="109.28397" y2="158.55252" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_57">
+          <line x1="101.35898" y1="113.1481" x2="101.35898" y2="157.30524" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_56">
+          <line x1="93.43399" y1="109.40625" x2="93.43399" y2="153.56339" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_55">
+          <line x1="85.509" y1="105.04076" x2="85.509" y2="149.1979" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_54">
+          <rect x="67.5" y="87.5788" width="9.978261" height="301.8424" fill="#f3f3f3"/>
+          <rect x="67.5" y="87.5788" width="9.978261" height="301.8424" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

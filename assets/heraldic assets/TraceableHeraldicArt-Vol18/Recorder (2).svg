@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="81 63 63 351" width="63" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 81 63 L 144 63 L 144 414 L 81 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Recorder_(2)" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Recorder (2)</title>
+    <g id="Recorder_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_791">
+        <g id="Graphic_789">
+          <title>path1</title>
+          <path d="M 90.10354 109.859 C 93.22959 208.06193 89.6465 307.38303 87.16629 406.52035 C 96.41414 411.6294 126.01711 413.155 137.83371 405.05173 C 122.71498 306.77656 128.8904 183.53485 133.42786 73.87785 L 126.9108 66.25932 C 119.7523 81.10908 94.07032 96.2095 90.10354 109.859 Z" fill="#f5f5f5"/>
+          <path d="M 90.10354 109.859 C 93.22959 208.06193 89.6465 307.38303 87.16629 406.52035 C 96.41414 411.6294 126.01711 413.155 137.83371 405.05173 C 122.71498 306.77656 128.8904 183.53485 133.42786 73.87785 L 126.9108 66.25932 C 119.7523 81.10908 94.07032 96.2095 90.10354 109.859 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_788">
+          <title>path2</title>
+          <path d="M 90.10354 109.859 C 100.67879 129.73248 125.40173 82.11547 133.42786 73.87785" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Group_790">
+          <g id="Graphic_787">
+            <title>path3</title>
+            <ellipse cx="119.47595" cy="351.99783" rx="3.48798079346809" ry="4.03871454194323" fill="#ccc"/>
+            <ellipse cx="119.47595" cy="351.99783" rx="3.48798079346809" ry="4.03871454194323" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_786">
+            <title>ellipse3</title>
+            <ellipse cx="118.55803" cy="311.61077" rx="3.48798079346795" ry="4.03871454194344" fill="#ccc"/>
+            <ellipse cx="118.55803" cy="311.61077" rx="3.48798079346795" ry="4.03871454194344" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_785">
+            <title>ellipse4</title>
+            <ellipse cx="120.21026" cy="269.38793" rx="3.48798079346804" ry="4.03871454194342" fill="#ccc"/>
+            <ellipse cx="120.21026" cy="269.38793" rx="3.48798079346804" ry="4.03871454194342" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_784">
+            <title>ellipse5</title>
+            <ellipse cx="120.3938" cy="227.3487" rx="3.48798079346795" ry="4.03871454194333" fill="#ccc"/>
+            <ellipse cx="120.3938" cy="227.3487" rx="3.48798079346795" ry="4.03871454194333" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g id="Graphic_783">
+          <title>path5</title>
+          <path d="M 130.34418 150.4442 L 117.45657 150.43199 L 117.64024 142.53815 L 130.63402 142.55035 Z" fill="#e1e1e1"/>
+          <path d="M 130.34418 150.4442 L 117.45657 150.43199 L 117.64024 142.53815 L 130.63402 142.55035 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_782">
+          <title>path6</title>
+          <path d="M 117.64024 142.53815 L 119.1088 123.44376 L 132.14279 105.8203" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_781">
+          <title>path7</title>
+          <path d="M 133.42786 73.87785 L 131.57769 76.05929 L 125.39892 68.98604 L 126.9108 66.25932 Z" fill="#e1e1e1"/>
+          <path d="M 133.42786 73.87785 L 131.57769 76.05929 L 125.39892 68.98604 L 126.9108 66.25932 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

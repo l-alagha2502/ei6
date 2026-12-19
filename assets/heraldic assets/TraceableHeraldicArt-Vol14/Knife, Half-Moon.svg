@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="36 63 292.5 351" width="292.5" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 63 L 328.5 63 L 328.5 360 L 288 414 L 36 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Knife,_Half-Moon" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Knife, Half-Moon</title>
+    <g id="Knife,_Half-Moon_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <g id="Graphic_56">
+          <path d="M 42.75 212.34375 C 42.75 212.34375 163.65 133.29375 163.65 207.69375 C 163.65 207.69375 182.25 198.39375 200.85 207.69375 C 200.85 133.29375 321.75 212.34375 321.75 212.34375 C 321.75 212.34375 317.1 68.19375 182.25 68.19375 C 47.4 68.19375 42.75 212.34375 42.75 212.34375 Z" fill="#f3f3f3"/>
+          <path d="M 42.75 212.34375 C 42.75 212.34375 163.65 133.29375 163.65 207.69375 C 163.65 207.69375 182.25 198.39375 200.85 207.69375 C 200.85 133.29375 321.75 212.34375 321.75 212.34375 C 321.75 212.34375 317.1 68.19375 182.25 68.19375 C 47.4 68.19375 42.75 212.34375 42.75 212.34375 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_55">
+          <path d="M 163.65 207.69375 C 182.25 198.39375 200.85 207.69375 200.85 207.69375 L 200.85 226.29375 C 200.85 226.29375 182.25 216.99375 163.65 226.29375 Z" fill="#ccc"/>
+          <path d="M 163.65 207.69375 C 182.25 198.39375 200.85 207.69375 200.85 207.69375 L 200.85 226.29375 C 200.85 226.29375 182.25 216.99375 163.65 226.29375 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_54">
+          <path d="M 163.65 226.29375 C 182.25 216.99375 200.85 226.29375 200.85 226.29375 C 200.85 226.29375 214.8 351.84375 214.8 384.39375 C 214.8 416.94375 149.7 416.94375 149.7 384.39375 C 149.7 351.84375 163.65 226.29375 163.65 226.29375 Z" fill="#e1e1e1"/>
+          <path d="M 163.65 226.29375 C 182.25 216.99375 200.85 226.29375 200.85 226.29375 C 200.85 226.29375 214.8 351.84375 214.8 384.39375 C 214.8 416.94375 149.7 416.94375 149.7 384.39375 C 149.7 351.84375 163.65 226.29375 163.65 226.29375 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

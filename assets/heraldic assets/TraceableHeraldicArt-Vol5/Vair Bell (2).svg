@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="63 81 238.5 256.5" width="238.5" height="256.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 81 L 301.5 81 L 301.5 327.7841 L 287.94886 337.5 L 63 337.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Vair_Bell_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Vair Bell (2)</title>
+    <g id="Vair_Bell_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_113">
+        <title>path15</title>
+        <path d="M 181.65817 332.85604 L 182.37248 332.85604 L 239.2398 332.85604 L 297 332.85604 L 239.31916 277.0602 L 239.2398 141.36043 L 181.91612 85.64396 L 124.53291 141.4398 L 124.65196 277.0602 L 67.03065 332.85604 L 124.65196 332.85604 Z" fill="#f3f3f3"/>
+        <path d="M 181.65817 332.85604 L 182.37248 332.85604 L 239.2398 332.85604 L 297 332.85604 L 239.31916 277.0602 L 239.2398 141.36043 L 181.91612 85.64396 L 124.53291 141.4398 L 124.65196 277.0602 L 67.03065 332.85604 L 124.65196 332.85604 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

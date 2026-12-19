@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="40.5 81 283.5 315" width="283.5" height="315">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 81 L 324 81 L 324 347.53846 L 284.74615 396 L 40.5 396 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Couped_and_Pierced" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross Couped and Pierced</title>
+    <g id="Cross_Couped_and_Pierced_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_53">
+        <path d="M 142.29217 278.45783 L 142.29217 389.25 L 222.20783 389.25 L 222.20783 278.45783 L 316.6536 278.45783 L 316.6536 198.54217 L 222.20783 198.54217 L 222.20783 87.75 L 142.29217 87.75 L 142.29217 198.54217 L 47.846386 198.54217 L 47.846386 278.45783 Z M 217.66713 237.59187 C 217.16563 257.15226 200.90226 273.41563 181.34187 273.91713 C 161.78147 274.41873 146.33127 258.96853 146.83287 239.40813 C 147.33437 219.84774 163.59774 203.58437 183.15813 203.08287 C 202.71853 202.58127 218.16873 218.03147 217.66713 237.59187" fill="#f3f3f3"/>
+        <path d="M 142.29217 278.45783 L 142.29217 389.25 L 222.20783 389.25 L 222.20783 278.45783 L 316.6536 278.45783 L 316.6536 198.54217 L 222.20783 198.54217 L 222.20783 87.75 L 142.29217 87.75 L 142.29217 198.54217 L 47.846386 198.54217 L 47.846386 278.45783 Z M 217.66713 237.59187 C 217.16563 257.15226 200.90226 273.41563 181.34187 273.91713 C 161.78147 274.41873 146.33127 258.96853 146.83287 239.40813 C 147.33437 219.84774 163.59774 203.58437 183.15813 203.08287 C 202.71853 202.58127 218.16873 218.03147 217.66713 237.59187" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

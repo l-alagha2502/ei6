@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="40.5 99 283.5 279" width="283.5" height="279">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 99 L 324 99 L 324 378 L 40.5 378 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Keystone_(1)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Keystone (1)</title>
+    <g id="Keystone_(1)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <g id="Graphic_64">
+          <path d="M 46.01558 107.18551 C 51.061544 102.13955 146.93489 105.50352 182.25665 105.50352 C 217.5784 105.50352 313.45176 102.13955 318.49772 107.18551 C 323.5437 112.23148 308.4058 182.875 298.31386 238.38062 C 288.22193 293.88624 278.13 364.52976 273.08403 369.57572 C 268.03806 374.6217 202.4405 371.81838 177.21068 371.81838 C 151.98086 371.81838 95.92927 374.6217 90.8833 369.57572 C 85.83734 364.52976 67.5 279 61.153475 238.38062 C 54.80695 197.76124 40.969613 112.23148 46.01558 107.18551 Z" fill="#f3f3f3"/>
+          <path d="M 46.01558 107.18551 C 51.061544 102.13955 146.93489 105.50352 182.25665 105.50352 C 217.5784 105.50352 313.45176 102.13955 318.49772 107.18551 C 323.5437 112.23148 308.4058 182.875 298.31386 238.38062 C 288.22193 293.88624 278.13 364.52976 273.08403 369.57572 C 268.03806 374.6217 202.4405 371.81838 177.21068 371.81838 C 151.98086 371.81838 95.92927 374.6217 90.8833 369.57572 C 85.83734 364.52976 67.5 279 61.153475 238.38062 C 54.80695 197.76124 40.969613 112.23148 46.01558 107.18551 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_63">
+          <path d="M 56.10751 127.36938 C 61.153475 117.27744 71.24541 112.23148 76.29137 112.23148" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_62">
+          <path d="M 106.56717 127.36938 C 106.56717 127.36938 107.96444 122.18324 121.70506 122.32341" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_61">
+          <path d="M 192.34858 157.64517 C 197.39455 152.5992 194.09627 149.62506 202.4405 147.55324" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_60">
+          <path d="M 202.4405 268.6564 C 217.5784 253.51852 227.67034 253.51852 227.67034 253.51852" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_59">
+          <path d="M 177.21068 344.90656 C 177.21068 344.90656 192.434 325.3184 212.53244 319.67673" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_58">
+          <path d="M 242.80824 349.39186 C 247.8542 334.25397 257.47964 330.41255 257.94613 329.208" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_57">
+          <path d="M 121.70506 334.25397 C 126.75103 319.11607 137.59197 320.44107 136.84296 319.11607" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_56">
+          <path d="M 111.61313 258.56448 C 121.70506 248.47255 143.00368 248.3521 146.93489 243.42658" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_55">
+          <path d="M 124.3621 202.5 C 129.40807 192.40807 138.73566 190.97356 139.5 192.40807" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_54">
+          <path d="M 250.3621 184.5 C 265.5 179.45403 264.14214 175.22497 265.5 174.40807" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

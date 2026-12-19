@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="39.22039 66.33334 362.53125 434.53125" width="362.53125" height="434.53125">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 220.48601 66.33334 L 401.75164 283.59896 L 220.48601 500.8646 L 39.22039 283.59896 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Chevron_Urdy" stroke-opacity="1" fill="none" fill-opacity="1" stroke="none" stroke-dasharray="none">
+    <title>Per Chevron Urdy</title>
+    <g id="L_C_Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_5">
+        <title>Diamond</title>
+        <path d="M 220.48601 67.59896 L 400.486 283.59896 L 220.48601 499.59896 L 40.486014 283.59896 Z" fill="#f3f3f3"/>
+        <path d="M 220.48601 67.59896 L 400.486 283.59896 L 220.48601 499.59896 L 40.486014 283.59896 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Chevron_Urdy_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 538.5)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Artist: Ursula Messerschmitt. Adapted by Mathghamhain Ua Ruadháin.</tspan>
+        </text>
+      </g>
+      <g id="Graphic_54">
+        <path d="M 106.16046 362.4083 L 220.48601 499.59896 L 334.84064 362.3734 L 334.84064 339.04165 L 357.75015 315.98436 L 357.75015 294.37815 L 335.87566 294.37815 L 312.97167 317.45655 L 288.39598 317.23656 L 288.1753 292.5093 L 311.61776 268.89314 L 310.8895 247.61137 L 289.6936 247.38693 L 266.31957 270.7631 L 241.95242 270.3709 L 241.95242 245.49142 L 264.86193 222.65078 L 264.86193 200.8457 L 243.36372 200.8457 L 220.50055 223.4852 L 197.59766 200.8457 L 176.13917 200.8457 L 176.13917 222.60968 L 199.04868 245.48697 L 199.04868 270.36422 L 174.68043 270.77754 L 151.30638 247.38693 L 130.11051 247.61137 L 129.88872 269.40202 L 152.82581 292.5093 L 152.60402 317.23656 L 128.02833 317.45655 L 105.12434 294.37815 L 83.24985 294.37815 L 83.24985 315.98436 L 106.16046 339.04165 Z" fill="#e1e1e1"/>
+        <path d="M 106.16046 362.4083 L 220.48601 499.59896 L 334.84064 362.3734 L 334.84064 339.04165 L 357.75015 315.98436 L 357.75015 294.37815 L 335.87566 294.37815 L 312.97167 317.45655 L 288.39598 317.23656 L 288.1753 292.5093 L 311.61776 268.89314 L 310.8895 247.61137 L 289.6936 247.38693 L 266.31957 270.7631 L 241.95242 270.3709 L 241.95242 245.49142 L 264.86193 222.65078 L 264.86193 200.8457 L 243.36372 200.8457 L 220.50055 223.4852 L 197.59766 200.8457 L 176.13917 200.8457 L 176.13917 222.60968 L 199.04868 245.48697 L 199.04868 270.36422 L 174.68043 270.77754 L 151.30638 247.38693 L 130.11051 247.61137 L 129.88872 269.40202 L 152.82581 292.5093 L 152.60402 317.23656 L 128.02833 317.45655 L 105.12434 294.37815 L 83.24985 294.37815 L 83.24985 315.98436 L 106.16046 339.04165 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Loz___Circle_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Group_41">
+        <g id="Line_25">
+          <line x1="123.31161" y1="167.05098" x2="130.56503" y2="175.65047" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_34">
+          <line x1="317.6884" y1="167.05098" x2="310.43497" y2="175.65047" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_37">
+          <line x1="317.6884" y1="399.949" x2="310.43497" y2="391.34953" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_40">
+          <line x1="123.31161" y1="399.949" x2="130.56503" y2="391.34953" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+      </g>
+      <g id="Graphic_39">
+        <title>Diamond</title>
+        <path d="M 220.5 499.5 L 400.5 283.5 L 220.5 67.5 L 40.5 283.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

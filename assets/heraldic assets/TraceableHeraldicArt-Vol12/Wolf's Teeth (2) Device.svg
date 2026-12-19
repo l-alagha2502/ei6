@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="38.381847 65.682295 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.682295 L 402.53773 65.682295 C 402.53773 65.682295 402.6006 108.40762 402.6006 211.45107 C 402.6006 314.4945 316.7932 434.79565 220.39472 502.1823 C 123.9309 434.79565 38.437823 314.99717 38.437823 211.45107 C 38.437823 107.90497 38.381847 65.682295 38.381847 65.682295 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Wolf_s_Teeth_(2)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Wolf&apos;s Teeth (2)</title>
+    <g id="Wolf_s_Teeth_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_17">
+        <path d="M 131.86805 419.73063 C 158.50835 450.7738 188.97521 478.59687 220.5872 500.6979 C 249.34308 480.6073 277.11875 455.83326 301.9186 428.21477 C 288.92773 393.6528 277.11432 342.38623 283.5696 277.83333 C 247.81507 345.3697 247.28537 410.39 251.70392 448.99165 C 236.19922 416.07825 216.68132 356.92943 224.59093 277.83333 C 188.8364 345.36968 188.30668 410.38996 192.72524 448.99163 L 192.72524 448.99163 C 177.22053 416.07824 157.70264 356.92942 165.61225 277.83333 C 137.77284 330.41887 131.28878 381.479 131.86805 419.73064 Z" fill="#f3f3f3"/>
+        <path d="M 131.86805 419.73063 C 158.50835 450.7738 188.97521 478.59687 220.5872 500.6979 C 249.34308 480.6073 277.11875 455.83326 301.9186 428.21477 C 288.92773 393.6528 277.11432 342.38623 283.5696 277.83333 C 247.81507 345.3697 247.28537 410.39 251.70392 448.99165 C 236.19922 416.07825 216.68132 356.92943 224.59093 277.83333 C 188.8364 345.36968 188.30668 410.38996 192.72524 448.99163 L 192.72524 448.99163 C 177.22053 416.07824 157.70264 356.92942 165.61225 277.83333 C 137.77284 330.41887 131.28878 381.479 131.86805 419.73064 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_26">
+        <text transform="translate(36 499.66667)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">A wild canid.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Wolf&apos;s teeth are presented in several ways: as a field division, as straight or curving piles, or as naturalistic teeth.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="49" xml:space="preserve">Blazoned “</tspan>
+          <tspan font-family="Cochin" font-style="italic" font-size="12" fill="black" y="49" xml:space="preserve">number</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" y="49" xml:space="preserve"> wolf’s teeth issuant from </tspan>
+          <tspan font-family="Cochin" font-style="italic" font-size="12" fill="black" y="49" xml:space="preserve">side</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" y="49" xml:space="preserve">.” May have three or four teeth, and </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="63" xml:space="preserve">may issue from dexter, sinister, base, all of which must be explicitly blazoned. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="77" xml:space="preserve">(May also issue from chief, but this would be considered a Step From Core Practice.)</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

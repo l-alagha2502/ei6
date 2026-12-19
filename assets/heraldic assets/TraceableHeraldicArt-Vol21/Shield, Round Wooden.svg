@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="33.75 60.75 297 297" width="297" height="297">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 33.75 60.75 L 330.75 60.75 L 330.75 310.5 L 253.07308 357.75 L 33.75 357.75 Z"/>
+    </clipPath>
+    <radialGradient cx="0" cy="0" r="1" id="Gradient" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="white"/>
+      <stop offset=".4694602" stop-color="#f3f3f3"/>
+      <stop offset="1" stop-color="#c4c4c4"/>
+    </radialGradient>
+    <radialGradient id="Obj_Gradient" xl:href="#Gradient" gradientTransform="translate(173.24186 204.03733) scale(55.17254)"/>
+    <radialGradient id="Obj_Gradient_2" xl:href="#Gradient" gradientTransform="translate(175.4939 205.3405) scale(41.379407)"/>
+  </defs>
+  <g id="Shield,_Round_Wooden" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Shield, Round Wooden</title>
+    <g id="Shield,_Round_Wooden_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_111">
+        <g id="Graphic_134">
+          <circle cx="182.25" cy="209.25" r="144.000158097794" fill="#f3f3f3"/>
+          <circle cx="182.25" cy="209.25" r="144.000158097794" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_133">
+          <path d="M 301.28368 128.16696 C 296.2946 120.86042 290.55777 113.91131 284.0732 107.42679 C 281.48945 104.84301 278.83193 102.37794 276.10742 100.03159 L 88.39258 100.03159 C 85.66807 102.37794 83.01055 104.84301 80.42679 107.42679 C 73.94223 113.91131 68.205406 120.86042 63.21632 128.16696 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_132">
+          <path d="M 324.1085 184.4377 C 322.44365 174.87052 319.80807 165.43923 316.20176 156.30233 L 48.298244 156.30233 C 44.69193 165.43923 42.05635 174.87052 40.39149 184.4377 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_131">
+          <path d="M 322.7905 240.70845 C 324.85477 231.44533 325.99523 222.01783 326.2119 212.57308 L 38.28811 212.57308 C 38.50477 222.01783 39.64523 231.44533 41.709497 240.70845 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_130">
+          <path d="M 296.46115 296.9792 C 303.26833 288.1403 308.90886 278.69225 313.38273 268.84382 L 51.11727 268.84382 C 55.59114 278.69225 61.23167 288.1403 68.03885 296.9792 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_129">
+          <path d="M 96.71056 325.11456 C 122.01036 343.8415 152.05416 353.21997 182.10555 353.24993 L 182.39445 353.24993 C 212.44584 353.21997 242.48964 343.8415 267.78944 325.11456 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_128">
+          <circle cx="182.25" cy="209.25" r="35.446192762534" fill="url(#Obj_Gradient)"/>
+          <circle cx="182.25" cy="209.25" r="35.446192762534" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_127">
+          <circle cx="182.25" cy="209.25" r="26.5846445719005" fill="url(#Obj_Gradient_2)"/>
+          <circle cx="182.25" cy="209.25" r="26.5846445719005" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_126">
+          <circle cx="182.25" cy="178.23463" r="2.21538704765837" fill="#e1e1e1"/>
+          <circle cx="182.25" cy="178.23463" r="2.21538704765837" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_125">
+          <circle cx="152.9244" cy="219.34762" r="2.21538704765838" fill="#e1e1e1"/>
+          <circle cx="152.9244" cy="219.34762" r="2.21538704765838" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_124">
+          <circle cx="164.01962" cy="234.34196" r="2.21538704765838" fill="#e1e1e1"/>
+          <circle cx="164.01962" cy="234.34196" r="2.21538704765838" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_123">
+          <circle cx="182.25" cy="240.26537" r="2.21538704765837" fill="#e1e1e1"/>
+          <circle cx="182.25" cy="240.26537" r="2.21538704765837" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_122">
+          <circle cx="200.48038" cy="234.34196" r="2.21538704765838" fill="#e1e1e1"/>
+          <circle cx="200.48038" cy="234.34196" r="2.21538704765838" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_121">
+          <circle cx="211.5756" cy="219.34762" r="2.21538704765839" fill="#e1e1e1"/>
+          <circle cx="211.5756" cy="219.34762" r="2.21538704765839" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_120">
+          <circle cx="211.74737" cy="199.66572" r="2.21538704765837" fill="#e1e1e1"/>
+          <circle cx="211.74737" cy="199.66572" r="2.21538704765837" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_119">
+          <circle cx="200.48038" cy="184.15804" r="2.21538704765836" fill="#e1e1e1"/>
+          <circle cx="200.48038" cy="184.15804" r="2.21538704765836" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_118">
+          <circle cx="152.75263" cy="199.66572" r="2.21538704765837" fill="#e1e1e1"/>
+          <circle cx="152.75263" cy="199.66572" r="2.21538704765837" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_117">
+          <circle cx="164.01962" cy="184.15804" r="2.21538704765837" fill="#e1e1e1"/>
+          <circle cx="164.01962" cy="184.15804" r="2.21538704765837" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_116">
+          <path d="M 284.0732 107.42679 C 227.83779 51.19107 136.66221 51.19107 80.42679 107.42679 C 24.19107 163.66221 24.19107 254.8378 80.42679 311.0732 C 136.66221 367.30893 227.83779 367.30893 284.0732 311.0732 C 340.30893 254.8378 340.30893 163.66221 284.0732 107.42679 M 276.24066 115.25934 C 328.15055 167.16897 328.15055 251.33103 276.24066 303.24066 C 224.33103 355.15055 140.16897 355.15055 88.25934 303.24066 C 36.34945 251.33103 36.34945 167.16897 88.25934 115.25934 C 140.16897 63.34945 224.33103 63.34945 276.24066 115.25934" fill="#e1e1e1"/>
+          <path d="M 284.0732 107.42679 C 227.83779 51.19107 136.66221 51.19107 80.42679 107.42679 C 24.19107 163.66221 24.19107 254.8378 80.42679 311.0732 C 136.66221 367.30893 227.83779 367.30893 284.0732 311.0732 C 340.30893 254.8378 340.30893 163.66221 284.0732 107.42679 M 276.24066 115.25934 C 328.15055 167.16897 328.15055 251.33103 276.24066 303.24066 C 224.33103 355.15055 140.16897 355.15055 88.25934 303.24066 C 36.34945 251.33103 36.34945 167.16897 88.25934 115.25934 C 140.16897 63.34945 224.33103 63.34945 276.24066 115.25934" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_115">
+          <circle cx="182.25" cy="142.7885" r="2.21538704765837" fill="#e1e1e1"/>
+          <circle cx="182.25" cy="142.7885" r="2.21538704765837" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_114">
+          <circle cx="182.25" cy="111.77313" r="2.21538704765837" fill="#e1e1e1"/>
+          <circle cx="182.25" cy="111.77313" r="2.21538704765837" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_113">
+          <circle cx="182.25" cy="280.14227" r="2.21538704765833" fill="#e1e1e1"/>
+          <circle cx="182.25" cy="280.14227" r="2.21538704765833" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_112">
+          <circle cx="182.25" cy="311.15764" r="2.21538704765835" fill="#e1e1e1"/>
+          <circle cx="182.25" cy="311.15764" r="2.21538704765835" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

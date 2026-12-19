@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="36 369 144 144" width="144" height="144">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 369 L 180 369 L 180 513 L 36 513 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Squares_(4)" stroke-dasharray="none" fill-opacity="1" stroke-opacity="1" fill="none" stroke="none">
+    <title>Squares (4)</title>
+    <g id="Squares_(4)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_272">
+        <g id="Graphic_157">
+          <rect x="36" y="369" width="144" height="144" fill="#f3f3f3"/>
+        </g>
+        <g id="Graphic_156">
+          <path d="M 171.52941 377.4706 L 44.47059 377.4706 L 44.47059 504.5294 L 171.52941 504.5294 Z M 154.58824 394.41176 L 154.58824 487.58824 L 61.411765 487.58824 L 61.411765 394.41176 Z" fill="#e1e1e1"/>
+          <path d="M 171.52941 377.4706 L 44.47059 377.4706 L 44.47059 504.5294 L 171.52941 504.5294 Z M 154.58824 394.41176 L 154.58824 487.58824 L 61.411765 487.58824 L 61.411765 394.41176 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_155">
+          <path d="M 137.64706 411.35294 L 78.35294 411.35294 L 78.35294 470.64706 L 137.64706 470.64706 Z M 120.70588 428.2941 L 120.70588 453.7059 L 95.29412 453.7059 L 95.29412 428.2941 Z" fill="#e1e1e1"/>
+          <path d="M 137.64706 411.35294 L 78.35294 411.35294 L 78.35294 470.64706 L 137.64706 470.64706 Z M 120.70588 428.2941 L 120.70588 453.7059 L 95.29412 453.7059 L 95.29412 428.2941 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="72 63 81 351" width="81" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 72 63 L 153 63 L 153 414 L 72 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Clef,_C_(2)" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Clef, C (2)</title>
+    <g id="Clef,_C_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_768">
+        <path d="M 138.28571 146.21429 L 86.71429 146.21429 L 86.71429 67.5 L 78.57143 67.5 L 78.57143 409.5 L 86.71429 409.5 L 86.71429 330.7857 L 138.28571 330.7857 L 138.28571 366.07143 L 146.42857 366.07143 L 146.42857 110.92857 L 138.28571 110.92857 Z M 138.28571 162.5 L 138.28571 202.30952 L 86.71429 202.30952 L 86.71429 162.5 Z M 138.28571 218.59524 L 138.28571 258.40476 L 86.71429 258.40476 L 86.71429 218.59524 Z M 138.28571 274.69048 L 138.28571 314.5 L 86.71429 314.5 L 86.71429 274.69048 Z" fill="#f3f3f3"/>
+        <path d="M 138.28571 146.21429 L 86.71429 146.21429 L 86.71429 67.5 L 78.57143 67.5 L 78.57143 409.5 L 86.71429 409.5 L 86.71429 330.7857 L 138.28571 330.7857 L 138.28571 366.07143 L 146.42857 366.07143 L 146.42857 110.92857 L 138.28571 110.92857 Z M 138.28571 162.5 L 138.28571 202.30952 L 86.71429 202.30952 L 86.71429 162.5 Z M 138.28571 218.59524 L 138.28571 258.40476 L 86.71429 258.40476 L 86.71429 218.59524 Z M 138.28571 274.69048 L 138.28571 314.5 L 86.71429 314.5 L 86.71429 274.69048 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

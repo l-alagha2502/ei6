@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="33.75 67.5 243 229.5" width="243" height="229.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 33.75 67.5 L 276.75 67.5 L 276.75 297 L 33.75 297 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Beehive_(4)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Beehive (4)</title>
+    <g id="Beehive_(4)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_69">
+        <g id="Graphic_75">
+          <path d="M 120.33118 290.72372 L 120.33118 256.13012 C 155.01407 258.09628 190.16882 256.13012 190.16882 256.13012 L 190.16882 290.53732 C 251.20924 288.8082 267.7662 283.2892 267.7662 283.2892 C 267.7662 167.57836 275.52594 73.77628 155.25 73.77628 C 34.974063 73.77628 42.7338 167.57836 42.7338 283.2892 C 42.7338 283.2892 54.65996 289.25228 120.33118 290.72372 Z" fill="#f3f3f3"/>
+          <path d="M 120.33118 290.72372 L 120.33118 256.13012 C 155.01407 258.09628 190.16882 256.13012 190.16882 256.13012 L 190.16882 290.53732 C 251.20924 288.8082 267.7662 283.2892 267.7662 283.2892 C 267.7662 167.57836 275.52594 73.77628 155.25 73.77628 C 34.974063 73.77628 42.7338 167.57836 42.7338 283.2892 C 42.7338 283.2892 54.65996 289.25228 120.33118 290.72372 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_74">
+          <path d="M 80.16393 97.05549 C 153.18933 113.71544 230.79226 97.05549 230.79226 97.05549" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_73">
+          <path d="M 54.37341 135.85418 C 153.64551 157.05318 256.1266 135.85418 256.1266 135.85418" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_72">
+          <path d="M 46.562994 174.65287 C 154.55789 194.9167 263.937 174.65287 263.937 174.65287" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_71">
+          <path d="M 42.63245 213.45156 C 154.55789 228.21833 267.86755 213.45156 267.86755 213.45156" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_70">
+          <path d="M 42.63245 248.51802 C 155.44683 267.44493 267.86755 248.51802 267.86755 248.51802" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

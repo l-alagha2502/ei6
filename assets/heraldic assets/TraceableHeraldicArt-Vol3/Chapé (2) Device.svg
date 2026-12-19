@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Chap__(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Chapé (2)</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Chap__(2)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_11">
+        <path d="M 401.41667 66.5 L 39.361014 66.5 C 39.361014 66.5 39.361014 66.5 39.361014 66.5 C 39.361014 66.5 39.416667 108.5 39.416667 211.5 C 39.416667 227.04126 41.35183 242.9506 44.967634 258.99335 L 220.21904 67.057635 L 395.8178 259.23208 C 399.50425 243.0879 401.47917 227.09524 401.47917 211.5 C 401.47917 109 401.41667 66.5 401.41667 66.5 Z" fill="#e1e1e1"/>
+        <path d="M 401.41667 66.5 L 39.361014 66.5 C 39.361014 66.5 39.361014 66.5 39.361014 66.5 C 39.361014 66.5 39.416667 108.5 39.416667 211.5 C 39.416667 227.04126 41.35183 242.9506 44.967634 258.99335 L 220.21904 67.057635 L 395.8178 259.23208 C 399.50425 243.0879 401.47917 227.09524 401.47917 211.5 C 401.47917 109 401.41667 66.5 401.41667 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_3">
+        <text transform="translate(36 515)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Unequal field division. May use any two tinctures, following a November 2022 ruling.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">The central area is blazoned first, then the corners, as “</tspan>
+          <tspan font-family="Cochin" font-style="italic" font-size="12" fill="black" y="30" xml:space="preserve">tincture</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" y="30" xml:space="preserve"> chapé </tspan>
+          <tspan font-family="Cochin" font-style="italic" font-size="12" fill="black" y="30" xml:space="preserve">tincture</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" y="30" xml:space="preserve">.” Term is French, </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="44" xml:space="preserve">suggesting the upper corners are “cloaked” or “mantled.” Corners are typically not charged. Issues </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="58" xml:space="preserve">from sides of device and reaches the center chief. Equivalent to “per chevron throughout.” </tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

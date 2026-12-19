@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="87.75 63 189 351" width="189" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 87.75 63 L 276.75 63 L 276.75 391.5 L 225 414 L 87.75 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Goutte_(10)" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Goutte (10)</title>
+    <g id="Goutte_(10)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_57">
+        <path d="M 92.25 311.625 L 92.25 311.0821 C 92.2577 250.02114 137.25 220.41964 182.2791 69.75 C 227.25 220.41964 272.25796 252.4863 272.25 313.54726 C 272.2423 374.6082 231.9416 407.24053 182.23582 407.25 C 132.53005 407.25978 92.24204 372.68596 92.25 311.625 Z" fill="#f3f3f3"/>
+        <path d="M 92.25 311.625 L 92.25 311.0821 C 92.2577 250.02114 137.25 220.41964 182.2791 69.75 C 227.25 220.41964 272.25796 252.4863 272.25 313.54726 C 272.2423 374.6082 231.9416 407.24053 182.23582 407.25 C 132.53005 407.25978 92.24204 372.68596 92.25 311.625 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

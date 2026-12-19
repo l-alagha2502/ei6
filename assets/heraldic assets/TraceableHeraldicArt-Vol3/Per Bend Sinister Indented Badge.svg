@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Bend_Sinister_Indented" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Bend Sinister Indented</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Bend_Sinister_Indented_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 446.82987 392.46875 L 446.8317 344.81846 L 497.74143 344.8165 L 497.74143 344.8165 L 497.7434 293.90677 L 548.6531 293.9048 L 548.6531 293.9048 L 548.6551 242.99508 L 599.5648 242.9931 L 599.5648 242.9931 L 599.5668 192.0834 L 650.4765 192.08142 L 650.4765 192.08142 L 650.4785 141.1717 L 700.6783 141.16976 L 700.68026 90.97239 L 751.59 90.97042 L 752.46875 90.09164 L 752.46875 392.46875 Z" fill="#e1e1e1"/>
+        <path d="M 446.82987 392.46875 L 446.8317 344.81846 L 497.74143 344.8165 L 497.74143 344.8165 L 497.7434 293.90677 L 548.6531 293.9048 L 548.6531 293.9048 L 548.6551 242.99508 L 599.5648 242.9931 L 599.5648 242.9931 L 599.5668 192.0834 L 650.4765 192.08142 L 650.4765 192.08142 L 650.4785 141.1717 L 700.6783 141.16976 L 700.68026 90.97239 L 751.59 90.97042 L 752.46875 90.09164 L 752.46875 392.46875 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

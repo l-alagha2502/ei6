@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="67.5 67.5 90 342" width="90" height="342">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 67.5 67.5 L 157.5 67.5 L 157.5 409.5 L 67.5 409.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Bowling_Pin,_Lawn_(2)" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Bowling Pin, Lawn (2)</title>
+    <g id="Bowling_Pin,_Lawn_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <title>layer1</title>
+        <g id="Group_767">
+          <title>g846</title>
+          <g id="Graphic_769">
+            <title>path826</title>
+            <path d="M 72.051004 399.1662 C 94.51687 306.75796 98.81962 212.37963 105.58867 116.03096 L 119.26146 116.03096 C 126.85751 211.93735 129.4012 306.51694 152.949 399.1662 C 133.50167 404.6946 89.72924 404.6946 72.051004 399.1662 Z" fill="#f3f3f3"/>
+            <path d="M 72.051004 399.1662 C 94.51687 306.75796 98.81962 212.37963 105.58867 116.03096 L 119.26146 116.03096 C 126.85751 211.93735 129.4012 306.51694 152.949 399.1662 C 133.50167 404.6946 89.72924 404.6946 72.051004 399.1662 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_768">
+            <title>path830</title>
+            <ellipse cx="112.69103" cy="98.65934" rx="26.2064242507056" ry="24.9718794249436" fill="#f3f3f3"/>
+            <ellipse cx="112.69103" cy="98.65934" rx="26.2064242507056" ry="24.9718794249436" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

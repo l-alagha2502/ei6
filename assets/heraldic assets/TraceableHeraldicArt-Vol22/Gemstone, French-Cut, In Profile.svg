@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="36 126 292.5 198" width="292.5" height="198">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 126 L 328.5 126 L 328.5 308.39022 L 328.5 324 L 36 324 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Gemstone,_French-Cut,_In_Profile" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Gemstone, French-Cut, In Profile</title>
+    <g id="Gemstone,_French-Cut,_In_Profile_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_676">
+        <g id="Graphic_680">
+          <path d="M 38.25 190.28571 L 182.25 321.42857 L 326.25 190.28571 Z" fill="#f3f3f3"/>
+          <path d="M 38.25 190.28571 L 182.25 321.42857 L 326.25 190.28571 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_679">
+          <path d="M 38.25 190.28571 L 182.25 128.57143 L 326.25 190.28571 Z" fill="#f3f3f3"/>
+          <path d="M 38.25 190.28571 L 182.25 128.57143 L 326.25 190.28571 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_678">
+          <path d="M 38.25 190.28571 L 182.25 128.57143 L 94.82143 128.57143 Z" fill="#f3f3f3"/>
+          <path d="M 38.25 190.28571 L 182.25 128.57143 L 94.82143 128.57143 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_677">
+          <path d="M 326.25 190.28571 L 182.25 128.57143 L 269.67857 128.57143 Z" fill="#f3f3f3"/>
+          <path d="M 326.25 190.28571 L 182.25 128.57143 L 269.67857 128.57143 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

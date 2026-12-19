@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="39.5 134.01563 361.96875 362.26637" width="361.96875" height="362.26637">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 220.48438 187.89334 C 220.48438 187.89334 192.20557 134.01563 135.64795 134.01563 C 79.09033 134.01563 39.5 183.86852 39.5 244.44677 C 39.5 355.2103 220.48438 496.282 220.48438 496.282 C 220.48438 496.282 401.46875 355.5141 401.46875 244.44677 C 401.46875 183.61535 361.8784 134.01563 305.3208 134.01563 C 248.76318 134.01563 220.48438 187.89334 220.48438 187.89334 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Canvas_Cross_(1)" fill-opacity="1" stroke-dasharray="none" stroke="none" fill="none" stroke-opacity="1">
+    <title> Cross (1)</title>
+    <g id="Canvas_Cross_(1)_Content" clip-path="url(#artboard_clip_path)">
+      <title>Content</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 560.67286)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11">Central ordinary.</tspan>
+        </text>
+      </g>
+      <g id="Graphic_107">
+        <path d="M 274.5 346.5 L 362.07244 346.5 C 384.51514 312.8794 400.5 277.4749 400.5 244.8305 C 400.5 242.70502 400.4522 240.59433 400.3576 238.5 L 400.3576 238.5 L 274.5 238.5 L 274.5 140.71119 C 238.5 154.7695 220.5 189.91525 220.5 189.91525 C 220.5 189.91525 202.5 154.7695 166.5 140.71119 L 166.5 238.5 L 40.642387 238.5 C 40.54778 240.59433 40.5 242.70502 40.5 244.8305 C 40.5 277.4749 56.48486 312.8794 78.92756 346.5 L 166.5 346.5 L 166.5 447.5616 C 196.74792 476.4437 220.5 495 220.5 495 C 220.5 495 244.25208 476.4437 274.5 447.5616 L 274.5 447.5616 Z" fill="#f3f3f3"/>
+        <path d="M 274.5 346.5 L 362.07244 346.5 C 384.51514 312.8794 400.5 277.4749 400.5 244.8305 C 400.5 242.70502 400.4522 240.59433 400.3576 238.5 L 400.3576 238.5 L 274.5 238.5 L 274.5 140.71119 C 238.5 154.7695 220.5 189.91525 220.5 189.91525 C 220.5 189.91525 202.5 154.7695 166.5 140.71119 L 166.5 238.5 L 40.642387 238.5 C 40.54778 240.59433 40.5 242.70502 40.5 244.8305 C 40.5 277.4749 56.48486 312.8794 78.92756 346.5 L 166.5 346.5 L 166.5 447.5616 C 196.74792 476.4437 220.5 495 220.5 495 C 220.5 495 244.25208 476.4437 274.5 447.5616 L 274.5 447.5616 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Heart_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_11">
+        <title>Heart</title>
+        <path d="M 220.5 189.91525 C 220.5 189.91525 192.375 135 136.125 135 C 79.875 135 40.5 183.81356 40.5 244.8305 C 40.5 354.375 220.5 495 220.5 495 C 220.5 495 400.5 354.375 400.5 244.8305 C 400.5 183.81356 361.125 135 304.875 135 C 248.625 135 220.5 189.91525 220.5 189.91525 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Group_14">
+        <g id="Line_10">
+          <line x1="324.8301" y1="396.13677" x2="328.79603" y2="400.1027" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_9">
+          <line x1="363.7674" y1="148.53627" x2="359.80144" y2="152.50222" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_8">
+          <line x1="391.5" y1="292.5" x2="396" y2="292.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_7">
+          <line x1="116.02457" y1="396.2587" x2="112.05862" y2="400.22466" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_6">
+          <line x1="220.5" y1="495.5447" x2="220.5" y2="501.1534" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_5">
+          <line x1="220.5" y1="181.42027" x2="220.5" y2="187.02897" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_4">
+          <line x1="77.30529" y1="148.58554" x2="81.27123" y2="152.55149" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_3">
+          <line x1="49.5" y1="292.5" x2="45" y2="292.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

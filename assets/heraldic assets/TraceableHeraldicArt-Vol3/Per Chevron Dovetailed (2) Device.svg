@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Chevron_Dovetailed_(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Chevron Dovetailed (2)</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Chevron_Dovetailed_(2)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 514.5)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">May use any two tinctures, except sable and purpure or sable and azure.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="49" xml:space="preserve">Source: West Kingdom Heraldic Templates.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="63" xml:space="preserve">Artist: Beatrix zum Dunklentum</tspan>
+        </text>
+      </g>
+      <g id="Graphic_26">
+        <path d="M 64.1355 315.4358 C 96.22579 386.92106 155.807 455.60586 220.32417 500.6979 C 284.75088 455.63855 344.41938 386.7947 376.6141 315.3691 L 351.8882 297.1681 L 378.41413 294.64355 L 333.72812 261.7497 L 339.26384 287.87517 L 293.29297 254.0355 L 319.81892 251.51097 L 273.42706 217.3614 L 278.96278 243.4869 L 231.54216 208.58005 L 261.10655 208.58005 L 261.10655 208.29214 L 220.4201 178.3424 L 179.73367 208.29214 L 179.73367 208.58005 L 209.29805 208.58005 L 161.87744 243.4869 L 167.41315 217.3614 L 121.0213 251.51097 L 147.54724 254.0355 L 101.57638 287.87517 L 107.1121 261.7497 L 62.42609 294.64355 L 88.95203 297.1681 Z" fill="#e1e1e1"/>
+        <path d="M 64.1355 315.4358 C 96.22579 386.92106 155.807 455.60586 220.32417 500.6979 C 284.75088 455.63855 344.41938 386.7947 376.6141 315.3691 L 351.8882 297.1681 L 378.41413 294.64355 L 333.72812 261.7497 L 339.26384 287.87517 L 293.29297 254.0355 L 319.81892 251.51097 L 273.42706 217.3614 L 278.96278 243.4869 L 231.54216 208.58005 L 261.10655 208.58005 L 261.10655 208.29214 L 220.4201 178.3424 L 179.73367 208.29214 L 179.73367 208.58005 L 209.29805 208.58005 L 161.87744 243.4869 L 167.41315 217.3614 L 121.0213 251.51097 L 147.54724 254.0355 L 101.57638 287.87517 L 107.1121 261.7497 L 62.42609 294.64355 L 88.95203 297.1681 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

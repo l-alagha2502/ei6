@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="63 72 238.5 274.5" width="238.5" height="274.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 72 L 301.5 72 L 301.5 336.10227 L 287.94886 346.5 L 63 346.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Fret_Couped_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Fret Couped (2)</title>
+    <g id="Fret_Couped_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_113">
+        <g id="Group_114">
+          <title>group1-1</title>
+          <g id="Group_127">
+            <title>shape2-2</title>
+            <g id="Graphic_128">
+              <path d="M 149.61358 183.60002 L 160.42415 196.48027 L 171.13425 209.25 L 182.25126 196.00303 L 171.41557 183.09767 L 160.61002 170.2124 L 82.791 77.4786 L 69.75 88.42481 Z" fill="#f3f3f3"/>
+              <path d="M 149.61358 183.60002 L 160.42415 196.48027 L 171.13425 209.25 L 182.25126 196.00303 L 171.41557 183.09767 L 160.61002 170.2124 L 82.791 77.4786 L 69.75 88.42481 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+          </g>
+          <g id="Group_125">
+            <title>shape3-4</title>
+            <g id="Graphic_126">
+              <path d="M 182.24925 196.00354 L 171.13727 209.2505 L 160.42214 222.0152 L 171.41858 235.40284 L 182.24925 222.49245 L 193.36123 209.2505 L 204.07635 196.48077 L 193.0799 183.09817 Z" fill="#f3f3f3"/>
+              <path d="M 182.24925 196.00354 L 171.13727 209.2505 L 160.42214 222.0152 L 171.41858 235.40284 L 182.24925 222.49245 L 193.36123 209.2505 L 204.07635 196.48077 L 193.0799 183.09817 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+          </g>
+          <g id="Group_123">
+            <title>shape4-6</title>
+            <g id="Graphic_124">
+              <path d="M 214.88642 234.89998 L 204.07585 222.0147 L 193.36072 209.25 L 182.24874 222.49194 L 193.0794 235.40233 L 203.88998 248.2826 L 281.70397 341.0214 L 294.75 330.0752 Z" fill="#f3f3f3"/>
+              <path d="M 214.88642 234.89998 L 204.07585 222.0147 L 193.36072 209.25 L 182.24874 222.49194 L 193.0794 235.40233 L 203.88998 248.2826 L 281.70397 341.0214 L 294.75 330.0752 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+          </g>
+          <g id="Group_121">
+            <title>shape5-8</title>
+            <g id="Graphic_122">
+              <path d="M 204.07685 222.01973 L 214.88742 234.89998 L 235.95597 209.25 L 214.88742 183.60002 L 203.89098 170.21741 L 182.24975 143.86916 L 160.60852 170.21741 L 171.41909 183.09767 L 182.24975 169.91098 L 193.08041 183.09767 L 204.07685 196.48027 L 214.62118 209.17967 Z" fill="#f3f3f3"/>
+              <path d="M 204.07685 222.01973 L 214.88742 234.89998 L 235.95597 209.25 L 214.88742 183.60002 L 203.89098 170.21741 L 182.24975 143.86916 L 160.60852 170.21741 L 171.41909 183.09767 L 182.24975 169.91098 L 193.08041 183.09767 L 204.07685 196.48027 L 214.62118 209.17967 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+          </g>
+          <g id="Group_119">
+            <title>shape6-10</title>
+            <g id="Graphic_120">
+              <path d="M 193.0794 235.39982 L 182.24874 248.5865 L 171.41808 235.39982 L 160.42164 222.01722 L 149.87732 209.18218 L 160.42164 196.48278 L 149.61107 183.5975 L 128.54252 209.2475 L 149.61107 234.89747 L 160.60751 248.2851 L 182.24874 274.62833 L 203.88998 248.2851 Z" fill="#f3f3f3"/>
+              <path d="M 193.0794 235.39982 L 182.24874 248.5865 L 171.41808 235.39982 L 160.42164 222.01722 L 149.87732 209.18218 L 160.42164 196.48278 L 149.61107 183.5975 L 128.54252 209.2475 L 149.61107 234.89747 L 160.60751 248.2851 L 182.24874 274.62833 L 203.88998 248.2851 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+          </g>
+          <g id="Group_117">
+            <title>shape7-12</title>
+            <g id="Graphic_118">
+              <path d="M 160.61002 248.2826 L 149.61358 234.89998 L 69.75 330.0752 L 82.791 341.0214 Z" fill="#f3f3f3"/>
+              <path d="M 160.61002 248.2826 L 149.61358 234.89998 L 69.75 330.0752 L 82.791 341.0214 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+          </g>
+          <g id="Group_115">
+            <title>shape8-14</title>
+            <g id="Graphic_116">
+              <path d="M 214.88591 183.60052 L 294.7495 88.42531 L 281.70347 77.479105 L 203.88947 170.2129 Z" fill="#f3f3f3"/>
+              <path d="M 214.88591 183.60052 L 294.7495 88.42531 L 281.70347 77.479105 L 203.88947 170.2129 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

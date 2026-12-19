@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="35 62 295 295" width="295" height="295">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 35 62 L 330 62 L 330 357 L 35 357 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross,_Maltese_(1)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross, Maltese (1)</title>
+    <g id="Cross,_Maltese_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_14">
+        <title>path15</title>
+        <path d="M 176.13534 215.36134 L 116.07641 355.5 L 182.24676 303.71443 L 248.42359 355.5 L 188.36466 215.36134 L 328.5 275.42268 L 276.7148 209.25 L 328.5 143.07732 L 188.36466 203.13866 L 248.42359 63 L 182.24676 114.78557 L 116.07641 63 L 176.13534 203.13866 L 36 143.07732 L 87.78521 209.25 L 36 275.42268 Z" fill="#f3f3f3"/>
+        <path d="M 176.13534 215.36134 L 116.07641 355.5 L 182.24676 303.71443 L 248.42359 355.5 L 188.36466 215.36134 L 328.5 275.42268 L 276.7148 209.25 L 328.5 143.07732 L 188.36466 203.13866 L 248.42359 63 L 182.24676 114.78557 L 116.07641 63 L 176.13534 203.13866 L 36 143.07732 L 87.78521 209.25 L 36 275.42268 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

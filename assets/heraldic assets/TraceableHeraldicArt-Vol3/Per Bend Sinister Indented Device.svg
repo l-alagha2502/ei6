@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Bend_Sinister_Indented" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Bend Sinister Indented</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Bend_Sinister_Indented_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_7">
+        <text transform="translate(36 529)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">May use any two tinctures, except sable and purpure </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="44" xml:space="preserve">or sable and azure.</tspan>
+        </text>
+      </g>
+      <g id="Graphic_6">
+        <path d="M 401.611 66.5 L 39.423536 66.5 C 39.423536 66.5 39.361014 109 39.361014 211.5 C 39.361014 314 124.70458 433.66667 220.582 500.6979 C 316.5244 433.66667 401.55534 314.5 401.55534 211.5 C 401.55534 108.5 401.611 66.5 401.611 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_5">
+        <path d="M 102.16681 381.3155 L 102.16833 342.1518 L 153.07804 342.1498 L 153.07804 342.1498 L 153.08002 291.2401 L 203.98973 291.23813 L 203.98973 291.23813 L 203.9917 240.32842 L 254.90142 240.32644 L 254.90142 240.32644 L 254.9034 189.41673 L 305.8131 189.41475 L 305.8131 189.41475 L 305.8151 138.50504 L 356.0149 138.50309 L 356.01687 88.30573 L 401.5911 88.30396 C 401.57514 110.37523 401.55536 150.0989 401.55536 211.5 C 401.55536 314.5 316.55536 433.66667 220.64788 500.6979 C 176.47765 469.8057 134.54394 427.7341 102.1668 381.3155 Z" fill="#e1e1e1"/>
+        <path d="M 102.16681 381.3155 L 102.16833 342.1518 L 153.07804 342.1498 L 153.07804 342.1498 L 153.08002 291.2401 L 203.98973 291.23813 L 203.98973 291.23813 L 203.9917 240.32842 L 254.90142 240.32644 L 254.90142 240.32644 L 254.9034 189.41673 L 305.8131 189.41475 L 305.8131 189.41475 L 305.8151 138.50504 L 356.0149 138.50309 L 356.01687 88.30573 L 401.5911 88.30396 C 401.57514 110.37523 401.55536 150.0989 401.55536 211.5 C 401.55536 314.5 316.55536 433.66667 220.64788 500.6979 C 176.47765 469.8057 134.54394 427.7341 102.1668 381.3155 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

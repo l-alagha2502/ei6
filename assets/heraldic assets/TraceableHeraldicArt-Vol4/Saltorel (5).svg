@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="45 108 274.5 202.5" width="274.5" height="202.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 45 108 L 319.5 108 L 319.5 302.82955 L 303.9034 310.5 L 45 310.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Saltorel_(5)" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Saltorel (5)</title>
+    <g id="Saltorel_(5)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_114">
+        <path d="M 46.544156 306.58817 L 123.2795 306.58817 L 182.25 247.61767 L 241.2205 306.58817 L 317.95584 306.58817 L 220.61767 209.25 L 317.95584 111.91183 L 241.2205 111.91183 L 182.25 170.88233 L 123.2795 111.91183 L 46.544156 111.91183 L 143.88233 209.25 Z" fill="#f3f3f3"/>
+        <path d="M 46.544156 306.58817 L 123.2795 306.58817 L 182.25 247.61767 L 241.2205 306.58817 L 317.95584 306.58817 L 220.61767 209.25 L 317.95584 111.91183 L 241.2205 111.91183 L 182.25 170.88233 L 123.2795 111.91183 L 46.544156 111.91183 L 143.88233 209.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

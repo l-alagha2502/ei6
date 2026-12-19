@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="63 63 99 351" width="99" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 63 L 162 63 L 162 414 L 63 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Musical_Note_(2)" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Musical Note (2)</title>
+    <g id="Musical_Note_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_766">
+        <path d="M 116.63917 303.62832 L 137.92217 337.9756 L 108.36083 384.07377 L 87.07783 349.72647 Z M 119.16675 286.0977 L 119.16675 65 L 116.45066 65 L 108.54934 65 L 105.83325 65 L 105.83325 286.0977 L 68.79578 343.85104 L 112.5 412 L 156.20422 343.85104 Z" fill="#f3f3f3"/>
+        <path d="M 116.63917 303.62832 L 137.92217 337.9756 L 108.36083 384.07377 L 87.07783 349.72647 Z M 119.16675 286.0977 L 119.16675 65 L 116.45066 65 L 108.54934 65 L 105.83325 65 L 105.83325 286.0977 L 68.79578 343.85104 L 112.5 412 L 156.20422 343.85104 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

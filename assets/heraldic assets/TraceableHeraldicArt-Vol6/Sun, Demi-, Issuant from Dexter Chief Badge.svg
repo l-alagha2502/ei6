@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="425.5 62.16667 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 62.16667 L 753.4375 62.16667 L 753.4375 390.10417 L 425.5 390.10417 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Sun,_Demi-,_Issuant_from_Dexter_Chief" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Sun, Demi-, Issuant from Dexter Chief</title>
+    <g id="Sun,_Demi-,_Issuant_from_Dexter_Chief_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_218">
+        <path d="M 426.375 382.01957 L 426.75 385.16667 L 450.7261 183.95278 L 549.8784 360.6749 L 495.0282 165.60225 L 654.2616 290.92827 L 528.9356 131.69489 L 724.0082 186.54506 L 547.2861 87.39279 L 748.5 63.41667 L 745.3529 63.04167 L 426.375 63.04167 Z" fill="#f3f3f3"/>
+        <path d="M 426.375 382.01957 L 426.75 385.16667 L 450.7261 183.95278 L 549.8784 360.6749 L 495.0282 165.60225 L 654.2616 290.92827 L 528.9356 131.69489 L 724.0082 186.54506 L 547.2861 87.39279 L 748.5 63.41667 L 745.3529 63.04167 L 426.375 63.04167 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_13">
+        <line x1="427.5" y1="64.3863" x2="420.75" y2="57.6363" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_12">
+        <line x1="589.5" y1="64.125" x2="589.5" y2="55.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="751.5" y1="64.125" x2="758.25" y2="57.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="420.75" y1="394.875" x2="427.5" y2="388.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="758.25" y1="394.875" x2="751.5" y2="388.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="589.5" y1="397.125" x2="589.5" y2="388.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="427.5" y1="226.125" x2="418.5" y2="226.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="760.5" y1="226.125" x2="751.5" y2="226.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_5">
+        <rect x="426.5" y="63.125" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <rect x="426.5" y="63.125" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_3">
+        <rect x="426.5" y="63.125" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

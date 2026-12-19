@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="67.5 63 90 351" width="90" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 67.5 63 L 157.5 63 L 157.5 414 L 67.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Bow_(7)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Bow (7)</title>
+    <g id="Bow_(7)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_775">
+        <g id="Graphic_774">
+          <path d="M 123.33628 409.11376 C 123.33628 409.11376 151.66519 420.47447 153.92169 380.8091 C 156.1782 341.14374 99.39449 326.8342 97.5217 303.12448 C 95.64891 279.41474 121.20467 271.26918 121.50257 239.96135 C 121.80047 208.65352 102.02189 195.49336 104.48792 172.1872 C 106.95396 148.88104 153.34507 117.96832 153.14748 87.86535 C 152.9499 57.762375 135.39789 68.08925 135.39789 68.08925 C 135.39789 68.08925 143.11036 70.32093 141.71393 86.00017 C 140.31749 101.67941 76.64583 154.69847 76.95657 187.12408 C 77.26732 219.5497 91.7748 216.972 94.91618 238.74323 C 98.05757 260.51446 64.32989 275.1151 72.2096 308.6088 C 80.08932 342.1025 139.473 354.56636 141.445 378.9166 C 143.417 403.26686 123.33628 409.11376 123.33628 409.11376 Z" fill="#f3f3f3"/>
+          <path d="M 123.33628 409.11376 C 123.33628 409.11376 151.66519 420.47447 153.92169 380.8091 C 156.1782 341.14374 99.39449 326.8342 97.5217 303.12448 C 95.64891 279.41474 121.20467 271.26918 121.50257 239.96135 C 121.80047 208.65352 102.02189 195.49336 104.48792 172.1872 C 106.95396 148.88104 153.34507 117.96832 153.14748 87.86535 C 152.9499 57.762375 135.39789 68.08925 135.39789 68.08925 C 135.39789 68.08925 143.11036 70.32093 141.71393 86.00017 C 140.31749 101.67941 76.64583 154.69847 76.95657 187.12408 C 77.26732 219.5497 91.7748 216.972 94.91618 238.74323 C 98.05757 260.51446 64.32989 275.1151 72.2096 308.6088 C 80.08932 342.1025 139.473 354.56636 141.445 378.9166 C 143.417 403.26686 123.33628 409.11376 123.33628 409.11376 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_771">
+          <line x1="153.05506" y1="83.92585" x2="153.92417" y2="381.4471" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_770">
+          <line x1="153.83999" y1="381.4134" x2="141.59014" y2="384.36086" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_769">
+          <line x1="153.69405" y1="383.11237" x2="141.4442" y2="386.05985" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_768">
+          <line x1="141.9143" y1="81.65507" x2="152.58783" y2="79.32493" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_767">
+          <line x1="141.88091" y1="83.27502" x2="152.55445" y2="80.94488" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

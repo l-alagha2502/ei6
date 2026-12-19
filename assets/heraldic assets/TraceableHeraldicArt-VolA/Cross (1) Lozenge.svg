@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="39.22039 66.33334 362.53125 434.53125" width="362.53125" height="434.53125">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 220.48601 66.33334 L 401.75164 283.59896 L 220.48601 500.8646 L 39.22039 283.59896 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_(1)" fill-opacity="1" stroke-dasharray="none" stroke="none" fill="none" stroke-opacity="1">
+    <title>Cross (1)</title>
+    <g id="Cross_(1)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 562)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11">Central ordinary.</tspan>
+        </text>
+      </g>
+      <g id="Graphic_43">
+        <path d="M 175.48601 445.59896 L 220.48601 499.59896 L 265.486 445.59896 L 265.486 328.59896 L 362.986 328.59896 L 400.486 283.59896 L 362.986 238.59896 L 265.486 238.59896 L 265.486 121.59896 L 220.48601 67.59896 L 175.48601 121.59896 L 175.48601 238.59896 L 77.98601 238.59896 L 40.486014 283.59896 L 77.98601 328.59896 L 175.48601 328.59896 Z" fill="#f3f3f3"/>
+        <path d="M 175.48601 445.59896 L 220.48601 499.59896 L 265.486 445.59896 L 265.486 328.59896 L 362.986 328.59896 L 400.486 283.59896 L 362.986 238.59896 L 265.486 238.59896 L 265.486 121.59896 L 220.48601 67.59896 L 175.48601 121.59896 L 175.48601 238.59896 L 77.98601 238.59896 L 40.486014 283.59896 L 77.98601 328.59896 L 175.48601 328.59896 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Loz___Circle_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Group_41">
+        <g id="Line_25">
+          <line x1="123.31161" y1="167.05098" x2="130.56503" y2="175.65047" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_34">
+          <line x1="317.6884" y1="167.05098" x2="310.43497" y2="175.65047" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_37">
+          <line x1="317.6884" y1="399.949" x2="310.43497" y2="391.34953" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_40">
+          <line x1="123.31161" y1="399.949" x2="130.56503" y2="391.34953" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+      </g>
+      <g id="Graphic_39">
+        <title>Diamond</title>
+        <path d="M 220.5 499.5 L 400.5 283.5 L 220.5 67.5 L 40.5 283.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

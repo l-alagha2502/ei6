@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="33.75 61.41851 297 295.2065" width="297" height="295.2065">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 33.75 61.41851 L 330.75 61.41851 L 330.75 356.625 L 33.75 356.625 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Of_Calvary_(1)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross Of Calvary (1)</title>
+    <g id="Cross_Of_Calvary_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_3">
+        <g id="Graphic_9">
+          <rect x="114.7863" y="263.25" width="134.9274" height="30.66186" fill="#f3f3f3"/>
+          <rect x="114.7863" y="263.25" width="134.9274" height="30.66186" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_8">
+          <rect x="77.30632" y="293.91186" width="209.88707" height="30.66186" fill="#f3f3f3"/>
+          <rect x="77.30632" y="293.91186" width="209.88707" height="30.66186" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_7">
+          <rect x="36.703125" y="324.5737" width="291.09375" height="30.66186" fill="#f3f3f3"/>
+          <rect x="36.703125" y="324.5737" width="291.09375" height="30.66186" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Group_4">
+          <title>g8</title>
+          <g id="Group_5">
+            <title>shape5-1</title>
+            <g id="Graphic_6">
+              <title>path15</title>
+              <path d="M 198.67416 143.51567 L 251.00433 143.51567 L 251.00433 110.66349 L 198.67416 110.66349 L 198.67416 63 L 165.82584 63 L 165.82584 110.66349 L 113.49567 110.66349 L 113.49567 143.51567 L 165.82584 143.51567 L 165.82584 263.25 L 198.67416 263.25 Z" fill="#f3f3f3"/>
+              <path d="M 198.67416 143.51567 L 251.00433 143.51567 L 251.00433 110.66349 L 198.67416 110.66349 L 198.67416 63 L 165.82584 63 L 165.82584 110.66349 L 113.49567 110.66349 L 113.49567 143.51567 L 165.82584 143.51567 L 165.82584 263.25 L 198.67416 263.25 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

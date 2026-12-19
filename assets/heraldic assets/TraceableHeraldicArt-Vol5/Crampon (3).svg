@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="36 72 292.5 319.5" width="292.5" height="319.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 328.5 72 L 36 72 L 36 391.5 L 328.5 391.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Crampon_(3)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Crampon (3)</title>
+    <g id="Crampon_(3)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_10">
+        <rect x="296.53704" y="384.8976" width="76.752" height="92.1024" id="path"/>
+        <clipPath id="clip_path">
+          <use xl:href="#path"/>
+        </clipPath>
+        <g clip-path="url(#clip_path)">
+          <image xl:href="image88.pdf" width="291" height="316" transform="matrix(.26 0 0 .26999998 297.08304 388.2888)"/>
+        </g>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 204.75 291.375 L 204.75 300.375 C 204.75 300.375 290.25 235.125 326.25 244.125 C 263.25 284.625 159.75 388.125 159.75 388.125 L 159.75 172.125 L 159.75 172.125 L 159.75 163.125 C 159.75 163.125 74.25 228.375 38.25 219.375 C 101.25 178.875 204.75 75.375 204.75 75.375 L 204.75 291.375 Z" fill="#f3f3f3"/>
+        <path d="M 204.75 291.375 L 204.75 300.375 C 204.75 300.375 290.25 235.125 326.25 244.125 C 263.25 284.625 159.75 388.125 159.75 388.125 L 159.75 172.125 L 159.75 172.125 L 159.75 163.125 C 159.75 163.125 74.25 228.375 38.25 219.375 C 101.25 178.875 204.75 75.375 204.75 75.375 L 204.75 291.375 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

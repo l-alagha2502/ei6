@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="40.5 72 144 333" width="144" height="333">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 72 L 184.5 72 L 184.5 405 L 40.5 405 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Standard" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Standard</title>
+    <g id="Standard_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_768">
+          <path d="M 182.25 83.25 C 182.25 74.25 164.25 74.25 164.25 83.25 C 164.25 92.25 164.25 384.75 164.25 393.75 C 164.25 402.75 182.25 402.75 182.25 393.75 C 182.25 384.75 182.25 92.25 182.25 83.25 Z" fill="#e1e1e1"/>
+          <path d="M 182.25 83.25 C 182.25 74.25 164.25 74.25 164.25 83.25 C 164.25 92.25 164.25 384.75 164.25 393.75 C 164.25 402.75 182.25 402.75 182.25 393.75 C 182.25 384.75 182.25 92.25 182.25 83.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_767">
+          <path d="M 182.25 238.5 L 42.75 202.5 L 128.25 166.5 L 42.75 130.5 L 182.25 94.5 Z" fill="#f3f3f3"/>
+          <path d="M 182.25 238.5 L 42.75 202.5 L 128.25 166.5 L 42.75 130.5 L 182.25 94.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

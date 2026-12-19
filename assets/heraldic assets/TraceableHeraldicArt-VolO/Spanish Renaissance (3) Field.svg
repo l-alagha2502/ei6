@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="138.44578 179 335.10843 434" width="335.10843" height="434">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 138.44578 179 L 473.5542 179 L 473.5542 613 L 138.44578 613 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Spanish_Renaissance_(3)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Spanish Renaissance (3)</title>
+    <g id="Spanish_Renaissance_(3)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_28">
+        <title>Bézier</title>
+        <path d="M 139.44578 180 C 170.6747 211.22892 274.7711 211.22892 306 180 C 337.2289 211.22892 441.3253 211.22892 472.5542 180 C 446.11704 289.3012 472.5542 372.5783 472.5542 492.28916 C 472.5542 612 316.40964 580.7711 306 612 C 295.59036 580.7711 139.44578 612 139.44578 492.28916 C 139.44578 372.5783 165.88296 289.3012 139.44578 180 Z" fill="white"/>
+        <path d="M 139.44578 180 C 170.6747 211.22892 274.7711 211.22892 306 180 C 337.2289 211.22892 441.3253 211.22892 472.5542 180 C 446.11704 289.3012 472.5542 372.5783 472.5542 492.28916 C 472.5542 612 316.40964 580.7711 306 612 C 295.59036 580.7711 139.44578 612 139.44578 492.28916 C 139.44578 372.5783 165.88296 289.3012 139.44578 180 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

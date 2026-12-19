@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="36 63 292.5 292.5" width="292.5" height="292.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 63 L 328.5 63 L 328.5 355.5 L 36 355.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Roundel_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Roundel (2)</title>
+    <g id="Roundel_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_3">
+        <g id="Graphic_6">
+          <circle cx="182.25" cy="209.25" r="144.000230097873" fill="#f3f3f3"/>
+          <circle cx="182.25" cy="209.25" r="144.000230097873" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        </g>
+        <g id="Graphic_5">
+          <path d="M 182.55023 209.0339 L 235.3593 117.56589 C 285.8757 146.73154 303.1839 211.3266 274.01824 261.84298 C 244.8526 312.35937 180.25754 329.66756 129.74115 300.5019 C 126.54758 298.6581 123.45277 296.6483 120.46943 294.4808 L 182.55023 209.0339 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_4">
+          <path d="M 182.55023 209.0339 L 250.3626 193.37819 C 259.009 230.82992 235.65768 268.19985 198.20595 276.84626 C 193.86293 277.84893 189.43364 278.43205 184.9791 278.5876 L 182.55023 209.0339 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

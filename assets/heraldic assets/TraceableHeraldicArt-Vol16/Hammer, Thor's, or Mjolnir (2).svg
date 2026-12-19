@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" viewBox="54 63 256.5 238.5" width="256.5" height="238.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 54 63 L 310.5 63 L 310.5 301.5 L 54 301.5 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2020-12-19 20:02:39 +0000</dc:date>
+  </metadata>
+  <g id="Hammer,_Thor_s,_or_Mjolnir_(2)" stroke-opacity="1" fill="none" fill-opacity="1" stroke="none" stroke-dasharray="none">
+    <title>Hammer, Thor&apos;s, or Mjolnir (2)</title>
+    <g id="Hammer,_Thor_s,_or_Mjolnir_(2): Layer 2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_3">
+        <path d="M 213.40172 76.266345 C 194.68741 62.69031 169.36458 62.69031 150.65027 76.266345 C 145.0941 79.89596 141.62828 85.98137 141.34105 92.61181 C 141.05383 99.24225 143.98043 105.60456 149.20193 109.70105 C 157.83734 137.34416 156.54356 167.13566 145.54424 193.92608 L 56.25 193.92608 L 56.25 261.68537 L 182.27455 298.41568 L 308.25 261.68537 L 308.25 193.92608 L 218.9619 193.92608 C 209.25395 167.74698 207.90525 139.20117 215.1017 112.22339 C 220.15538 107.48621 222.87814 100.77157 222.55102 93.85249 C 222.2239 86.93342 218.8798 80.5056 213.40172 76.266345 Z" fill="#f3f3f3"/>
+        <path d="M 213.40172 76.266345 C 194.68741 62.69031 169.36458 62.69031 150.65027 76.266345 C 145.0941 79.89596 141.62828 85.98137 141.34105 92.61181 C 141.05383 99.24225 143.98043 105.60456 149.20193 109.70105 C 157.83734 137.34416 156.54356 167.13566 145.54424 193.92608 L 56.25 193.92608 L 56.25 261.68537 L 182.27455 298.41568 L 308.25 261.68537 L 308.25 193.92608 L 218.9619 193.92608 C 209.25395 167.74698 207.90525 139.20117 215.1017 112.22339 C 220.15538 107.48621 222.87814 100.77157 222.55102 93.85249 C 222.2239 86.93342 218.8798 80.5056 213.40172 76.266345 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

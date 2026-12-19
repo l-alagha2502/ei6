@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Chevron_Raguly_(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Chevron Raguly (2)</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Chevron_Raguly_(2)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_128">
+        <path d="M 752.46875 377.54556 L 752.46875 392.46875 L 426.5 392.46875 L 426.5 377.54556 L 443.4439 346.8877 L 455.8711 379.34875 L 473.51016 347.79306 L 461.00096 315.1837 L 478.5569 283.4184 L 491.16566 316.2079 L 508.8047 284.6522 L 496.114 251.7144 L 513.6699 219.9491 L 526.4602 253.06704 L 544.0992 221.51136 L 531.227 188.2451 L 548.78294 156.4798 L 561.75474 189.9262 L 579.4152 158.33217 L 566.3826 124.77582 L 589.5057 82.9375 L 612.62875 124.77582 L 599.575 158.3705 L 617.214 189.9262 L 630.1858 156.4798 L 647.74176 188.2451 L 634.8695 221.51136 L 652.50855 253.06704 L 665.2988 219.9491 L 682.8548 251.7144 L 670.16406 284.6522 L 687.8031 316.2079 L 700.4118 283.4184 L 717.9678 315.1837 L 705.4586 347.79306 L 723.0976 379.34875 L 735.52486 346.8877 Z" fill="#e1e1e1"/>
+        <path d="M 752.46875 377.54556 L 752.46875 392.46875 L 426.5 392.46875 L 426.5 377.54556 L 443.4439 346.8877 L 455.8711 379.34875 L 473.51016 347.79306 L 461.00096 315.1837 L 478.5569 283.4184 L 491.16566 316.2079 L 508.8047 284.6522 L 496.114 251.7144 L 513.6699 219.9491 L 526.4602 253.06704 L 544.0992 221.51136 L 531.227 188.2451 L 548.78294 156.4798 L 561.75474 189.9262 L 579.4152 158.33217 L 566.3826 124.77582 L 589.5057 82.9375 L 612.62875 124.77582 L 599.575 158.3705 L 617.214 189.9262 L 630.1858 156.4798 L 647.74176 188.2451 L 634.8695 221.51136 L 652.50855 253.06704 L 665.2988 219.9491 L 682.8548 251.7144 L 670.16406 284.6522 L 687.8031 316.2079 L 700.4118 283.4184 L 717.9678 315.1837 L 705.4586 347.79306 L 723.0976 379.34875 L 735.52486 346.8877 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

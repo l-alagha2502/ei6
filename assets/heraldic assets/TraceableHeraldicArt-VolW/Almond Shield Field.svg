@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="158.5287 179 295.0426 434" width="295.0426" height="434">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 158.5287 179 L 453.5713 179 L 453.5713 613 L 158.5287 613 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Almond_Shield" stroke="none" stroke-dasharray="none" fill="none" stroke-opacity="1" fill-opacity="1">
+    <title>Almond Shield</title>
+    <g id="Almond_Shield_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_3">
+        <path d="M 186.20717 242.228 C 132.41566 325.19833 167.82383 445.60296 222.97313 528.8013 C 278.12207 612 287.31356 612 305.69653 612 C 324.0795 612 333.271 612 389.67523 528.4852 C 446.07983 444.9708 479.07954 325.19833 425.1859 242.228 C 371.2926 159.25733 239.99832 159.25733 186.20717 242.228 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

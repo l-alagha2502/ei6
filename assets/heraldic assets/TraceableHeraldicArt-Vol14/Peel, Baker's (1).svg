@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="62.12121 63 99.87879 351" width="99.87879" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 62.12121 63 L 162 63 L 162 414 L 62.12121 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Peel,_Baker_s_(1)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Peel, Baker&apos;s (1)</title>
+    <g id="Peel,_Baker_s_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_3">
+        <path d="M 103.26253 176.35758 L 103.26253 410.0625 L 120.85868 410.0625 L 120.85868 176.35758 C 134.46842 168.72508 159.33281 150.56134 159.33281 119.72596 C 159.33281 77.27175 159.33281 66.9375 159.33281 66.9375 L 159.0535 66.9375 L 112.20026 66.9375 L 111.92095 66.9375 L 65.0677 66.9375 L 64.7884 66.9375 C 64.7884 66.9375 64.7884 77.27175 64.7884 119.72596 C 64.7884 150.56134 89.65279 168.72508 103.26253 176.35758 Z" fill="#f3f3f3"/>
+        <path d="M 103.26253 176.35758 L 103.26253 410.0625 L 120.85868 410.0625 L 120.85868 176.35758 C 134.46842 168.72508 159.33281 150.56134 159.33281 119.72596 C 159.33281 77.27175 159.33281 66.9375 159.33281 66.9375 L 159.0535 66.9375 L 112.20026 66.9375 L 111.92095 66.9375 L 65.0677 66.9375 L 64.7884 66.9375 C 64.7884 66.9375 64.7884 77.27175 64.7884 119.72596 C 64.7884 150.56134 89.65279 168.72508 103.26253 176.35758 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

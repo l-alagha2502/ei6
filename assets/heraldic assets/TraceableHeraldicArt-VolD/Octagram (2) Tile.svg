@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="36 369 144 144" width="144" height="144">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 369 L 180 369 L 180 513 L 36 513 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Octagram_(2)" stroke-dasharray="none" fill-opacity="1" stroke-opacity="1" fill="none" stroke="none">
+    <title>Octagram (2)</title>
+    <g id="Octagram_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_157">
+        <rect x="36" y="369" width="144" height="144" fill="#f3f3f3"/>
+      </g>
+      <g id="Graphic_311">
+        <path d="M 108 369 L 86.84586 389.9294 L 57.08831 390.0883 L 56.92939 419.84586 L 36 441 L 56.92939 462.15414 L 57.08831 491.9117 L 86.84586 492.0706 L 108 513 L 129.15414 492.0706 L 158.91169 491.9117 L 159.07061 462.15414 L 180 441 L 159.07061 419.84586 L 158.91169 390.0883 L 129.15414 389.9294 Z M 108 412.2 L 116.46166 420.57176 L 128.36468 420.6353 L 128.42824 432.53834 L 136.8 441 L 128.42824 449.46166 L 128.36468 461.3647 L 116.46166 461.42824 L 108 469.8 L 99.53834 461.42824 L 87.63532 461.3647 L 87.57176 449.46166 L 79.2 441 L 87.57176 432.53834 L 87.63532 420.6353 L 99.53834 420.57176 Z" fill="#e1e1e1"/>
+        <path d="M 108 369 L 86.84586 389.9294 L 57.08831 390.0883 L 56.92939 419.84586 L 36 441 L 56.92939 462.15414 L 57.08831 491.9117 L 86.84586 492.0706 L 108 513 L 129.15414 492.0706 L 158.91169 491.9117 L 159.07061 462.15414 L 180 441 L 159.07061 419.84586 L 158.91169 390.0883 L 129.15414 389.9294 Z M 108 412.2 L 116.46166 420.57176 L 128.36468 420.6353 L 128.42824 432.53834 L 136.8 441 L 128.42824 449.46166 L 128.36468 461.3647 L 116.46166 461.42824 L 108 469.8 L 99.53834 461.42824 L 87.63532 461.3647 L 87.57176 449.46166 L 79.2 441 L 87.57176 432.53834 L 87.63532 420.6353 L 99.53834 420.57176 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Degraded" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Cross Degraded</title>
+    <g id="Cross_Degraded_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_494">
+        <path d="M 565.0158 205.0217 L 439.51976 205.0217 L 439.51976 253.67795 L 565.0158 253.67795 L 565.0158 367.30295 L 613.672 367.30295 L 613.672 253.67795 L 739.16805 253.67795 L 739.16805 205.0217 L 613.672 205.0217 L 613.672 91.3967 L 565.0158 91.3967 Z" fill="#f3f3f3"/>
+        <path d="M 565.0158 205.0217 L 439.51976 205.0217 L 439.51976 253.67795 L 565.0158 253.67795 L 565.0158 367.30295 L 613.672 367.30295 L 613.672 253.67795 L 739.16805 253.67795 L 739.16805 205.0217 L 613.672 205.0217 L 613.672 91.3967 L 565.0158 91.3967 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_463">
+        <rect x="426.35953" y="157.22165" width="28.85127" height="144.25636" fill="#f3f3f3"/>
+        <rect x="426.35953" y="157.22165" width="28.85127" height="144.25636" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_462">
+        <rect x="455.2108" y="181.51745" width="28.85127" height="95.66474" fill="#f3f3f3"/>
+        <rect x="455.2108" y="181.51745" width="28.85127" height="95.66474" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_466">
+        <rect x="723.477" y="157.22165" width="28.85127" height="144.25636" fill="#f3f3f3"/>
+        <rect x="723.477" y="157.22165" width="28.85127" height="144.25636" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_465">
+        <rect x="694.6257" y="181.51745" width="28.85127" height="95.66474" fill="#f3f3f3"/>
+        <rect x="694.6257" y="181.51745" width="28.85127" height="95.66474" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_470">
+        <rect x="517.2157" y="66.36545" width="144.25636" height="28.85127" fill="#f3f3f3"/>
+        <rect x="517.2157" y="66.36545" width="144.25636" height="28.85127" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_469">
+        <rect x="541.51154" y="95.21672" width="95.66474" height="28.85127" fill="#f3f3f3"/>
+        <rect x="541.51154" y="95.21672" width="95.66474" height="28.85127" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_474">
+        <rect x="517.2157" y="363.6175" width="144.25636" height="28.85127" fill="#f3f3f3"/>
+        <rect x="517.2157" y="363.6175" width="144.25636" height="28.85127" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_473">
+        <rect x="541.51154" y="334.7662" width="95.66474" height="28.85127" fill="#f3f3f3"/>
+        <rect x="541.51154" y="334.7662" width="95.66474" height="28.85127" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_14">
+        <line x1="427.5" y1="67.5" x2="420.75" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_13">
+        <line x1="589.5" y1="67.5" x2="589.5" y2="58.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_12">
+        <line x1="751.5" y1="67.5" x2="758.25" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="420.75" y1="398.25" x2="427.5" y2="391.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="758.25" y1="398.25" x2="751.5" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="589.5" y1="400.5" x2="589.5" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="427.5" y1="229.5" x2="418.5" y2="229.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="760.5" y1="229.48438" x2="751.5" y2="229.48438" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_6">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_5">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

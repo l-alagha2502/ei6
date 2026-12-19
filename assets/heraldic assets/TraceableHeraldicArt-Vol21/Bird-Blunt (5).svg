@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="63 63 99 351" width="99" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 63 L 162 63 L 162 414 L 63 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Bird-Blunt_(5)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Bird-Blunt (5)</title>
+    <g id="Bird-Blunt_(5)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_770">
+          <ellipse cx="112.5" cy="402.51" rx="5.77500922788345" ry="9.24001476461352" fill="#f3f3f3"/>
+          <ellipse cx="112.5" cy="402.51" rx="5.77500922788345" ry="9.24001476461352" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_769">
+          <path d="M 103.26 355.29687 C 100.74402 360.3825 97.90327 365.08808 94.95725 368.0341 C 85.48504 377.50628 87.94077 390.96004 94.87081 397.89 C 101.80081 404.82 120.2808 404.82 129.25898 397.71584 C 138.23719 390.61173 138.90533 377.33214 129.43311 367.85998 C 126.62198 365.04883 124.01559 360.6509 121.74 355.8557 L 121.74 65.25 L 103.26 65.25 Z" fill="#f3f3f3"/>
+          <path d="M 103.26 355.29687 C 100.74402 360.3825 97.90327 365.08808 94.95725 368.0341 C 85.48504 377.50628 87.94077 390.96004 94.87081 397.89 C 101.80081 404.82 120.2808 404.82 129.25898 397.71584 C 138.23719 390.61173 138.90533 377.33214 129.43311 367.85998 C 126.62198 365.04883 124.01559 360.6509 121.74 355.8557 L 121.74 65.25 L 103.26 65.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_768">
+          <path d="M 68.61 136.86 L 103.26 97.59 L 103.26 240.81 Z" fill="#e1e1e1"/>
+          <path d="M 68.61 136.86 L 103.26 97.59 L 103.26 240.81 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_767">
+          <path d="M 156.39 136.86 L 121.74 97.59 L 121.74 240.81 Z" fill="#e1e1e1"/>
+          <path d="M 156.39 136.86 L 121.74 97.59 L 121.74 240.81 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

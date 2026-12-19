@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="49.5 72 126 333" width="126" height="333">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 49.5 72 L 175.5 72 L 175.5 405 L 49.5 405 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Banner_(6)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Banner (6)</title>
+    <g id="Banner_(6)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_768">
+          <path d="M 171.52734 74.25 L 148.42969 74.25 C 148.42969 74.25 148.42969 389.5091 148.42969 397.07534 C 148.42969 404.64155 171.52734 404.64155 171.52734 397.07534 C 171.52734 389.5091 171.52734 74.25 171.52734 74.25 Z" fill="#f3f3f3"/>
+          <path d="M 171.52734 74.25 L 148.42969 74.25 C 148.42969 74.25 148.42969 389.5091 148.42969 397.07534 C 148.42969 404.64155 171.52734 404.64155 171.52734 397.07534 C 171.52734 389.5091 171.52734 74.25 171.52734 74.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_767">
+          <path d="M 53.472656 104.53359 L 68.87109 104.53359 L 68.87109 96.83438 L 53.472656 96.83438 L 53.472656 74.25 L 148.42969 74.25 L 148.42969 217.96875 L 53.472656 217.96875 L 53.472656 195.38437 L 68.87109 195.38437 L 68.87109 187.68516 L 53.472656 187.68516 L 53.472656 165.10078 L 68.87109 165.10078 L 68.87109 157.40156 L 53.472656 157.40156 L 53.472656 134.81719 L 68.87109 134.81719 L 68.87109 127.11797 L 53.472656 127.11797 Z" fill="#f3f3f3"/>
+          <path d="M 53.472656 104.53359 L 68.87109 104.53359 L 68.87109 96.83438 L 53.472656 96.83438 L 53.472656 74.25 L 148.42969 74.25 L 148.42969 217.96875 L 53.472656 217.96875 L 53.472656 195.38437 L 68.87109 195.38437 L 68.87109 187.68516 L 53.472656 187.68516 L 53.472656 165.10078 L 68.87109 165.10078 L 68.87109 157.40156 L 53.472656 157.40156 L 53.472656 134.81719 L 68.87109 134.81719 L 68.87109 127.11797 L 53.472656 127.11797 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

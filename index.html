@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090909">
+    <meta name="description" content="Browse the eI6 ebook collection, organized by section.">
+    <title>eI6 — eBooks Intelligence, Section 6</title>
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="books.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="side-standards" aria-hidden="true">
+      <span class="standard-crossbar standard-crossbar--left"></span>
+      <div class="side-standard side-standard--left">
+        <div class="standard-face">
+          <span class="standard-mark">VI</span>
+          <img src="assets/heraldic%20assets/TraceableHeraldicArt-Vol21/Gauntlet%20Aversed%20%283%29.svg" alt="">
+        </div>
+      </div>
+      <span class="standard-crossbar standard-crossbar--right"></span>
+      <div class="side-standard side-standard--right">
+        <div class="standard-face">
+          <span class="standard-mark">VI</span>
+          <img src="assets/heraldic%20assets/TraceableHeraldicArt-Vol21/Gauntlet%20Aversed%20%283%29.svg" alt="">
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="eI6 home">
+        <img class="brand-logo" src="assets/logo.svg" alt="eI6 logo">
+        <span class="brand-copy"><strong>eBooks Intelligence</strong><small>The sixth section</small></span>
+      </a>
+      <nav class="scroll-nav" aria-label="Main navigation">
+        <a class="nav-link" href="#home" aria-current="page">
+          <img src="assets/heraldic%20assets/TraceableHeraldicArt-Vol17/Castle%20of%20One%20Tower.svg" alt="" aria-hidden="true">
+          <span>Home</span>
+        </a>
+        <a class="nav-link" href="#search">
+          <img src="assets/heraldic%20assets/TraceableHeraldicArt-Vol16/Compass%2C%20Drawing%20%281%29.svg" alt="" aria-hidden="true">
+          <span>Search</span>
+        </a>
+        <a class="nav-link" href="#collection">
+          <img src="assets/heraldic%20assets/TraceableHeraldicArt-Vol18/Book%2C%20Open%20%281%29.svg" alt="" aria-hidden="true">
+          <span>Collection</span>
+        </a>
+        <a class="nav-link" href="#about">
+          <img src="assets/heraldic%20assets/TraceableHeraldicArt-Vol11/Owl%20Affronty.svg" alt="" aria-hidden="true">
+          <span>About</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="page-section home-section" id="home" aria-labelledby="page-title">
+        <div class="hero">
+        <p class="eyebrow"><span class="eyebrow-line"></span> The archival elibrary <span class="eyebrow-line"></span></p>
+        <div class="achievement" aria-label="eI6 heraldic achievement">
+          <img class="supporter supporter--left" src="assets/heraldic%20assets/TraceableHeraldicArt-Vol12/Griffin%20Passant%20%281%29.svg" alt="" aria-hidden="true">
+          <div class="achievement-center">
+            <img class="brand-mark" src="assets/logo.svg" alt="eI6 crest">
+            <span class="achievement-rule" aria-hidden="true"></span>
+          </div>
+          <img class="supporter supporter--right" src="assets/heraldic%20assets/TraceableHeraldicArt-Vol12/Griffin%20Passant%20%281%29.svg" alt="" aria-hidden="true">
+        </div>
+        <h1 id="page-title">EBOOKS INTELLIGENCE <span aria-hidden="true">•</span> SECTION VI</h1>
+        <p class="intro-text">eBooks Intelligence, Section 6 (eI6) is a free, organised library for discovering and accessing books from across the web.</p>
+        </div>
+
+        <div class="home-action">
+          <span class="home-action-rule" aria-hidden="true"></span>
+          <a class="home-cta" href="#search">Find Books</a>
+          <span class="home-action-rule" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <section class="page-section library" id="search" aria-label="Book search" hidden>
+        <div class="catalog-controls">
+          <label class="search-box">
+            <span class="visually-hidden">Search by title, author, genre, or description</span>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="book-search" type="search" placeholder="Search the roll" autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <div class="section-filters" id="section-filters" aria-label="Filter by genre. Multiple genres can be selected."></div>
+          <p class="book-count" id="book-count" aria-live="polite">Loading titles…</p>
+        </div>
+
+        <div class="book-grid" id="book-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No books match that search. Try another title or genre.</p>
+      </section>
+
+      <section class="page-section collection-page" id="collection" aria-labelledby="collection-title" hidden>
+        <div class="library-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Your personal register</p>
+            <h2 id="collection-title">Read &amp; collected</h2>
+          </div>
+          <p class="book-count" id="collection-count" aria-live="polite">0 books saved</p>
+        </div>
+        <div class="collection-tabs" role="tablist" aria-label="Collection category">
+          <button class="collection-tab" id="read-tab" type="button" role="tab" aria-selected="true" aria-controls="read-panel" data-collection-view="read">Read</button>
+          <button class="collection-tab" id="wishlist-tab" type="button" role="tab" aria-selected="false" aria-controls="wishlist-panel" data-collection-view="wishlist">Wishlist</button>
+          <button class="collection-tab" id="spotlight-tab" type="button" role="tab" aria-selected="false" aria-controls="spotlight-panel" data-collection-view="spotlight">Spotlight</button>
+        </div>
+        <div class="collection-tools">
+          <p>Keep track of finished books, leave a rating, and sort your reading record.</p>
+          <label class="sort-control">Sort by
+            <select id="collection-sort">
+              <option value="recent">Recently added</option>
+              <option value="title">Title</option>
+              <option value="rating">Highest rated</option>
+            </select>
+          </label>
+        </div>
+        <p class="empty-state collection-empty" id="collection-empty" hidden>Your collection is waiting. Mark a book as read or add one to your wishlist from Search.</p>
+        <section class="collection-section" id="read-panel" role="tabpanel" aria-labelledby="read-tab">
+          <h3 id="read-section-title">Read</h3>
+          <div class="book-grid" id="collection-grid" aria-live="polite"></div>
+          <p class="empty-state collection-section-empty" id="read-collection-empty" hidden>No books marked as read yet.</p>
+        </section>
+        <section class="collection-section" id="wishlist-panel" role="tabpanel" aria-labelledby="wishlist-tab" hidden>
+          <h3 id="wishlist-section-title">Wishlist</h3>
+          <div class="book-grid" id="wishlist-grid" aria-live="polite"></div>
+          <p class="empty-state collection-section-empty" id="wishlist-collection-empty" hidden>Your wishlist is empty. Add books to read later from Search.</p>
+        </section>
+        <section class="collection-section" id="spotlight-panel" role="tabpanel" aria-labelledby="spotlight-tab" hidden>
+          <h3 id="spotlight-section-title">Spotlight</h3>
+          <div class="book-grid" id="spotlight-grid" aria-live="polite"></div>
+          <p class="empty-state collection-section-empty" id="spotlight-collection-empty" hidden>Books rated 5 stars will appear here.</p>
+        </section>
+      </section>
+
+      <section class="page-section about-page" id="about" aria-labelledby="about-title" hidden>
+        <p class="eyebrow"><span class="eyebrow-line"></span> Whats eI6 Anyways</p>
+        <h2 id="about-title">About eI6</h2>
+        <div class="about-card">
+          <img src="assets/logo.svg" alt="eI6 crest">
+          <div>
+            <h3>An Openlibrary for eBooks</h3>
+            <p>eBooks Intelligence, Section 6 is a project designed and created to act as an eLibrary completely free of ads and payments (Reading is a human right).</p>
+            <div class="about-actions">
+              <a class="text-link" href="https://lqmn.page" target="_blank" rel="noopener noreferrer">Made by Luqa <span aria-hidden="true">↗</span></a>
+              <button class="text-link copyright-trigger" id="copyright-button" type="button">Copyright Issues?</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mobile-heraldic-footer" aria-hidden="true">
+      <span class="mobile-footer-rule"></span>
+      <img src="assets/logo.svg" alt="">
+      <span class="mobile-footer-mark">VI</span>
+      <span class="mobile-footer-rule"></span>
+    </footer>
+
+    <dialog class="dossier-dialog" id="dossier-dialog" aria-labelledby="dossier-title">
+      <div class="dossier-frame">
+        <button class="dossier-close" type="button" aria-label="Close dossier">×</button>
+        <p class="eyebrow"><span class="eyebrow-line"></span> Official Section VI record</p>
+        <div class="dossier-content" id="dossier-content"></div>
+      </div>
+    </dialog>
+
+    <dialog class="dossier-dialog copyright-dialog" id="copyright-dialog" aria-labelledby="copyright-title">
+      <div class="dossier-frame">
+        <button class="dossier-close" type="button" aria-label="Close copyright information">×</button>
+        <div class="copyright-message">
+          <img src="assets/heraldic%20assets/TraceableHeraldicArt-Vol21/Helm%2C%20Corinthian.svg" alt="Corinthian helmet heraldic symbol">
+          <div>
+            <h2 class="copyright-title" id="copyright-title">Copyright Issues?</h2>
+            <p>All books indexed in eI6 are publicly accessible from external sources. If you own the rights to a work and would like a link removed for copyright reasons, contact: <a href="mailto:l.alagha2502@gmail.com">l.alagha2502@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+  </body>
+</html>

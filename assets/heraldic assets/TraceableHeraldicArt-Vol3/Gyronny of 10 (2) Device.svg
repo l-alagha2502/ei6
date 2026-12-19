@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Gyronny_of_10_(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Gyronny of 10 (2)</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Gyronny_of_10_(2)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 543)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Multi-part field division. Must use two contrasting tinctures.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Source: Beyeren Armorial. Artist: Claes Heinenzoon. (Folio 8v.)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_31">
+        <path d="M 401.4245 188.64384 L 220.26728 247.50538 L 351.7754 66.5 L 401.4792 66.5 C 401.4792 66.5 401.43183 102.24255 401.4245 188.64384 Z M 328.35302 396.0334 L 220.4411 247.50538 L 383.05114 300.3406 C 370.18547 333.18274 351.23252 365.7443 328.35302 396.0334 Z M 112.71552 396.01616 L 220.49482 247.6707 L 220.49482 500.68307 C 181.0449 473.08856 143.38001 436.5769 112.71552 396.01616 Z M 39.36207 188.96496 L 220.3542 247.77287 L 57.95583 300.5393 C 46.114493 270.53704 39.361025 240.33905 39.361025 211.5 C 39.361025 203.63795 39.361393 196.1289 39.36207 188.96496 Z M 220.21357 66.5 L 220.21357 247.6707 L 88.58535 66.5 Z" fill="#e1e1e1"/>
+        <path d="M 401.4245 188.64384 L 220.26728 247.50538 L 351.7754 66.5 L 401.4792 66.5 C 401.4792 66.5 401.43183 102.24255 401.4245 188.64384 Z M 328.35302 396.0334 L 220.4411 247.50538 L 383.05114 300.3406 C 370.18547 333.18274 351.23252 365.7443 328.35302 396.0334 Z M 112.71552 396.01616 L 220.49482 247.6707 L 220.49482 500.68307 C 181.0449 473.08856 143.38001 436.5769 112.71552 396.01616 Z M 39.36207 188.96496 L 220.3542 247.77287 L 57.95583 300.5393 C 46.114493 270.53704 39.361025 240.33905 39.361025 211.5 C 39.361025 203.63795 39.361393 196.1289 39.36207 188.96496 Z M 220.21357 66.5 L 220.21357 247.6707 L 88.58535 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

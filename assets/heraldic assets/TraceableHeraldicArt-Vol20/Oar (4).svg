@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" viewBox="76.5 63 72 351" width="72" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 76.5 63 L 148.5 63 L 148.5 414 L 76.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Oar_(4)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Oar (4)</title>
+    <g id="Oar_(4)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_768">
+          <ellipse cx="112.5" cy="403.25225" rx="14.1629468328798" ry="8.49776809972794" fill="#f3f3f3"/>
+          <ellipse cx="112.5" cy="403.25225" rx="14.1629468328798" ry="8.49776809972794" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_767">
+          <path d="M 106.83483 224.2591 C 106.83483 255.642 106.83483 396.894 106.83483 399.4116 C 106.83483 402.2442 118.16517 402.2442 118.16517 399.4116 C 118.16517 396.894 118.16517 255.642 118.16517 224.2591 C 132.66871 211.81971 143.65847 155.55944 143.65843 138.89719 C 143.65848 120.12442 141.06191 65.25 112.5 65.25 C 83.93809 65.24984 81.34152 120.12442 81.34157 138.89719 C 81.34153 155.55944 92.33129 211.81971 106.83483 224.2591 Z" fill="#f3f3f3"/>
+          <path d="M 106.83483 224.2591 C 106.83483 255.642 106.83483 396.894 106.83483 399.4116 C 106.83483 402.2442 118.16517 402.2442 118.16517 399.4116 C 118.16517 396.894 118.16517 255.642 118.16517 224.2591 C 132.66871 211.81971 143.65847 155.55944 143.65843 138.89719 C 143.65848 120.12442 141.06191 65.25 112.5 65.25 C 83.93809 65.24984 81.34152 120.12442 81.34157 138.89719 C 81.34153 155.55944 92.33129 211.81971 106.83483 224.2591 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

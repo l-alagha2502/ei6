@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="65.25 69.75 94.5 337.5" width="94.5" height="337.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 65.25 69.75 L 159.75 69.75 L 159.75 407.25 L 65.25 407.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Column_(9)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Column (9)</title>
+    <g id="Column_(9)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_771">
+          <rect x="76.5" y="85.5" width="72" height="306" fill="#f3f3f3"/>
+          <rect x="76.5" y="85.5" width="72" height="306" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_770">
+          <path d="M 74.25 81 L 150.75 81 C 151.99264 81 153 82.00736 153 83.25 L 153 83.25 C 153 84.49264 151.99264 85.5 150.75 85.5 L 74.25 85.5 C 73.00736 85.5 72 84.49264 72 83.25 L 72 83.25 C 72 82.00736 73.00736 81 74.25 81 Z" fill="#f3f3f3"/>
+          <path d="M 74.25 81 L 150.75 81 C 151.99264 81 153 82.00736 153 83.25 L 153 83.25 C 153 84.49264 151.99264 85.5 150.75 85.5 L 74.25 85.5 C 73.00736 85.5 72 84.49264 72 83.25 L 72 83.25 C 72 82.00736 73.00736 81 74.25 81 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_769">
+          <path d="M 67.5 76.5 C 67.5 78.98528 69.51472 81 72 81 L 153 81 C 155.48528 81 157.5 78.98528 157.5 76.5 L 157.5 72 L 153 72 L 72 72 L 67.5 72 Z" fill="#f3f3f3"/>
+          <path d="M 67.5 76.5 C 67.5 78.98528 69.51472 81 72 81 L 153 81 C 155.48528 81 157.5 78.98528 157.5 76.5 L 157.5 72 L 153 72 L 72 72 L 67.5 72 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_768">
+          <path d="M 74.25 396 L 150.75 396 C 151.99264 396 153 394.99264 153 393.75 L 153 393.75 C 153 392.50736 151.99264 391.5 150.75 391.5 L 74.25 391.5 C 73.00736 391.5 72 392.50736 72 393.75 L 72 393.75 C 72 394.99264 73.00736 396 74.25 396 Z" fill="#f3f3f3"/>
+          <path d="M 74.25 396 L 150.75 396 C 151.99264 396 153 394.99264 153 393.75 L 153 393.75 C 153 392.50736 151.99264 391.5 150.75 391.5 L 74.25 391.5 C 73.00736 391.5 72 392.50736 72 393.75 L 72 393.75 C 72 394.99264 73.00736 396 74.25 396 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_767">
+          <path d="M 67.5 400.5 C 67.5 398.0147 69.51472 396 72 396 L 153 396 C 155.48528 396 157.5 398.0147 157.5 400.5 L 157.5 405 L 153 405 L 72 405 L 67.5 405 Z" fill="#f3f3f3"/>
+          <path d="M 67.5 400.5 C 67.5 398.0147 69.51472 396 72 396 L 153 396 C 155.48528 396 157.5 398.0147 157.5 400.5 L 157.5 405 L 153 405 L 72 405 L 67.5 405 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

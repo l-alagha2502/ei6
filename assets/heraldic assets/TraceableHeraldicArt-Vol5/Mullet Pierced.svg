@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="36 60.74866 292.5 281.25134" width="292.5" height="281.25134">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 60.74866 L 328.5 60.74866 L 328.5 342 L 36 342 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mullet_Pierced" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Mullet Pierced</title>
+    <g id="Mullet_Pierced_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_55">
+        <path d="M 182.25 63.46377 L 154.32933 176.47658 L 38.25 168.1153 L 137.0734 229.5998 L 93.25311 337.44505 L 182.25 262.43173 L 271.2469 337.44505 L 227.4266 229.5998 L 326.25 168.1153 L 210.17067 176.47658 Z M 202.93285 194.22823 C 214.35574 205.65427 214.35574 224.17952 202.93285 235.60556 C 191.51002 247.03166 172.98998 247.03166 161.56715 235.60556 C 150.14426 224.17952 150.14426 205.65427 161.56715 194.22823 C 172.98998 182.80213 191.51002 182.80213 202.93285 194.22823" fill="#f3f3f3"/>
+        <path d="M 182.25 63.46377 L 154.32933 176.47658 L 38.25 168.1153 L 137.0734 229.5998 L 93.25311 337.44505 L 182.25 262.43173 L 271.2469 337.44505 L 227.4266 229.5998 L 326.25 168.1153 L 210.17067 176.47658 Z M 202.93285 194.22823 C 214.35574 205.65427 214.35574 224.17952 202.93285 235.60556 C 191.51002 247.03166 172.98998 247.03166 161.56715 235.60556 C 150.14426 224.17952 150.14426 205.65427 161.56715 194.22823 C 172.98998 182.80213 191.51002 182.80213 202.93285 194.22823" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

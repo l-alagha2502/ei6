@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Bendy_(of_10)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Bendy (of 10)</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Bendy_(of_10)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <path d="M 623.2604 66.5 L 752.1354 195.375 L 752.1354 129.67188 L 688.96354 66.5 Z M 491.85417 66.5 L 752.1354 326.78125 L 752.1354 261.07813 L 557.5573 66.5 Z M 426.16667 68.46875 L 426.16667 132.21875 L 686.4167 392.46875 L 750.1979 392.46875 L 751.15885 391.5078 L 427.14323 67.49219 Z M 426.16667 263.625 L 555.0104 392.46875 L 620.71354 392.46875 L 426.16667 197.92188 Z M 489.3073 392.46875 L 426.16667 329.32813 L 426.16667 392.46875 Z" fill="#e1e1e1"/>
+        <path d="M 623.2604 66.5 L 752.1354 195.375 L 752.1354 129.67188 L 688.96354 66.5 Z M 491.85417 66.5 L 752.1354 326.78125 L 752.1354 261.07813 L 557.5573 66.5 Z M 426.16667 68.46875 L 426.16667 132.21875 L 686.4167 392.46875 L 750.1979 392.46875 L 751.15885 391.5078 L 427.14323 67.49219 Z M 426.16667 263.625 L 555.0104 392.46875 L 620.71354 392.46875 L 426.16667 197.92188 Z M 489.3073 392.46875 L 426.16667 329.32813 L 426.16667 392.46875 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

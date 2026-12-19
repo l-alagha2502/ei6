@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="36 369 144 144" width="144" height="144">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 369 L 180 369 L 180 513 L 36 513 Z"/>
+    </clipPath>
+    <clipPath id="inner_stroke_clip_path">
+      <path d="M 180 369 L 36 369 L 36 513 L 180 513 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Squares_(1)" stroke-dasharray="none" fill-opacity="1" stroke-opacity="1" fill="none" stroke="none">
+    <title>Squares (1)</title>
+    <g id="Squares_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_157">
+        <rect x="36" y="369" width="144" height="144" fill="#f3f3f3"/>
+      </g>
+      <g id="Graphic_296">
+        <rect x="36" y="369" width="72" height="72" fill="#e1e1e1"/>
+      </g>
+      <g id="Graphic_294">
+        <rect x="108" y="441" width="72" height="72" fill="#e1e1e1"/>
+      </g>
+      <g id="Graphic_299">
+        <rect x="36" y="369" width="144" height="144" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" clip-path="url(#inner_stroke_clip_path)"/>
+      </g>
+      <g id="Group_313">
+        <g id="Line_300">
+          <line x1="36.5" y1="441" x2="179.5" y2="441" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_301">
+          <line x1="108" y1="369.5625" x2="108" y2="512.4375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

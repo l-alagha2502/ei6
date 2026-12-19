@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Chevron_Embattled_(1)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Chevron Embattled (1)</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Chevron_Embattled_(1)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_4">
+        <path d="M 426.5 307.78525 L 426.5 356.59747 L 426.5 392.46875 L 752.46875 392.46875 L 752.46875 356.59747 L 752.46875 307.78525 L 728.2381 332.25374 L 703.3849 307.4005 L 728.1253 282.41728 L 702.9326 257.4695 L 678.31406 282.32968 L 653.4608 257.47646 L 678.04626 232.6497 L 652.8536 207.7019 L 628.39 232.40562 L 602.66295 206.67857 L 626.9843 182.59368 L 589.5379 144.7797 L 551.7239 182.2261 L 576.12134 206.86304 L 550.57876 232.40562 L 526.1152 207.7019 L 500.9225 232.6497 L 525.5079 257.47646 L 500.6547 282.32968 L 476.03617 257.4695 L 450.8435 282.41728 L 475.58386 307.4005 L 450.73063 332.25374 Z" fill="#e1e1e1"/>
+        <path d="M 426.5 307.78525 L 426.5 356.59747 L 426.5 392.46875 L 752.46875 392.46875 L 752.46875 356.59747 L 752.46875 307.78525 L 728.2381 332.25374 L 703.3849 307.4005 L 728.1253 282.41728 L 702.9326 257.4695 L 678.31406 282.32968 L 653.4608 257.47646 L 678.04626 232.6497 L 652.8536 207.7019 L 628.39 232.40562 L 602.66295 206.67857 L 626.9843 182.59368 L 589.5379 144.7797 L 551.7239 182.2261 L 576.12134 206.86304 L 550.57876 232.40562 L 526.1152 207.7019 L 500.9225 232.6497 L 525.5079 257.47646 L 500.6547 282.32968 L 476.03617 257.4695 L 450.8435 282.41728 L 475.58386 307.4005 L 450.73063 332.25374 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

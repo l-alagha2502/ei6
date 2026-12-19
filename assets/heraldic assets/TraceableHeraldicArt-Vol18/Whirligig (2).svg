@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="72 63 220.5 351" width="220.5" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 72 63 L 292.5 63 L 292.5 360 L 261.96923 414 L 72 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Whirligig_(2)" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Whirligig (2)</title>
+    <g id="Whirligig_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <g id="Graphic_60">
+          <path d="M 178.42174 105.3103 L 186.07826 105.3103 C 186.07826 105.3103 186.07826 401.3873 186.07826 407.30884 C 186.07826 413.2304 178.42174 413.2304 178.42174 407.30884 C 178.42174 401.3873 178.42174 105.3103 178.42174 105.3103 Z" fill="#f3f3f3"/>
+          <path d="M 178.42174 105.3103 L 186.07826 105.3103 C 186.07826 105.3103 186.07826 401.3873 186.07826 407.30884 C 186.07826 413.2304 178.42174 413.2304 178.42174 407.30884 C 178.42174 401.3873 178.42174 105.3103 178.42174 105.3103 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_59">
+          <path d="M 90.54776 79.665935 L 275.43848 129.20726 L 273.95224 134.75398 L 89.06152 85.21266 Z" fill="#f3f3f3"/>
+          <path d="M 90.54776 79.665935 L 275.43848 129.20726 L 273.95224 134.75398 L 89.06152 85.21266 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_58">
+          <path d="M 91.0289 77.84947 L 150.19393 93.7027 L 135.33153 149.16991 L 76.1665 133.31669 Z" fill="#f3f3f3"/>
+          <path d="M 91.0289 77.84947 L 150.19393 93.7027 L 135.33153 149.16991 L 76.1665 133.31669 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_57">
+          <path d="M 88.31335 87.98402 C 88.31335 87.98402 148.33643 104.30712 147.47838 103.83725" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"/>
+        </g>
+        <g id="Graphic_56">
+          <path d="M 273.4711 136.57044 L 214.30607 120.71722 L 229.16847 65.25 L 288.3335 81.10322 Z" fill="#f3f3f3"/>
+          <path d="M 273.4711 136.57044 L 214.30607 120.71722 L 229.16847 65.25 L 288.3335 81.10322 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_55">
+          <path d="M 276.18665 126.43589 C 276.18665 126.43589 216.16357 110.11279 217.02162 110.58267" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"/>
+        </g>
+        <g id="Graphic_54">
+          <path d="M 178.44607 106.7152 C 178.31972 107.55392 178.68537 108.42642 179.54301 109.06965 C 181.03804 110.19092 183.46196 110.19092 184.95699 109.06965 C 185.81463 108.42642 186.18028 107.55392 186.05393 106.7152 L 186.07826 106.7152 C 186.07826 104.60091 182.84914 100.87684 182.25 100.87684 C 181.65086 100.87684 178.42174 104.60091 178.42174 106.7152 Z" fill="#f3f3f3"/>
+          <path d="M 178.44607 106.7152 C 178.31972 107.55392 178.68537 108.42642 179.54301 109.06965 C 181.03804 110.19092 183.46196 110.19092 184.95699 109.06965 C 185.81463 108.42642 186.18028 107.55392 186.05393 106.7152 L 186.07826 106.7152 C 186.07826 104.60091 182.84914 100.87684 182.25 100.87684 C 181.65086 100.87684 178.42174 104.60091 178.42174 106.7152 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="45 63 135 351" width="135" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 45 63 L 180 63 L 180 414 L 45 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Nail,_Passion_(3)" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Nail, Passion (3)</title>
+    <g id="Nail,_Passion_(3)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_769">
+        <g id="Graphic_768">
+          <path d="M 48.42123 138.82192 C 105.38014 174.42123 93.5137 388.01712 112.5 411.75 C 129.11301 388.01712 119.61986 174.42123 176.57877 138.82192 L 112.5 138.82192 Z" fill="#f3f3f3"/>
+          <path d="M 48.42123 138.82192 C 105.38014 174.42123 93.5137 388.01712 112.5 411.75 C 129.11301 388.01712 119.61986 174.42123 176.57877 138.82192 L 112.5 138.82192 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_767">
+          <path d="M 112.5 65.25 C 133.85959 110.34247 176.57877 138.82192 176.57877 138.82192 C 176.57877 138.82192 129.11301 155.43493 112.5 179.1678 C 95.88699 155.43493 48.42123 138.82192 48.42123 138.82192 C 48.42123 138.82192 91.14041 110.34247 112.5 65.25 Z" fill="#f3f3f3"/>
+          <path d="M 112.5 65.25 C 133.85959 110.34247 176.57877 138.82192 176.57877 138.82192 C 176.57877 138.82192 129.11301 155.43493 112.5 179.1678 C 95.88699 155.43493 48.42123 138.82192 48.42123 138.82192 C 48.42123 138.82192 91.14041 110.34247 112.5 65.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_766">
+          <path d="M 112.5 65.25 C 112.5 65.25 112.70673 409.575 112.5 409.3767" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

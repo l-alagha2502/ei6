@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="33.75 61.41851 297 295.2065" width="297" height="295.2065">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 33.75 61.41851 L 330.75 61.41851 L 330.75 356.625 L 33.75 356.625 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Formy_Calvary" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross Formy Calvary</title>
+    <g id="Cross_Formy_Calvary_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_3">
+        <g id="Graphic_7">
+          <path d="M 226.38344 149.01726 C 244.7442 150.10043 261.70635 159.2276 272.7807 173.98317 L 272.7807 106.15265 C 261.72465 120.88247 244.8001 130.00416 226.47228 131.11113 L 191.02469 131.25247 L 191.15795 109.47052 C 192.2338 91.0184 201.3173 73.97119 216.00384 62.841685 L 148.49202 62.841685 C 163.15571 73.95133 172.2366 90.96099 173.3379 109.38125 L 173.47117 131.25247 L 138.03098 131.11113 C 119.70051 130.00629 102.77285 120.88438 91.71516 106.15265 L 91.71516 173.98317 C 102.79115 159.22568 119.7564 150.0983 138.11982 149.01726 L 173.47117 148.88335 L 173.3379 216.68412 C 172.23447 235.10173 163.15381 252.10826 148.49202 263.21625 L 216.00384 263.21625 C 201.3192 252.0884 192.23592 235.04432 191.15795 216.59485 L 191.02469 148.88335 Z" fill="#f3f3f3"/>
+          <path d="M 226.38344 149.01726 C 244.7442 150.10043 261.70635 159.2276 272.7807 173.98317 L 272.7807 106.15265 C 261.72465 120.88247 244.8001 130.00416 226.47228 131.11113 L 191.02469 131.25247 L 191.15795 109.47052 C 192.2338 91.0184 201.3173 73.97119 216.00384 62.841685 L 148.49202 62.841685 C 163.15571 73.95133 172.2366 90.96099 173.3379 109.38125 L 173.47117 131.25247 L 138.03098 131.11113 C 119.70051 130.00629 102.77285 120.88438 91.71516 106.15265 L 91.71516 173.98317 C 102.79115 159.22568 119.7564 150.0983 138.11982 149.01726 L 173.47117 148.88335 L 173.3379 216.68412 C 172.23447 235.10173 163.15381 252.10826 148.49202 263.21625 L 216.00384 263.21625 C 201.3192 252.0884 192.23592 235.04432 191.15795 216.59485 L 191.02469 148.88335 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_6">
+          <rect x="114.7863" y="263.21625" width="134.9274" height="30.66186" fill="#f3f3f3"/>
+          <rect x="114.7863" y="263.21625" width="134.9274" height="30.66186" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_5">
+          <rect x="77.30632" y="293.8781" width="209.88707" height="30.66186" fill="#f3f3f3"/>
+          <rect x="77.30632" y="293.8781" width="209.88707" height="30.66186" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_4">
+          <rect x="36.703125" y="324.53997" width="291.09375" height="30.66186" fill="#f3f3f3"/>
+          <rect x="36.703125" y="324.53997" width="291.09375" height="30.66186" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

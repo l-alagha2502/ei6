@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+    <font-face font-family="Cochin" font-size="12" panose-1="2 0 6 3 2 0 0 2 0 3" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="372" cap-height="658" ascent="897.0032" descent="-250" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Cochin"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-04-11 20:01:16 +0000</dc:date>
+  </metadata>
+  <g id="Per_Fess_Wavy" fill-opacity="1" fill="none" stroke-dasharray="none" stroke="none" stroke-opacity="1">
+    <title>Per Fess Wavy</title>
+    <g id="Fields: Master layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Fess_Wavy: Layer 3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 529)" fill="black">
+          <tspan font-family="Cochin" font-size="12" font-weight="400" fill="black" x="0" y="11">Equal field division. </tspan>
+          <tspan font-family="Cochin" font-size="12" font-weight="400" fill="black" x="0" y="30">May use any two tinctures, except sable and purpure or </tspan>
+          <tspan font-family="Cochin" font-size="12" font-weight="400" fill="black" x="0" y="44">sable and azure.</tspan>
+        </text>
+      </g>
+      <g id="Graphic_4">
+        <path d="M 396.8776 254.36713 C 378.9771 251.76926 385.7112 229.5 364.55735 229.5 C 342.0932 229.5 351.07886 254.61348 328.6147 254.61348 C 306.15055 254.61348 315.1362 229.5 292.67206 229.5 C 270.2079 229.5 279.19357 254.61348 256.7294 254.61348 C 234.26526 254.61348 243.25092 229.5 220.78677 229.5 C 198.32261 229.5 207.30828 254.61348 184.84412 254.61348 C 162.37997 254.61348 171.36563 229.5 148.90148 229.5 C 126.43732 229.5 135.42298 254.61348 112.95883 254.61348 C 90.49468 254.61348 99.48034 229.5 77.01618 229.5 C 55.58901 229.5 62.77512 252.34843 43.989625 254.45788 C 62.85175 346.0959 137.52293 442.82684 220.32415 500.6979 C 303.05057 442.8399 377.93185 345.7671 396.8776 254.3671 Z" fill="#e1e1e1"/>
+        <path d="M 396.8776 254.36713 C 378.9771 251.76926 385.7112 229.5 364.55735 229.5 C 342.0932 229.5 351.07886 254.61348 328.6147 254.61348 C 306.15055 254.61348 315.1362 229.5 292.67206 229.5 C 270.2079 229.5 279.19357 254.61348 256.7294 254.61348 C 234.26526 254.61348 243.25092 229.5 220.78677 229.5 C 198.32261 229.5 207.30828 254.61348 184.84412 254.61348 C 162.37997 254.61348 171.36563 229.5 148.90148 229.5 C 126.43732 229.5 135.42298 254.61348 112.95883 254.61348 C 90.49468 254.61348 99.48034 229.5 77.01618 229.5 C 55.58901 229.5 62.77512 252.34843 43.989625 254.45788 C 62.85175 346.0959 137.52293 442.82684 220.32415 500.6979 C 303.05057 442.8399 377.93185 345.7671 396.8776 254.3671 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

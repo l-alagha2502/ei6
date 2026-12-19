@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="116.96836 172.37075 378.03164 447.2585" width="378.03164" height="447.2585">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 116.96836 172.37075 L 495 172.37075 L 495 619.62925 L 116.96836 619.62925 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Triangular_Shield_(1)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Triangular Shield (1)</title>
+    <g id="Triangular_Shield_(1)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Group_44">
+        <g id="Line_43">
+          <line x1="139.43495" y1="377.08095" x2="472.56505" y2="377.08095" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_42">
+          <line x1="306" y1="172.87075" x2="306" y2="619.12925" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_41">
+          <line x1="139.30256" y1="210.86452" x2="415.27627" y2="485.9343" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_40">
+          <line x1="472.6658" y1="210.89616" x2="196.6921" y2="485.9659" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+    <g id="Triangular_Shield_(1)_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_39">
+        <path d="M 306.37692 180.90723 C 251.821 180.90723 167.3923 179.43729 133.2923 224.8086 C 99.19231 270.17993 131.3923 348.9123 167.4923 423.0387 C 202.81882 495.57685 284.58925 607.9422 304.851 612.72405 C 305.2081 612.95024 305.56043 613.0656 305.9077 613.0656 C 323.8077 613.0656 408.4077 497.3488 444.5077 423.2224 C 480.6077 349.096 512.8077 270.36362 478.7077 224.9923 C 445.3838 180.6536 360.93283 180.90723 306.37692 180.90723 Z" fill="white"/>
+        <path d="M 306.37692 180.90723 C 251.821 180.90723 167.3923 179.43729 133.2923 224.8086 C 99.19231 270.17993 131.3923 348.9123 167.4923 423.0387 C 202.81882 495.57685 284.58925 607.9422 304.851 612.72405 C 305.2081 612.95024 305.56043 613.0656 305.9077 613.0656 C 323.8077 613.0656 408.4077 497.3488 444.5077 423.2224 C 480.6077 349.096 512.8077 270.36362 478.7077 224.9923 C 445.3838 180.6536 360.93283 180.90723 306.37692 180.90723 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

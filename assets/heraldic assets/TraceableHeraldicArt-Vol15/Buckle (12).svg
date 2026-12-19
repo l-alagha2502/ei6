@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="31.5 67.5 297 283.5" width="297" height="283.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 31.5 67.5 L 328.5 67.5 L 328.5 340.26136 L 311.625 351 L 31.5 351 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Buckle_(12)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Buckle (12)</title>
+    <g id="Buckle_(12)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_113">
+        <g id="Graphic_120">
+          <path d="M 49.5 130.5 L 121.5 324 L 252 324 L 324 130.5 C 324 130.5 261 99 187.1884 99 C 113.37681 99 49.5 130.5 49.5 130.5 Z M 82.44 145.44 L 82.44 145.44 C 82.44 145.44 130.98638 124.91304 187.08319 124.91304 C 243.18 124.91304 291.06 145.44 291.06 145.44 L 233.44145 298.08696 L 140.05855 298.08696 Z" fill="#f3f3f3"/>
+          <path d="M 49.5 130.5 L 121.5 324 L 252 324 L 324 130.5 C 324 130.5 261 99 187.1884 99 C 113.37681 99 49.5 130.5 49.5 130.5 Z M 82.44 145.44 L 82.44 145.44 C 82.44 145.44 130.98638 124.91304 187.08319 124.91304 C 243.18 124.91304 291.06 145.44 291.06 145.44 L 233.44145 298.08696 L 140.05855 298.08696 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_119">
+          <path d="M 36 139.5 L 108 333 L 238.5 333 L 252 324 L 121.5 324 L 49.5 130.5 Z" fill="#f3f3f3"/>
+          <path d="M 36 139.5 L 108 333 L 238.5 333 L 252 324 L 121.5 324 L 49.5 130.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_118">
+          <path d="M 223.33861 298.08696 L 233.44145 298.08696 L 291.06 145.44 C 291.06 145.44 243.18 124.91304 187.08319 124.91304 C 130.98638 124.91304 82.44 145.44 82.44 145.44 L 83.80366 149.0527 C 102.38721 142.97087 136.31933 133.91304 173.58319 133.91304 C 229.68 133.91304 277.56 154.44 277.56 154.44 Z" fill="#f3f3f3"/>
+          <path d="M 223.33861 298.08696 L 233.44145 298.08696 L 291.06 145.44 C 291.06 145.44 243.18 124.91304 187.08319 124.91304 C 130.98638 124.91304 82.44 145.44 82.44 145.44 L 83.80366 149.0527 C 102.38721 142.97087 136.31933 133.91304 173.58319 133.91304 C 229.68 133.91304 277.56 154.44 277.56 154.44 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_117">
+          <path d="M 152.81858 328.50014 L 150.59783 346.5 L 204.59783 346.5 L 218.17391 337.8623 L 191.02174 72 L 184.63406 76.22826 C 182.88768 79.73188 156.57085 298.08696 156.57085 298.08696 L 161.84783 298.08696 L 159.03533 324.58152 L 152.84783 328.5 Z" fill="#f3f3f3"/>
+          <path d="M 152.81858 328.50014 L 150.59783 346.5 L 204.59783 346.5 L 218.17391 337.8623 L 191.02174 72 L 184.63406 76.22826 C 182.88768 79.73188 156.57085 298.08696 156.57085 298.08696 L 161.84783 298.08696 L 159.03533 324.58152 L 152.84783 328.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_116">
+          <path d="M 164.09783 337.5 C 164.09783 337.5 188.01087 75.44203 191.09783 72 C 193.62681 75.44203 218.09783 337.5 218.09783 337.5 Z" fill="#f3f3f3"/>
+          <path d="M 164.09783 337.5 C 164.09783 337.5 188.01087 75.44203 191.09783 72 C 193.62681 75.44203 218.09783 337.5 218.09783 337.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_115">
+          <line x1="108" y1="333" x2="121.5" y2="324" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_114">
+          <line x1="150.66165" y1="346.1377" x2="164.16165" y2="337.1377" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

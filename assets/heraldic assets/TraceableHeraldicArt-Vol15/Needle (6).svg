@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="94.5 63 36 351" width="36" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 94.5 63 L 130.5 63 L 130.5 414 L 94.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Needle_(6)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Needle (6)</title>
+    <g id="Needle_(6)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_766">
+        <path d="M 126.99648 111.73171 L 126.99648 111.73171 C 126.99648 111.73171 130.56286 65.25 112.47982 65.25 C 94.39678 65.25 98.01339 111.73171 98.01339 111.73171 L 112.50494 411.75 Z M 116.92793 89.351 C 119.37342 97.5026 119.37342 110.71895 116.92793 118.87055 C 114.48245 127.02219 110.51755 127.02219 108.07207 118.87055 C 105.62658 110.71895 105.62658 97.5026 108.07207 89.351 C 110.51755 81.19936 114.48245 81.19936 116.92793 89.351" fill="#f3f3f3"/>
+        <path d="M 126.99648 111.73171 L 126.99648 111.73171 C 126.99648 111.73171 130.56286 65.25 112.47982 65.25 C 94.39678 65.25 98.01339 111.73171 98.01339 111.73171 L 112.50494 411.75 Z M 116.92793 89.351 C 119.37342 97.5026 119.37342 110.71895 116.92793 118.87055 C 114.48245 127.02219 110.51755 127.02219 108.07207 118.87055 C 105.62658 110.71895 105.62658 97.5026 108.07207 89.351 C 110.51755 81.19936 114.48245 81.19936 116.92793 89.351" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

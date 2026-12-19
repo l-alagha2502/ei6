@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="99 63 27.865387 351.00004" width="27.865387" height="351.00004">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 99 63 L 126.86539 63 L 126.86539 414.00004 L 99 414.00004 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Needle,_Double_Ended_Knitting" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Needle, Double Ended Knitting</title>
+    <g id="Needle,_Double_Ended_Knitting_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_817">
+        <path d="M 103.30769 113.37502 C 103.30769 113.37502 110.52644 65.25002 112.9327 65.25002 C 115.33894 65.25002 122.5577 113.37502 122.5577 113.37502 L 122.5577 368.4375 C 122.5577 368.4375 115.33894 411.75 112.9327 411.75 C 110.52644 411.75 103.30769 368.4375 103.30769 368.4375 Z" fill="#f3f3f3"/>
+        <path d="M 103.30769 113.37502 C 103.30769 113.37502 110.52644 65.25002 112.9327 65.25002 C 115.33894 65.25002 122.5577 113.37502 122.5577 113.37502 L 122.5577 368.4375 C 122.5577 368.4375 115.33894 411.75 112.9327 411.75 C 110.52644 411.75 103.30769 368.4375 103.30769 368.4375 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

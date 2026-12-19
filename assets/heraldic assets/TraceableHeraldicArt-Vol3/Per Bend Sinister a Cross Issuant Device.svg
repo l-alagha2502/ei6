@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Bend_Sinister_a_Cross_Issuant" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Bend Sinister a Cross Issuant</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Bend_Sinister_a_Cross_Issuant_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 529)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Source: Tiroler Handschrift. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="44" xml:space="preserve">Artist unknown. (Folio 49r.)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_10">
+        <path d="M 156.54056 446.5802 C 176.63527 466.8008 198.22818 485.0795 220.40402 500.5729 C 316.28144 433.54166 401.625 313.875 401.625 211.375 C 401.625 114.35095 401.569 71.08728 401.563 66.74157 C 388.1661 144.79772 274.5 243 171.4508 180.45892 L 153.08452 165.04778 L 193.53757 116.83772 L 176.30157 102.375 L 135.84852 150.58506 L 87.58772 110.08944 L 73.125 127.32544 L 121.3858 167.82106 L 80.93275 216.03112 L 98.16875 230.49384 L 138.6218 182.28378 L 159.60175 199.88805 C 234 265.5 180 391.5 129.95378 417.92733 L 143.79339 433.81405 Z" fill="#e1e1e1"/>
+        <path d="M 156.54056 446.5802 C 176.63527 466.8008 198.22818 485.0795 220.40402 500.5729 C 316.28144 433.54166 401.625 313.875 401.625 211.375 C 401.625 114.35095 401.569 71.08728 401.563 66.74157 C 388.1661 144.79772 274.5 243 171.4508 180.45892 L 153.08452 165.04778 L 193.53757 116.83772 L 176.30157 102.375 L 135.84852 150.58506 L 87.58772 110.08944 L 73.125 127.32544 L 121.3858 167.82106 L 80.93275 216.03112 L 98.16875 230.49384 L 138.6218 182.28378 L 159.60175 199.88805 C 234 265.5 180 391.5 129.95378 417.92733 L 143.79339 433.81405 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

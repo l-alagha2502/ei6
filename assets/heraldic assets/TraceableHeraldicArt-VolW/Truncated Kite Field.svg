@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="170 187 271.90364 436.4658" width="271.90364" height="436.4658">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 170 187 L 441.90364 187 L 441.90364 623.4658 L 170 623.4658 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Truncated_Kite" stroke="none" stroke-dasharray="none" fill="none" stroke-opacity="1" fill-opacity="1">
+    <title>Truncated Kite</title>
+    <g id="Truncated_Kite_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <path d="M 440.8613 188 L 171.04658 188 L 171 189 C 171 369 189 531 306.00215 622.1979 C 423 531 440.81983 369 440.81983 189 Z" fill="white"/>
+        <path d="M 440.8613 188 L 171.04658 188 L 171 189 C 171 369 189 531 306.00215 622.1979 C 423 531 440.81983 369 440.81983 189 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="27 49.5 342 342" width="342" height="342">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 221.612 159.60194 L 198 49.5 L 174.388 159.60194 L 103 125.5 L 137.10194 196.888 L 27 220.5 L 137.10194 244.112 L 103 315.5 L 174.388 281.39806 L 198 391.5 L 221.612 281.39806 L 293 315.5 L 258.89806 244.112 L 369 220.5 L 258.89806 196.888 L 293 125.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Compass_Star_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Compass Star (2)</title>
+    <g id="Compass_Star_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_3">
+        <path d="M 220.36926 162.8071 L 198 58.5 L 175.63074 162.8071 L 108 130.5 L 140.3071 198.13074 L 36 220.5 L 140.3071 242.86926 L 108 310.5 L 175.63074 278.1929 L 198 382.5 L 220.36926 278.1929 L 288 310.5 L 255.6929 242.86926 L 360 220.5 L 255.6929 198.13074 L 288 130.5 Z" fill="#f3f3f3"/>
+        <path d="M 220.36926 162.8071 L 198 58.5 L 175.63074 162.8071 L 108 130.5 L 140.3071 198.13074 L 36 220.5 L 140.3071 242.86926 L 108 310.5 L 175.63074 278.1929 L 198 382.5 L 220.36926 278.1929 L 288 310.5 L 255.6929 242.86926 L 360 220.5 L 255.6929 198.13074 L 288 130.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Page_Number_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_8">
+        <text transform="translate(29.25 28)" fill="black">
+          <tspan font-family="Luminari" font-size="12" fill="black" x="80.80643" y="12" xml:space="preserve">Book of Traceable Heraldic Art    </tspan>
+          <tspan font-family="Zapf Dingbats" font-size="12" fill="black" y="12" xml:space="preserve">❧   </tspan>
+          <tspan font-family="Luminari" font-size="12" fill="black" y="12" xml:space="preserve">Jan 03, 2026 </tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

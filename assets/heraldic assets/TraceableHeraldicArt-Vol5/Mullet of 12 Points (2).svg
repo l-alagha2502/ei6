@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="33.75 60.75 297 297" width="297" height="297">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 33.75 60.75 L 330.75 60.75 L 330.75 346.5 L 313.875 357.75 L 33.75 357.75 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mullet_of_12_Points_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Mullet of 12 Points (2)</title>
+    <g id="Mullet_of_12_Points_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_113">
+        <path d="M 182.25 65.25 L 194.72477 162.69354 L 254.25 84.54234 L 216.3317 175.1683 L 306.95766 137.25 L 228.80646 196.77523 L 326.25 209.25 L 228.80646 221.72477 L 306.95766 281.25 L 216.3317 243.3317 L 254.25 333.95766 L 194.72477 255.80646 L 182.25 353.25 L 169.77523 255.80646 L 110.25 333.95766 L 148.1683 243.3317 L 57.54234 281.25 L 135.69354 221.72477 L 38.25 209.25 L 135.69354 196.77523 L 57.54234 137.25 L 148.1683 175.1683 L 110.25 84.54234 L 169.77523 162.69354 Z" fill="#f3f3f3"/>
+        <path d="M 182.25 65.25 L 194.72477 162.69354 L 254.25 84.54234 L 216.3317 175.1683 L 306.95766 137.25 L 228.80646 196.77523 L 326.25 209.25 L 228.80646 221.72477 L 306.95766 281.25 L 216.3317 243.3317 L 254.25 333.95766 L 194.72477 255.80646 L 182.25 353.25 L 169.77523 255.80646 L 110.25 333.95766 L 148.1683 243.3317 L 57.54234 281.25 L 135.69354 221.72477 L 38.25 209.25 L 135.69354 196.77523 L 57.54234 137.25 L 148.1683 175.1683 L 110.25 84.54234 L 169.77523 162.69354 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

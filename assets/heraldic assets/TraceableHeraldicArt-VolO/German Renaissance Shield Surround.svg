@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="102.68978 175.25 406.62044 441.5" width="406.62044" height="441.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 102.68978 175.25 L 509.3102 175.25 L 509.3102 616.75 L 102.68978 616.75 Z"/>
+    </clipPath>
+  </defs>
+  <g id="German_Renaissance_Shield" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>German Renaissance Shield</title>
+    <g id="German_Renaissance_Shield_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Line_24">
+        <line x1="117" y1="396" x2="495" y2="396" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_23">
+        <line x1="306" y1="175.5" x2="306" y2="616.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_22">
+        <line x1="118.13636" y1="226.13636" x2="442.13636" y2="517.8417" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_28">
+        <line x1="493.86364" y1="226.13636" x2="169.86364" y2="517.8417" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="German_Renaissance_Shield_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_27">
+        <path d="M 507.8102 239.9124 C 507.8102 239.9124 410.0584 180 306 180 C 201.9416 180 104.18978 239.9124 104.18978 239.9124 C 104.18978 239.9124 220.86131 298.2248 123.10949 395.97664 C 123.10949 528.4146 293.38686 583.62044 306 612 C 321.76642 583.62044 488.8905 525.6613 488.8905 396.37664 C 391.1387 298.6248 507.8102 239.9124 507.8102 239.9124 Z" fill="white"/>
+        <path d="M 507.8102 239.9124 C 507.8102 239.9124 410.0584 180 306 180 C 201.9416 180 104.18978 239.9124 104.18978 239.9124 C 104.18978 239.9124 220.86131 298.2248 123.10949 395.97664 C 123.10949 528.4146 293.38686 583.62044 306 612 C 321.76642 583.62044 488.8905 525.6613 488.8905 396.37664 C 391.1387 298.6248 507.8102 239.9124 507.8102 239.9124 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

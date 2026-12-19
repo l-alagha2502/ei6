@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+    <font-face font-family="Cochin" font-size="12" panose-1="2 0 6 3 2 0 0 2 0 3" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="372" cap-height="658" ascent="897.0032" descent="-250" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Cochin"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-12-10 21:19:48 +0000</dc:date>
+  </metadata>
+  <g id="Per_Chevron_Ploy" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill-opacity="1" fill="none">
+    <title>Per Chevron Ployé</title>
+    <g id="Fields: Master layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Chevron_Ploy: Layer 3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_4">
+        <path d="M 68.08884 323.94105 C 100.9676 392.3412 158.3701 457.39726 220.32415 500.6979 C 282.4459 457.2506 340.1438 391.69024 373.0542 323.0243 C 373.0542 323.0243 265.5 297 220.5 171 C 175.5 297 68.08884 323.94105 68.08884 323.94105 Z" fill="#e1e1e1"/>
+        <path d="M 68.08884 323.94105 C 100.9676 392.3412 158.3701 457.39726 220.32415 500.6979 C 282.4459 457.2506 340.1438 391.69024 373.0542 323.0243 C 373.0542 323.0243 265.5 297 220.5 171 C 175.5 297 68.08884 323.94105 68.08884 323.94105 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_3">
+        <text transform="translate(36 529)" fill="black">
+          <tspan font-family="Cochin" font-size="12" font-weight="400" fill="black" x="0" y="11">Equal field division. May use any two tinctures.</tspan>
+          <tspan font-family="Cochin" font-size="12" font-weight="400" fill="black" x="0" y="30">Must issue from sides of device. Must be centered on the fess line. Angle may </tspan>
+          <tspan font-family="Cochin" font-size="12" font-weight="400" fill="black" x="0" y="44">be narrower or wider than 90°. </tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

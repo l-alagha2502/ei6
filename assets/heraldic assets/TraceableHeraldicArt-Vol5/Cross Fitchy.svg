@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="58.5 63 247.5 351" width="247.5" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 58.5 63 L 306 63 L 306 360 L 271.73077 414 L 58.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Fitchy" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross Fitchy</title>
+    <g id="Cross_Fitchy_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <g id="Graphic_56">
+          <path d="M 162.59043 151.26064 L 61.83511 151.26064 L 61.83511 190.57979 L 159.5262 190.57979 L 182.25 411.75 L 204.9738 190.57979 L 302.6649 190.57979 L 302.6649 151.26064 L 201.90957 151.26064 L 201.90957 65.25 L 162.59043 65.25 Z" fill="#f3f3f3"/>
+          <path d="M 162.59043 151.26064 L 61.83511 151.26064 L 61.83511 190.57979 L 159.5262 190.57979 L 182.25 411.75 L 204.9738 190.57979 L 302.6649 190.57979 L 302.6649 151.26064 L 201.90957 151.26064 L 201.90957 65.25 L 162.59043 65.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_55">
+          <line x1="162.59043" y1="151.26064" x2="204.36702" y2="190.57979" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_54">
+          <line x1="201.90957" y1="151.26064" x2="160.13298" y2="190.57979" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

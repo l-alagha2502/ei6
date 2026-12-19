@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="35.369336 72 325.26133 342" width="325.26133" height="342">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 198 72 L 218.1838 180.88062 L 298.51128 104.6581 L 250.8419 204.6081 L 360.63066 190.1581 L 263.3162 243 L 360.63066 295.8419 L 250.8419 281.3919 L 298.51128 381.3419 L 218.1838 305.1194 L 198 414 L 177.81619 305.1194 L 97.48872 381.3419 L 145.1581 281.3919 L 35.369336 295.8419 L 132.68381 243 L 35.369336 190.1581 L 145.1581 204.6081 L 97.48872 104.6581 L 177.81619 180.88062 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mullet_of_10_Points" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Mullet of 10 Points</title>
+    <g id="Mullet_of_10_Points_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_17">
+        <path d="M 198 81 L 217.1215 184.15006 L 293.2212 111.93925 L 248.06075 206.62874 L 352.07116 192.93925 L 259.8785 243 L 352.07116 293.06075 L 248.06075 279.37126 L 293.2212 374.06075 L 217.1215 301.84994 L 198 405 L 178.8785 301.84994 L 102.77879 374.06075 L 147.93925 279.37126 L 43.928844 293.06075 L 136.12151 243 L 43.928844 192.93925 L 147.93925 206.62874 L 102.77879 111.93925 L 178.8785 184.15006 Z" fill="#f3f3f3"/>
+        <path d="M 198 81 L 217.1215 184.15006 L 293.2212 111.93925 L 248.06075 206.62874 L 352.07116 192.93925 L 259.8785 243 L 352.07116 293.06075 L 248.06075 279.37126 L 293.2212 374.06075 L 217.1215 301.84994 L 198 405 L 178.8785 301.84994 L 102.77879 374.06075 L 147.93925 279.37126 L 43.928844 293.06075 L 136.12151 243 L 43.928844 192.93925 L 147.93925 206.62874 L 102.77879 111.93925 L 178.8785 184.15006 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

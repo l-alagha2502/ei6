@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="36 369 144 144" width="144" height="144">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 369 L 180 369 L 180 513 L 36 513 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Squares_(3)" stroke-dasharray="none" fill-opacity="1" stroke-opacity="1" fill="none" stroke="none">
+    <title>Squares (3)</title>
+    <g id="Squares_(3)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_157">
+        <rect x="36" y="369" width="144" height="144" fill="#f3f3f3"/>
+      </g>
+      <g id="Graphic_289">
+        <path d="M 168.92308 380.07692 L 168.92308 501.9231 L 47.076923 501.9231 L 47.076923 380.07692 Z M 146.76923 402.23077 L 69.23077 402.23077 L 69.23077 479.76923 L 146.76923 479.76923 Z" fill="#e1e1e1"/>
+        <path d="M 168.92308 380.07692 L 168.92308 501.9231 L 47.076923 501.9231 L 47.076923 380.07692 Z M 146.76923 402.23077 L 69.23077 402.23077 L 69.23077 479.76923 L 146.76923 479.76923 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_288">
+        <rect x="91.38462" y="424.3846" width="33.23077" height="33.23077" fill="#e1e1e1"/>
+        <rect x="91.38462" y="424.3846" width="33.23077" height="33.23077" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>

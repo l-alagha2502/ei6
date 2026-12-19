@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="36 63 292.5 292.5" width="292.5" height="292.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 63 L 328.5 63 L 328.5 344.42045 L 317.42045 353.2841 L 36 355.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Target,_Archery_(2)" fill-opacity="1" stroke-dasharray="none" stroke="none" stroke-opacity="1" fill="none">
+    <title>Target, Archery (2)</title>
+    <g id="Target,_Archery_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_111">
+        <g id="Group_124">
+          <g id="Graphic_126">
+            <rect x="263.48717" y="187.2235" width="60.512834" height="44.05299" fill="#f3f3f3"/>
+            <rect x="263.48717" y="187.2235" width="60.512834" height="44.05299" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+          <g id="Graphic_125">
+            <rect x="40.5" y="186.54577" width="60.512834" height="44.05299" fill="#f3f3f3"/>
+            <rect x="40.5" y="186.54577" width="60.512834" height="44.05299" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+        <g id="Group_121">
+          <g id="Graphic_123">
+            <path d="M 266.9073 93.44253 L 224.11827 136.23156 L 255.26844 167.38173 L 298.05747 124.5927 Z" fill="#f3f3f3"/>
+            <path d="M 266.9073 93.44253 L 224.11827 136.23156 L 255.26844 167.38173 L 298.05747 124.5927 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+          <g id="Graphic_122">
+            <path d="M 108.75233 250.63903 L 65.963296 293.42807 L 97.11347 324.57824 L 139.9025 281.7892 Z" fill="#f3f3f3"/>
+            <path d="M 108.75233 250.63903 L 65.963296 293.42807 L 97.11347 324.57824 L 139.9025 281.7892 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+        <g id="Group_118">
+          <g id="Graphic_120">
+            <rect x="160.2235" y="67.5" width="44.05299" height="60.512834" fill="#f3f3f3"/>
+            <rect x="160.2235" y="67.5" width="44.05299" height="60.512834" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+          <g id="Graphic_119">
+            <rect x="159.54577" y="290.48717" width="44.05299" height="60.512834" fill="#f3f3f3"/>
+            <rect x="159.54577" y="290.48717" width="44.05299" height="60.512834" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+        <g id="Group_115">
+          <g id="Graphic_117">
+            <path d="M 66.44253 124.5927 L 109.23156 167.38173 L 140.38173 136.23156 L 97.5927 93.44253 Z" fill="#f3f3f3"/>
+            <path d="M 66.44253 124.5927 L 109.23156 167.38173 L 140.38173 136.23156 L 97.5927 93.44253 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+          <g id="Graphic_116">
+            <path d="M 223.63903 282.74767 L 266.42807 325.5367 L 297.57824 294.38653 L 254.7892 251.5975 Z" fill="#f3f3f3"/>
+            <path d="M 223.63903 282.74767 L 266.42807 325.5367 L 297.57824 294.38653 L 254.7892 251.5975 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+        <g id="Graphic_114">
+          <circle cx="182.25" cy="209.25" r="93.0106161211142" fill="#f3f3f3"/>
+          <circle cx="182.25" cy="209.25" r="93.0106161211142" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_113">
+          <circle cx="182.25" cy="209.25" r="58.8942723230081" fill="#f3f3f3"/>
+          <circle cx="182.25" cy="209.25" r="58.8942723230081" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_112">
+          <ellipse cx="182.18083" cy="209.25" rx="25.2759773394728" ry="22.9301836989489" fill="#f3f3f3"/>
+          <ellipse cx="182.18083" cy="209.25" rx="25.2759773394728" ry="22.9301836989489" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

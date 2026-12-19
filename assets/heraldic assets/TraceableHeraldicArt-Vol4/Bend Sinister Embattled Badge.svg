@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Bend_Sinister_Embattled" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Bend Sinister Embattled</title>
+    <g id="Bend_Sinister_Embattled_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_4">
+        <path d="M 752.46875 131.9297 L 491.9297 392.46875 L 426.5 392.46875 L 426.5 311.49807 L 442.71917 295.27886 L 465.6614 318.2211 L 489.0365 294.846 L 466.09426 271.90376 L 489.46936 248.52867 L 512.4116 271.4709 L 535.7867 248.0958 L 512.84446 225.15357 L 536.21956 201.77847 L 559.1618 224.7207 L 582.5369 201.3456 L 559.59465 178.40337 L 582.96975 155.02828 L 605.912 177.9705 L 629.2871 154.5954 L 606.34485 131.65318 L 629.71995 108.27808 L 652.6622 131.2203 L 676.0373 107.84521 L 653.09504 84.90298 L 671.498 66.5 L 752.46875 66.5 Z" fill="#f3f3f3"/>
+        <path d="M 752.46875 131.9297 L 491.9297 392.46875 L 426.5 392.46875 L 426.5 311.49807 L 442.71917 295.27886 L 465.6614 318.2211 L 489.0365 294.846 L 466.09426 271.90376 L 489.46936 248.52867 L 512.4116 271.4709 L 535.7867 248.0958 L 512.84446 225.15357 L 536.21956 201.77847 L 559.1618 224.7207 L 582.5369 201.3456 L 559.59465 178.40337 L 582.96975 155.02828 L 605.912 177.9705 L 629.2871 154.5954 L 606.34485 131.65318 L 629.71995 108.27808 L 652.6622 131.2203 L 676.0373 107.84521 L 653.09504 84.90298 L 671.498 66.5 L 752.46875 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_14">
+        <line x1="427.5" y1="67.5" x2="420.75" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_13">
+        <line x1="589.5" y1="67.5" x2="589.5" y2="58.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_12">
+        <line x1="751.5" y1="67.5" x2="758.25" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="420.75" y1="398.25" x2="427.5" y2="391.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="758.25" y1="398.25" x2="751.5" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="589.5" y1="400.5" x2="589.5" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="427.5" y1="229.5" x2="418.5" y2="229.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="760.5" y1="229.48438" x2="751.5" y2="229.48438" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_6">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_5">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

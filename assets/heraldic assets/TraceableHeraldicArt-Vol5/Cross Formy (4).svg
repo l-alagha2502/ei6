@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="63 76.5 238.5 324" width="238.5" height="324">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 76.5 L 301.5 76.5 L 301.5 350.65385 L 268.47692 400.5 L 63 400.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Formy_(4)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross Formy (4)</title>
+    <g id="Cross_Formy_(4)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_53">
+        <path d="M 183.1496 243.3235 C 240.0766 254.4891 295.875 270 295.875 270 L 295.875 198 C 295.875 198 241.22372 213.02714 184.79997 224.2094 C 197.49506 153.06334 217.125 78.75 217.125 78.75 L 136.125 78.75 C 136.125 78.75 155.75497 152.257 168.36208 222.88394 C 113.75194 211.8773 68.625 198 68.625 198 L 68.625 270 C 68.625 270 114.75052 255.67174 170.01242 244.64433 C 157.55393 318.00656 136.125 398.25 136.125 398.25 L 217.125 398.25 C 217.125 398.25 195.71014 317.17944 183.1496 243.3235 Z" fill="#f3f3f3"/>
+        <path d="M 183.1496 243.3235 C 240.0766 254.4891 295.875 270 295.875 270 L 295.875 198 C 295.875 198 241.22372 213.02714 184.79997 224.2094 C 197.49506 153.06334 217.125 78.75 217.125 78.75 L 136.125 78.75 C 136.125 78.75 155.75497 152.257 168.36208 222.88394 C 113.75194 211.8773 68.625 198 68.625 198 L 68.625 270 C 68.625 270 114.75052 255.67174 170.01242 244.64433 C 157.55393 318.00656 136.125 398.25 136.125 398.25 L 217.125 398.25 C 217.125 398.25 195.71014 317.17944 183.1496 243.3235 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

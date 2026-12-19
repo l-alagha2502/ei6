@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="90 81 184.5 315" width="184.5" height="315">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 90 81 L 274.5 81 L 274.5 396 L 90 396 Z"/>
+    </clipPath>
+    <radialGradient cx="0" cy="0" r="1" id="Gradient" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="white"/>
+      <stop offset=".4694602" stop-color="#f3f3f3"/>
+      <stop offset="1" stop-color="#c4c4c4"/>
+    </radialGradient>
+    <radialGradient id="Obj_Gradient" xl:href="#Gradient" gradientTransform="translate(175.84684 232.9421) scale(49.523265)"/>
+    <radialGradient id="Obj_Gradient_2" xl:href="#Gradient" gradientTransform="translate(177.44763 235.72105) scale(29.4133)"/>
+  </defs>
+  <g id="Shield,_Roman_Scutum" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Shield, Roman Scutum</title>
+    <g id="Shield,_Roman_Scutum_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_64">
+        <g id="Graphic_56">
+          <path d="M 182.25 87.32512 C 238.94058 87.32512 251.5385 93.62407 260.98692 103.0725 C 270.43535 112.52093 270.43535 125.11884 270.43535 238.5 L 270.43535 238.5 C 270.43535 351.88116 270.43535 364.47907 260.98692 373.9275 C 251.5385 383.37593 238.94058 389.6749 182.25 389.6749 C 125.55942 389.6749 112.96151 383.37593 103.51308 373.9275 C 94.06465 364.47907 94.06465 351.88116 94.06465 238.5 C 94.06465 125.11884 94.06465 112.52093 103.51308 103.0725 C 112.96151 93.62407 125.55942 87.32512 182.25 87.32512 Z" fill="#f3f3f3"/>
+          <path d="M 182.25 87.32512 C 238.94058 87.32512 251.5385 93.62407 260.98692 103.0725 C 270.43535 112.52093 270.43535 125.11884 270.43535 238.5 L 270.43535 238.5 C 270.43535 351.88116 270.43535 364.47907 260.98692 373.9275 C 251.5385 383.37593 238.94058 389.6749 182.25 389.6749 C 125.55942 389.6749 112.96151 383.37593 103.51308 373.9275 C 94.06465 364.47907 94.06465 351.88116 94.06465 238.5 C 94.06465 125.11884 94.06465 112.52093 103.51308 103.0725 C 112.96151 93.62407 125.55942 87.32512 182.25 87.32512 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_55">
+          <path d="M 164.61293 203.85576 C 169.0222 200.70628 175.95105 200.70628 182.25 200.70628 C 188.54895 200.70628 195.4778 200.70628 199.88707 203.85576 C 204.29634 207.00523 207.44581 219.37638 207.44581 238.5 C 207.44581 257.62362 204.29634 269.99477 199.88707 273.14424 C 195.4778 276.29372 188.54895 276.29372 182.25 276.29372 C 175.95105 276.29372 169.0222 276.29372 164.61293 273.14424 C 160.20366 269.99477 157.05419 257.62362 157.05419 238.5 C 157.05419 219.37638 160.20366 207.00523 164.61293 203.85576 Z" fill="url(#Obj_Gradient)"/>
+          <path d="M 164.61293 203.85576 C 169.0222 200.70628 175.95105 200.70628 182.25 200.70628 C 188.54895 200.70628 195.4778 200.70628 199.88707 203.85576 C 204.29634 207.00523 207.44581 219.37638 207.44581 238.5 C 207.44581 257.62362 204.29634 269.99477 199.88707 273.14424 C 195.4778 276.29372 188.54895 276.29372 182.25 276.29372 C 175.95105 276.29372 169.0222 276.29372 164.61293 273.14424 C 160.20366 269.99477 157.05419 257.62362 157.05419 238.5 C 157.05419 219.37638 160.20366 207.00523 164.61293 203.85576 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_54">
+          <circle cx="182.25" cy="238.5" r="18.8968906604455" fill="url(#Obj_Gradient_2)"/>
+          <circle cx="182.25" cy="238.5" r="18.8968906604455" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

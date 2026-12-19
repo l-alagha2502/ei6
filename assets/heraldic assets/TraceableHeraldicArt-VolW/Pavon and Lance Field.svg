@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="298.68288 190.85613 73.46714 159.23962" width="73.46714" height="159.23962">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 298.68288 190.85613 L 372.15 190.85613 L 372.15 350.09575 L 298.68288 350.09575 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Pavon_and_Lance" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Pavon and Lance</title>
+    <g id="Pavon_and_Lance_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Group_97">
+        <title>Group</title>
+        <g id="Graphic_91">
+          <path d="M 304.34044 191.41823 C 304.34044 191.41823 329.69636 281.51953 371.65 346.23027 C 338.0062 338.37622 304.34044 349.59575 304.34044 349.59575 Z" fill="white"/>
+          <path d="M 304.34044 191.41823 C 304.34044 191.41823 329.69636 281.51953 371.65 346.23027 C 338.0062 338.37622 304.34044 349.59575 304.34044 349.59575 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_90">
+          <path d="M 299.18288 191.41823 L 299.18288 349.59575 L 304.38337 349.58617 C 304.38337 349.58617 337.9441 338.31412 371.5879 346.16817 C 329.63425 281.45742 304.538 191.35613 304.538 191.35613 Z" fill="#f3f3f3"/>
+          <path d="M 299.18288 191.41823 L 299.18288 349.59575 L 304.38337 349.58617 C 304.38337 349.58617 337.9441 338.31412 371.5879 346.16817 C 329.63425 281.45742 304.538 191.35613 304.538 191.35613 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_89">
+          <path d="M 304.34065 201.47094 C 304.34065 201.47094 326.70535 279.72876 365.5749 342.07476 C 336.53514 336.73657 304.34065 346.4127 304.34065 346.4127 Z" fill="white"/>
+          <path d="M 304.34065 201.47094 C 304.34065 201.47094 326.70535 279.72876 365.5749 342.07476 C 336.53514 336.73657 304.34065 346.4127 304.34065 346.4127 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Barry_Enarched" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Barry Enarched</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Barry_Enarched_Content" clip-path="url(#artboard_clip_path)">
+      <title>Content</title>
+      <g id="Graphic_16">
+        <path d="M 39.426604 165.16562 C 39.42915 178.95566 39.430673 194.33008 39.430673 211.375 C 39.430673 221.98986 40.333765 232.77643 42.05882 243.65994 C 151.93837 179.34647 289.08997 179.35122 398.9655 243.67417 C 400.71085 232.7755 401.625 221.9833 401.625 211.375 C 401.625 194.35085 401.62328 178.98185 401.6204 165.1878 C 287.26743 111.23023 153.78481 111.22284 39.4266 165.16562 Z" fill="#e1e1e1"/>
+        <path d="M 39.426604 165.16562 C 39.42915 178.95566 39.430673 194.33008 39.430673 211.375 C 39.430673 221.98986 40.333765 232.77643 42.05882 243.65994 C 151.93837 179.34647 289.08997 179.35122 398.9655 243.67417 C 400.71085 232.7755 401.625 221.9833 401.625 211.375 C 401.625 194.35085 401.62328 178.98185 401.6204 165.1878 C 287.26743 111.23023 153.78481 111.22284 39.4266 165.16562 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_15">
+        <path d="M 63.4365 313.6921 C 72.77347 334.76913 84.51322 355.6166 98.07841 375.7025 C 171.16121 323.94407 269.6535 323.9086 342.77114 375.596 C 356.3499 355.5123 368.11068 334.677 377.47307 313.63164 C 282.7226 250.29292 158.16799 250.31308 63.4365 313.6921 Z" fill="#e1e1e1"/>
+        <path d="M 63.4365 313.6921 C 72.77347 334.76913 84.51322 355.6166 98.07841 375.7025 C 171.16121 323.94407 269.6535 323.9086 342.77114 375.596 C 356.3499 355.5123 368.11068 334.677 377.47307 313.63164 C 282.7226 250.29292 158.16799 250.31308 63.4365 313.6921 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_14">
+        <path d="M 142.00188 431.32357 C 166.051 457.6428 192.77507 481.26963 220.40402 500.5729 C 248.01976 481.2658 274.7616 457.5919 298.84186 431.21925 C 251.4958 399.654 189.31527 399.68877 142.00188 431.32356 Z" fill="#e1e1e1"/>
+        <path d="M 142.00188 431.32357 C 166.051 457.6428 192.77507 481.26963 220.40402 500.5729 C 248.01976 481.2658 274.7616 457.5919 298.84186 431.21925 C 251.4958 399.654 189.31527 399.68877 142.00188 431.32356 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_5">
+        <text transform="translate(36 543)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division. Must use two contrasting tinctures.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Source: Wappenbuch des Heiligen Römischen Reiches. Artist unknown. (Page 710.)</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

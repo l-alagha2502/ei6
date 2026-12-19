@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="39.22039 66.33334 362.53125 434.53125" width="362.53125" height="434.53125">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 220.48601 66.33334 L 401.75164 283.59896 L 220.48601 500.8646 L 39.22039 283.59896 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Bordure_Denticulada_(1)" fill-opacity="1" stroke-dasharray="none" stroke="none" fill="none" stroke-opacity="1">
+    <title>Bordure Denticulada (1)</title>
+    <g id="Bordure_Denticulada_(1)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 562)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11">Peripheral ordinary.</tspan>
+        </text>
+      </g>
+      <g id="Graphic_504">
+        <path d="M 220.48601 68.10792 L 246.2142 98.86985 L 220.48601 129.63178 L 194.75783 98.86985 Z" fill="#f3f3f3"/>
+        <path d="M 220.48601 68.10792 L 246.2142 98.86985 L 220.48601 129.63178 L 194.75783 98.86985 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_502">
+        <path d="M 169.01617 129.68429 L 194.74435 160.44622 L 169.01617 191.20815 L 143.28798 160.44622 Z" fill="#f3f3f3"/>
+        <path d="M 169.01617 129.68429 L 194.74435 160.44622 L 169.01617 191.20815 L 143.28798 160.44622 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_500">
+        <path d="M 117.54632 191.26066 L 143.2745 222.0226 L 117.54632 252.78452 L 91.81813 222.0226 Z" fill="#f3f3f3"/>
+        <path d="M 117.54632 191.26066 L 143.2745 222.0226 L 117.54632 252.78452 L 91.81813 222.0226 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_498">
+        <path d="M 66.07647 252.83703 L 91.80465 283.59896 L 66.07647 314.3609 L 40.348285 283.59896 Z" fill="#f3f3f3"/>
+        <path d="M 66.07647 252.83703 L 91.80465 283.59896 L 66.07647 314.3609 L 40.348285 283.59896 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_496">
+        <path d="M 271.95586 129.68429 L 246.22768 160.44622 L 271.95586 191.20815 L 297.68405 160.44622 Z" fill="#f3f3f3"/>
+        <path d="M 271.95586 129.68429 L 246.22768 160.44622 L 271.95586 191.20815 L 297.68405 160.44622 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_494">
+        <path d="M 323.4257 191.26066 L 297.69753 222.0226 L 323.4257 252.78452 L 349.1539 222.0226 Z" fill="#f3f3f3"/>
+        <path d="M 323.4257 191.26066 L 297.69753 222.0226 L 323.4257 252.78452 L 349.1539 222.0226 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_492">
+        <path d="M 374.89556 252.83703 L 349.16737 283.59896 L 374.89556 314.3609 L 400.62374 283.59896 Z" fill="#f3f3f3"/>
+        <path d="M 374.89556 252.83703 L 349.16737 283.59896 L 374.89556 314.3609 L 400.62374 283.59896 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_491">
+        <path d="M 220.30954 499.09 L 246.03773 468.3281 L 220.30954 437.56614 L 194.58136 468.3281 Z" fill="#f3f3f3"/>
+        <path d="M 220.30954 499.09 L 246.03773 468.3281 L 220.30954 437.56614 L 194.58136 468.3281 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_489">
+        <path d="M 168.8397 437.51363 L 194.56788 406.7517 L 168.8397 375.98977 L 143.11151 406.7517 Z" fill="#f3f3f3"/>
+        <path d="M 168.8397 437.51363 L 194.56788 406.7517 L 168.8397 375.98977 L 143.11151 406.7517 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_487">
+        <path d="M 117.36985 375.93726 L 143.09803 345.17533 L 117.36985 314.4134 L 91.64166 345.17533 Z" fill="#f3f3f3"/>
+        <path d="M 117.36985 375.93726 L 143.09803 345.17533 L 117.36985 314.4134 L 91.64166 345.17533 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_484">
+        <path d="M 271.7794 437.51363 L 246.0512 406.7517 L 271.7794 375.98977 L 297.50758 406.7517 Z" fill="#f3f3f3"/>
+        <path d="M 271.7794 437.51363 L 246.0512 406.7517 L 271.7794 375.98977 L 297.50758 406.7517 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_482">
+        <path d="M 323.24924 375.93726 L 297.52106 345.17533 L 323.24924 314.4134 L 348.97742 345.17533 Z" fill="#f3f3f3"/>
+        <path d="M 323.24924 375.93726 L 297.52106 345.17533 L 323.24924 314.4134 L 348.97742 345.17533 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Loz___Circle_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Group_41">
+        <g id="Line_25">
+          <line x1="123.31161" y1="167.05098" x2="130.56503" y2="175.65047" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_34">
+          <line x1="317.6884" y1="167.05098" x2="310.43497" y2="175.65047" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_37">
+          <line x1="317.6884" y1="399.949" x2="310.43497" y2="391.34953" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_40">
+          <line x1="123.31161" y1="399.949" x2="130.56503" y2="391.34953" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+      </g>
+      <g id="Graphic_39">
+        <title>Diamond</title>
+        <path d="M 220.5 499.5 L 400.5 283.5 L 220.5 67.5 L 40.5 283.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

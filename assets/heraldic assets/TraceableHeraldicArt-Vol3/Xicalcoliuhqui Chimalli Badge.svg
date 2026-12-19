@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Xicalcoliuhqui_Chimalli" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Xicalcoliuhqui Chimalli</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Xicalcoliuhqui_Chimalli_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_13">
+        <path d="M 480.8281 188.73828 L 507.9922 188.73828 L 507.9922 161.57422 L 643.8125 161.57422 L 643.8125 270.23047 L 562.3203 270.23047 L 562.3203 215.90234 L 589.4844 215.90234 L 589.4844 243.0664 L 616.64844 243.0664 L 616.64844 188.73828 L 535.15625 188.73828 L 535.15625 297.39453 L 670.9766 297.39453 L 670.9766 270.23047 L 698.1406 270.23047 L 698.1406 243.0664 L 725.3047 243.0664 L 725.3047 215.90234 L 752.46875 215.90234 L 752.46875 161.57422 L 670.9766 243.0664 L 670.9766 134.41016 L 426.5 134.41016 L 426.5 243.0664 L 453.66406 243.0664 L 453.66406 215.90234 L 480.8281 215.90234 Z M 426.5 392.46875 L 752.46875 392.46875 L 752.46875 324.5586 L 507.9922 324.5586 L 507.9922 215.90234 L 426.5 297.39453 Z" fill="#e1e1e1"/>
+        <path d="M 480.8281 188.73828 L 507.9922 188.73828 L 507.9922 161.57422 L 643.8125 161.57422 L 643.8125 270.23047 L 562.3203 270.23047 L 562.3203 215.90234 L 589.4844 215.90234 L 589.4844 243.0664 L 616.64844 243.0664 L 616.64844 188.73828 L 535.15625 188.73828 L 535.15625 297.39453 L 670.9766 297.39453 L 670.9766 270.23047 L 698.1406 270.23047 L 698.1406 243.0664 L 725.3047 243.0664 L 725.3047 215.90234 L 752.46875 215.90234 L 752.46875 161.57422 L 670.9766 243.0664 L 670.9766 134.41016 L 426.5 134.41016 L 426.5 243.0664 L 453.66406 243.0664 L 453.66406 215.90234 L 480.8281 215.90234 Z M 426.5 392.46875 L 752.46875 392.46875 L 752.46875 324.5586 L 507.9922 324.5586 L 507.9922 215.90234 L 426.5 297.39453 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

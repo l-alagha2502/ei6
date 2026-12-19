@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="94.5 63 36 351" width="36" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 94.5 63 L 130.5 63 L 130.5 414 L 94.5 414 Z"/>
+    </clipPath>
+    <radialGradient cx="0" cy="0" r="1" id="Gradient" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="white"/>
+      <stop offset=".33" stop-color="#e9e9e9"/>
+      <stop offset="1" stop-color="#d2d2d2"/>
+    </radialGradient>
+    <radialGradient id="Obj_Gradient" xl:href="#Gradient" gradientTransform="translate(105.86749 72.10525) scale(27.275388)"/>
+  </defs>
+  <g id="Staff,_Herald_s_(1)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Staff, Herald&apos;s (1)</title>
+    <g id="Staff,_Herald_s_(1)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_775">
+        <g id="Graphic_774">
+          <circle cx="112.5" cy="80.71875" r="15.468774717545" fill="url(#Obj_Gradient)"/>
+          <circle cx="112.5" cy="80.71875" r="15.468774717545" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_773">
+          <path d="M 100.125 111.65625 L 124.875 111.65625 C 124.875 111.65625 123.84375 182.30457 123.84375 248.7971 C 123.84375 315.28965 124.875 390.09375 124.875 390.09375 L 100.125 390.09375 C 100.125 390.09375 101.15625 315.28965 101.15625 248.7971 C 101.15625 182.30457 100.125 111.65625 100.125 111.65625 Z" fill="#f3f3f3"/>
+          <path d="M 100.125 111.65625 L 124.875 111.65625 C 124.875 111.65625 123.84375 182.30457 123.84375 248.7971 C 123.84375 315.28965 124.875 390.09375 124.875 390.09375 L 100.125 390.09375 C 100.125 390.09375 101.15625 315.28965 101.15625 248.7971 C 101.15625 182.30457 100.125 111.65625 100.125 111.65625 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_772">
+          <path d="M 99.09375 112.6875 C 99.09375 112.6875 102.1875 111.65625 112.5 111.65625 C 122.8125 111.65625 125.90625 112.6875 125.90625 112.6875 L 126.9375 92.0625 C 126.9375 92.0625 125.90625 90 112.5 90 C 99.09375 90 98.0625 92.0625 98.0625 92.0625 Z" fill="#f3f3f3"/>
+          <path d="M 99.09375 112.6875 C 99.09375 112.6875 102.1875 111.65625 112.5 111.65625 C 122.8125 111.65625 125.90625 112.6875 125.90625 112.6875 L 126.9375 92.0625 C 126.9375 92.0625 125.90625 90 112.5 90 C 99.09375 90 98.0625 92.0625 98.0625 92.0625 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_771">
+          <path d="M 98.29167 94.125 C 98.29167 94.125 101.15625 92.0625 112.5 92.0625 C 123.84375 92.0625 126.70833 94.125 126.70833 94.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_770">
+          <path d="M 99.09375 389.0625 C 99.09375 389.0625 102.1875 390.09375 112.5 390.09375 C 122.8125 390.09375 125.90625 389.0625 125.90625 389.0625 L 126.9375 409.6875 C 126.9375 409.6875 125.90625 411.75 112.5 411.75 C 99.09375 411.75 98.0625 409.6875 98.0625 409.6875 Z" fill="#f3f3f3"/>
+          <path d="M 99.09375 389.0625 C 99.09375 389.0625 102.1875 390.09375 112.5 390.09375 C 122.8125 390.09375 125.90625 389.0625 125.90625 389.0625 L 126.9375 409.6875 C 126.9375 409.6875 125.90625 411.75 112.5 411.75 C 99.09375 411.75 98.0625 409.6875 98.0625 409.6875 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_769">
+          <path d="M 98.29167 407.625 C 98.29167 407.625 101.15625 409.6875 112.5 409.6875 C 123.84375 409.6875 126.70833 407.625 126.70833 407.625" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_768">
+          <path d="M 99.09375 391.125 C 99.09375 391.125 101.15625 392.15625 112.5 392.15625 C 123.84375 392.15625 125.90625 391.125 125.90625 391.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_767">
+          <path d="M 99.09375 110.625 C 99.09375 110.625 101.15625 109.59375 112.5 109.59375 C 123.84375 109.59375 125.90625 110.625 125.90625 110.625" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

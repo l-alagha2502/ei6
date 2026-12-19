@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="45 63 135 351" width="135" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 45 63 L 180 63 L 180 414 L 45 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Hook,_Tent" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Hook, Tent</title>
+    <g id="Hook,_Tent_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_767">
+        <path d="M 120.02194 80.27178 L 120.02194 407.22946 C 112.35808 412.33817 104.69421 407.22946 104.69421 407.22946 L 104.69421 80.27178 L 72.90336 80.27178 L 78.012605 141.57635 L 49.911765 67.5 L 175.08824 67.5 L 146.9874 141.57635 L 152.09664 80.27178 Z" fill="#f3f3f3"/>
+        <path d="M 120.02194 80.27178 L 120.02194 407.22946 C 112.35808 412.33817 104.69421 407.22946 104.69421 407.22946 L 104.69421 80.27178 L 72.90336 80.27178 L 78.012605 141.57635 L 49.911765 67.5 L 175.08824 67.5 L 146.9874 141.57635 L 152.09664 80.27178 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

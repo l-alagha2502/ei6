@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="85.5 61.5 198 327" width="198" height="327">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 85.5 61.5 L 283.5 61.5 L 283.5 388.5 L 85.5 388.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cartouche_(3)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cartouche (3)</title>
+    <g id="Cartouche_(3)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_15">
+        <ellipse cx="184.5" cy="225.14063" rx="96.7484972730364" ry="162.140884084812" fill="#f3f3f3"/>
+        <ellipse cx="184.5" cy="225.14063" rx="96.7484972730364" ry="162.140884084812" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

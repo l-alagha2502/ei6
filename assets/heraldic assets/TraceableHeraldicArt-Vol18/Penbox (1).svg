@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="58.5 63 306 144" width="306" height="144">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 58.5 63 L 364.5 63 L 364.5 207 L 58.5 207 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Penbox_(1)" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Penbox (1)</title>
+    <g id="Penbox_(1)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_385">
+        <g id="Graphic_392">
+          <path d="M 123.75 197.67857 C 91.44133 197.67857 65.25 168.68097 65.25 132.91071 C 65.25 97.14046 91.44133 68.14286 123.75 68.14286 L 123.75 197.67857" fill="#f3f3f3"/>
+          <path d="M 123.75 197.67857 C 91.44133 197.67857 65.25 168.68097 65.25 132.91071 C 65.25 97.14046 91.44133 68.14286 123.75 68.14286 L 123.75 197.67857" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_391">
+          <circle cx="157.17857" cy="176.78571" r="20.8928905275932" fill="#f3f3f3"/>
+          <circle cx="157.17857" cy="176.78571" r="20.8928905275932" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_390">
+          <circle cx="157.17857" cy="89.03571" r="20.8928905275932" fill="#f3f3f3"/>
+          <circle cx="157.17857" cy="89.03571" r="20.8928905275932" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_389">
+          <path d="M 190.60714 201.85714 L 190.60714 68.14286 L 215.67857 68.14286 L 244.92857 135 L 215.67857 201.85714 Z" fill="#f3f3f3"/>
+          <path d="M 190.60714 201.85714 L 190.60714 68.14286 L 215.67857 68.14286 L 244.92857 135 L 215.67857 201.85714 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_388">
+          <path d="M 219.85714 135" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_387">
+          <path d="M 224.03571 201.85714 C 224.03571 201.85714 224.03571 201.85714 224.03571 201.85714 L 336.85714 201.85714 C 348.39595 201.85714 357.75 192.5031 357.75 180.96429 C 357.75 169.42548 348.39595 160.07143 336.85714 160.07143 L 246.49554 160.07143 L 228.21429 201.85714 Z" fill="#f3f3f3"/>
+          <path d="M 224.03571 201.85714 C 224.03571 201.85714 224.03571 201.85714 224.03571 201.85714 L 336.85714 201.85714 C 348.39595 201.85714 357.75 192.5031 357.75 180.96429 C 357.75 169.42548 348.39595 160.07143 336.85714 160.07143 L 246.49554 160.07143 L 228.21429 201.85714 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_386">
+          <path d="M 224.03571 68.14286 C 224.03571 68.14286 224.03571 68.14286 224.03571 68.14286 L 336.85714 68.14286 C 348.39595 68.14286 357.75 77.49691 357.75 89.03571 C 357.75 100.57452 348.39595 109.92857 336.85714 109.92857 L 246.49554 109.92857 L 228.21429 68.14286 Z" fill="#f3f3f3"/>
+          <path d="M 224.03571 68.14286 C 224.03571 68.14286 224.03571 68.14286 224.03571 68.14286 L 336.85714 68.14286 C 348.39595 68.14286 357.75 77.49691 357.75 89.03571 C 357.75 100.57452 348.39595 109.92857 336.85714 109.92857 L 246.49554 109.92857 L 228.21429 68.14286 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

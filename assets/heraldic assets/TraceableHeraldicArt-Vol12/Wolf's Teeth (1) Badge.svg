@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="425.5 65.52564 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.52564 L 753.4375 65.52564 L 753.4375 393.46314 L 425.5 393.46314 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Wolf_s_Teeth_(1)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Wolf&apos;s Teeth (1)</title>
+    <g id="Wolf_s_Teeth_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_21">
+        <path d="M 426.53125 162.3115 L 426.53125 307.01424 C 439.8767 298.03574 490.39897 268.4794 567 276.50846 C 514.8881 247.59102 464.86436 249.31584 438.2656 253.35454 C 460.2583 241.44757 505.11997 223.40625 567 229.8923 C 514.8881 200.97486 464.86437 202.69968 438.26563 206.73838 L 438.26563 206.73838 C 460.25833 194.8314 505.12 176.7901 567 183.27614 C 505.7327 149.27826 447.35173 157.63538 426.53125 162.3115 Z" fill="#f3f3f3"/>
+        <path d="M 426.53125 162.3115 L 426.53125 307.01424 C 439.8767 298.03574 490.39897 268.4794 567 276.50846 C 514.8881 247.59102 464.86436 249.31584 438.2656 253.35454 C 460.2583 241.44757 505.11997 223.40625 567 229.8923 C 514.8881 200.97486 464.86437 202.69968 438.26563 206.73838 L 438.26563 206.73838 C 460.25833 194.8314 505.12 176.7901 567 183.27614 C 505.7327 149.27826 447.35173 157.63538 426.53125 162.3115 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="155.25 170.70731 301.5 450.5854" width="301.5" height="450.5854">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 155.25 170.70731 L 456.75 170.70731 L 456.75 621.2927 L 155.25 621.2927 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Almond_Shield" stroke="none" stroke-dasharray="none" fill="none" stroke-opacity="1" fill-opacity="1">
+    <title>Almond Shield</title>
+    <g id="Almond_Shield_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Line_13">
+        <line x1="179.92833" y1="251.76352" x2="173.17833" y2="245.01352" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_12">
+        <line x1="432.26167" y1="251.76352" x2="439.01167" y2="245.01352" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="407.92167" y1="515.62186" x2="401.17167" y2="508.87186" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="204.08833" y1="516.2885" x2="210.83833" y2="509.5385" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="305.96" y1="621.0427" x2="305.96" y2="612.0427" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="306.14" y1="179.9573" x2="306.14" y2="170.95731" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="164.5" y1="395.8177" x2="155.5" y2="395.8177" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="456.5" y1="395.8177" x2="447.5" y2="395.8177" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Almond_Shield_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_3">
+        <path d="M 186.20717 242.228 C 132.41566 325.19833 167.82383 445.60296 222.97313 528.8013 C 278.12207 612 287.31356 612 305.69653 612 C 324.0795 612 333.271 612 389.67523 528.4852 C 446.07983 444.9708 479.07954 325.19833 425.1859 242.228 C 371.2926 159.25733 239.99832 159.25733 186.20717 242.228 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

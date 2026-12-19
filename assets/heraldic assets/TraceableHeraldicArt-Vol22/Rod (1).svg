@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="76.5 65.51301 72 345.974" width="72" height="345.974">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 76.5 65.51301 L 148.5 65.51301 L 148.5 411.487 L 76.5 411.487 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Rod_(1)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Rod (1)</title>
+    <g id="Rod_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_3">
+        <g id="Graphic_5">
+          <path d="M 83.42787 395.90185 C 83.42787 398.50576 85.97425 401.13316 91.92891 403.11804 C 103.29002 406.9051 121.71 406.9051 133.0711 403.11804 C 139.02577 401.13316 141.57214 398.4384 141.57214 395.90185 L 141.59196 80.73899 L 83.40805 80.73899 Z" fill="#f3f3f3"/>
+          <path d="M 83.42787 395.90185 C 83.42787 398.50576 85.97425 401.13316 91.92891 403.11804 C 103.29002 406.9051 121.71 406.9051 133.0711 403.11804 C 139.02577 401.13316 141.57214 398.4384 141.57214 395.90185 L 141.59196 80.73899 L 83.40805 80.73899 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_4">
+          <ellipse cx="112.49999" cy="80.73899" rx="29.0920027785946" ry="9.69733425953156" fill="#f3f3f3"/>
+          <ellipse cx="112.49999" cy="80.73899" rx="29.0920027785946" ry="9.69733425953156" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

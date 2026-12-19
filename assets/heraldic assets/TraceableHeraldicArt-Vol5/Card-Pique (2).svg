@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="46.125 60.74866 272.25 321.75134" width="272.25" height="321.75134">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 46.125 60.74866 L 318.375 60.74866 L 318.375 382.5 L 46.125 382.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Card-Pique_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Card-Pique (2)</title>
+    <g id="Card-Pique_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_3">
+        <title>path17</title>
+        <path d="M 181.46826 379.87683 L 110.81573 379.87683 C 145.60535 364.71635 162.38634 324.93103 148.96309 289.43492 C 126.45479 308.07053 93.30948 307.4846 70.83176 288.8121 C 48.354043 270.1396 43.77416 235.11618 57.688615 213.41813 L 181.44046 63.37183 L 305.79114 213.1263 C 322.2697 234.71453 314.78484 269.89555 292.30712 288.56804 C 269.8294 307.24052 236.44003 308.07053 213.93173 289.43492 C 200.51024 324.93478 217.29796 364.72156 252.093 379.87683 L 181.44046 379.87683" fill="#f3f3f3"/>
+        <path d="M 181.46826 379.87683 L 110.81573 379.87683 C 145.60535 364.71635 162.38634 324.93103 148.96309 289.43492 C 126.45479 308.07053 93.30948 307.4846 70.83176 288.8121 C 48.354043 270.1396 43.77416 235.11618 57.688615 213.41813 L 181.44046 63.37183 L 305.79114 213.1263 C 322.2697 234.71453 314.78484 269.89555 292.30712 288.56804 C 269.8294 307.24052 236.44003 308.07053 213.93173 289.43492 C 200.51024 324.93478 217.29796 364.72156 252.093 379.87683 L 181.44046 379.87683" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

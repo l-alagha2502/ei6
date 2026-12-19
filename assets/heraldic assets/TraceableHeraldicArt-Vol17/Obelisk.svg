@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" viewBox="63 58.71797 99 337.28203" width="99" height="337.28203">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 58.71797 L 162 58.71797 L 162 396 L 63 396 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2020-12-19 20:04:50 +0000</dc:date>
+  </metadata>
+  <g id="Obelisk" stroke-opacity="1" fill="none" fill-opacity="1" stroke="none" stroke-dasharray="none">
+    <title>Obelisk</title>
+    <g id="Obelisk: Layer 2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_3">
+        <g id="Graphic_8">
+          <path d="M 85.68755 332.3278 L 139.30755 332.3278 L 132.70755 81.31778 L 92.20755 81.31778 Z" fill="#f3f3f3"/>
+          <path d="M 85.68755 332.3278 L 139.30755 332.3278 L 132.70755 81.31778 L 92.20755 81.31778 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2.5"/>
+        </g>
+        <g id="Graphic_7">
+          <path d="M 132.70615 81.80428 L 132.70615 80.29428 L 112.34615 63.324284 L 92.29615 80.44428 L 92.30615 81.87428 Z" fill="#f3f3f3"/>
+          <path d="M 132.70615 81.80428 L 132.70615 80.29428 L 112.34615 63.324284 L 92.29615 80.44428 L 92.30615 81.87428 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2.5"/>
+        </g>
+        <g id="Graphic_6">
+          <rect x="82.96875" y="332.2293" width="59.0625" height="13.0394" fill="#f3f3f3"/>
+          <rect x="82.96875" y="332.2293" width="59.0625" height="13.0394" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2.5"/>
+        </g>
+        <g id="Graphic_5">
+          <rect x="79.875" y="345.1668" width="65.25" height="13.0394" fill="#f3f3f3"/>
+          <rect x="79.875" y="345.1668" width="65.25" height="13.0394" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2.5"/>
+        </g>
+        <g id="Graphic_4">
+          <rect x="70.03125" y="358.1043" width="84.9375" height="33.2894" fill="#f3f3f3"/>
+          <rect x="70.03125" y="358.1043" width="84.9375" height="33.2894" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="40.5 76.5 144 324" width="144" height="324">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 76.5 L 184.5 76.5 L 184.5 400.5 L 40.5 400.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Musical_Note_(6)" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Musical Note (6)</title>
+    <g id="Musical_Note_(6)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_778">
+        <path d="M 54 202.5 L 171 202.5 L 171 396 L 180 396 L 180 81 L 171 81 L 171 117 L 54 117 L 54 81 L 45 81 L 45 238.5 L 54 238.5 Z M 54 180 L 54 139.5 L 171 139.5 L 171 180 Z" fill="#f3f3f3"/>
+        <path d="M 54 202.5 L 171 202.5 L 171 396 L 180 396 L 180 81 L 171 81 L 171 117 L 54 117 L 54 81 L 45 81 L 45 238.5 L 54 238.5 Z M 54 180 L 54 139.5 L 171 139.5 L 171 180 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="72.86539 63 80.13461 351.00004" width="80.13461" height="351.00004">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 72.86539 63 L 153 63 L 153 414.00004 L 72.86539 414.00004 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Elephant_s_Tusk" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Elephant&apos;s Tusk</title>
+    <g id="Elephant_s_Tusk_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_865">
+        <g id="Graphic_870">
+          <path d="M 145.13807 65.400096 C 149.65886 68.47423 120.611 112.07371 111.62786 149.683 C 102.64471 187.2923 93.88749 243.0639 109.45788 299.41158 C 125.02826 355.75926 148.93554 390.3545 148.93554 390.3545 C 148.93554 390.3545 152.96081 394.9691 140.92258 405.1981 C 128.88434 415.42704 124.91898 410.62302 124.91898 410.62302 C 124.91898 410.62302 100.95879 373.9745 85.04561 314.05894 C 69.13243 254.1434 77.32622 208.31735 90.3461 157.62422 C 103.36597 106.93109 140.61728 62.32596 145.13807 65.400096 Z" fill="#f3f3f3"/>
+          <path d="M 145.13807 65.400096 C 149.65886 68.47423 120.611 112.07371 111.62786 149.683 C 102.64471 187.2923 93.88749 243.0639 109.45788 299.41158 C 125.02826 355.75926 148.93554 390.3545 148.93554 390.3545 C 148.93554 390.3545 152.96081 394.9691 140.92258 405.1981 C 128.88434 415.42704 124.91898 410.62302 124.91898 410.62302 C 124.91898 410.62302 100.95879 373.9745 85.04561 314.05894 C 69.13243 254.1434 77.32622 208.31735 90.3461 157.62422 C 103.36597 106.93109 140.61728 62.32596 145.13807 65.400096 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_869">
+          <path d="M 144.45209 392.7207 C 144.45209 392.7207 93.96993 312.5684 96.51208 232.84833" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_868">
+          <path d="M 140.19852 395.81205 C 140.19852 395.81205 106.32295 340.005 97.81323 288.94665" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_867">
+          <path d="M 136.78653 399.05385 C 136.78653 399.05385 120.1006 374.4491 108.34908 340.005" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_866">
+          <path d="M 133.77976 402.7009 C 133.77976 402.7009 125.77375 393.08945 117.26403 372.8282" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

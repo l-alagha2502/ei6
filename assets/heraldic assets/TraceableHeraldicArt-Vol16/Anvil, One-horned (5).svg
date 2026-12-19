@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="63 81 292.5 200.42695" width="292.5" height="200.42695">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 81 L 355.5 81 L 355.5 281.42695 L 63 281.42695 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Anvil,_One-horned_(5)" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Anvil, One-horned (5)</title>
+    <g id="Anvil,_One-horned_(5)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_30">
+        <title>layer1</title>
+        <g id="Group_31">
+          <title>g1036</title>
+          <g id="Graphic_36">
+            <title>path826</title>
+            <path d="M 147.82834 248.2236 C 155.44325 215.11045 165.60865 181.99729 155.31624 148.88414 L 301.57987 152.8777 L 266.13715 258.70666 C 252.8401 228.9067 231.26153 207.38822 211.72507 183.82767 Z" fill="#f3f3f3"/>
+            <path d="M 147.82834 248.2236 C 155.44325 215.11045 165.60865 181.99729 155.31624 148.88414 L 301.57987 152.8777 L 266.13715 258.70666 C 252.8401 228.9067 231.26153 207.38822 211.72507 183.82767 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_35">
+            <title>path828</title>
+            <path d="M 174.28558 277.17682 C 171.29042 241.7341 176.15083 188.84591 165.3001 170.84864 C 137.4392 132.96915 107.19862 131.36626 75.44531 119.93093 C 70.41586 118.17914 67.22431 115.40245 67.51878 111.44465 L 351 132.41077 L 335.525 264.69695 L 252.65893 187.82122 Z" fill="#f3f3f3"/>
+            <path d="M 174.28558 277.17682 C 171.29042 241.7341 176.15083 188.84591 165.3001 170.84864 C 137.4392 132.96915 107.19862 131.36626 75.44531 119.93093 C 70.41586 118.17914 67.22431 115.40245 67.51878 111.44465 L 351 132.41077 L 335.525 264.69695 L 252.65893 187.82122 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_34">
+            <title>path830</title>
+            <path d="M 67.51878 111.44465 C 119.67319 119.57544 177.05727 114.36386 204.48677 185.57485 L 312.31252 187.07242 L 351 132.41077 L 285.44938 87.01504 L 173.90677 85.25013 L 173.2008 89.48593 C 150.85032 107.8428 109.15763 109.62066 67.51878 111.44465 Z" fill="#f3f3f3"/>
+            <path d="M 67.51878 111.44465 C 119.67319 119.57544 177.05727 114.36386 204.48677 185.57485 L 312.31252 187.07242 L 351 132.41077 L 285.44938 87.01504 L 173.90677 85.25013 L 173.2008 89.48593 C 150.85032 107.8428 109.15763 109.62066 67.51878 111.44465 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_33">
+            <title>path832</title>
+            <line x1="174.28558" y1="277.17682" x2="204.48677" y2="185.57485" fill="#f3f3f3"/>
+            <line x1="174.28558" y1="277.17682" x2="204.48677" y2="185.57485" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_32">
+            <title>path834</title>
+            <line x1="335.525" y1="264.69695" x2="312.31252" y2="187.07242" fill="#f3f3f3"/>
+            <line x1="335.525" y1="264.69695" x2="312.31252" y2="187.07242" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="125.75 178.5 360.5 435" width="360.5" height="435">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 125.75 178.5 L 486.25 178.5 L 486.25 613.5 L 125.75 613.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Moorish_Adarga" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Moorish Adarga</title>
+    <g id="Moorish_Adarga_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Line_97">
+        <line x1="174.15507" y1="217.25" x2="443.5" y2="536.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_96">
+        <line x1="306" y1="605.91304" x2="306" y2="180.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_95">
+        <line x1="126" y1="373.5" x2="486" y2="373.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_104">
+        <line x1="437.84493" y1="217.25" x2="168.5" y2="536.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Moorish_Adarga_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_103">
+        <path d="M 306 187.88928 C 355.47336 167.73581 412.0932 186.19444 448.4756 243.26518 C 502.251 327.61832 480.651 464.3817 426.8756 548.7348 C 386.86596 611.4954 346.29634 627.561 306 596.93155 C 265.70366 627.561 225.13405 611.4954 185.12438 548.7348 C 131.34898 464.3817 109.749 327.61832 163.5244 243.26518 C 199.9068 186.19445 256.52664 167.73581 306 187.88928 Z" fill="white"/>
+        <path d="M 306 187.88928 C 355.47336 167.73581 412.0932 186.19444 448.4756 243.26518 C 502.251 327.61832 480.651 464.3817 426.8756 548.7348 C 386.86596 611.4954 346.29634 627.561 306 596.93155 C 265.70366 627.561 225.13405 611.4954 185.12438 548.7348 C 131.34898 464.3817 109.749 327.61832 163.5244 243.26518 C 199.9068 186.19445 256.52664 167.73581 306 187.88928 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="58.5 63 247.5 351" width="247.5" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 58.5 63 L 306 63 L 306 360 L 210.8077 414 L 58.5 414 Z"/>
+    </clipPath>
+    <clipPath id="outer_stroke_clip_path">
+      <path d="M 58.5 63 L 306 63 L 306 414 L 58.5 414 Z M 214.6611 160.60964 L 214.6611 160.60964 C 214.43172 160.38025 182.46983 70 182.46983 70 C 182.46983 70 150.27856 160.60964 149.51392 160.99196 C 148.90221 161.29782 65.11696 194.08596 65.11696 194.08596 C 65.11696 194.08596 149.66848 228.81538 150.20372 229.27417 C 150.6625 229.80941 182.18187 403 182.18187 403 L 214.43172 228.66246 L 299.38304 193.87141 C 299.38304 193.87141 215.1199 161.1449 214.6611 160.60964 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mullet_of_4_Elongated_to_Base" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Mullet of 4 Elongated to Base</title>
+    <g id="Mullet_of_4_Elongated_to_Base_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_53">
+        <path d="M 214.6611 160.60964 C 215.1199 161.1449 299.38304 193.87141 299.38304 193.87141 L 214.43172 228.66246 L 182.18187 403 C 182.18187 403 150.6625 229.80941 150.20372 229.27417 C 149.66848 228.81538 65.11696 194.08596 65.11696 194.08596 C 65.11696 194.08596 148.90221 161.29782 149.51392 160.99196 C 150.27856 160.60964 182.46983 70 182.46983 70 C 182.46983 70 214.43172 160.38025 214.6611 160.60964 Z" fill="#f3f3f3"/>
+        <path d="M 214.6611 160.60964 C 215.1199 161.1449 299.38304 193.87141 299.38304 193.87141 L 214.43172 228.66246 L 182.18187 403 C 182.18187 403 150.6625 229.80941 150.20372 229.27417 C 149.66848 228.81538 65.11696 194.08596 65.11696 194.08596 C 65.11696 194.08596 148.90221 161.29782 149.51392 160.99196 C 150.27856 160.60964 182.46983 70 182.46983 70 C 182.46983 70 214.43172 160.38025 214.6611 160.60964 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="4" clip-path="url(#outer_stroke_clip_path)"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="72 76.5 220.5 324" width="220.5" height="324">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 72 76.5 L 292.5 76.5 L 292.5 350.65385 L 261.96923 400.5 L 72 400.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Egg_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Egg (2)</title>
+    <g id="Egg_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_53">
+        <path d="M 257.9022 117.82803 C 299.68398 169.9318 299.68398 307.0682 257.9022 359.17197 C 216.12063 411.276 148.37937 411.276 106.5978 359.17197 C 64.81602 307.0682 64.81602 169.9318 106.5978 117.82803 C 148.37937 65.72399 216.12063 65.72399 257.9022 117.82803 Z" fill="#f3f3f3"/>
+        <path d="M 257.9022 117.82803 C 299.68398 169.9318 299.68398 307.0682 257.9022 359.17197 C 216.12063 411.276 148.37937 411.276 106.5978 359.17197 C 64.81602 307.0682 64.81602 169.9318 106.5978 117.82803 C 148.37937 65.72399 216.12063 65.72399 257.9022 117.82803 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

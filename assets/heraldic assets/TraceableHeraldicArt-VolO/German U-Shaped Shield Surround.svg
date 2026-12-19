@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="99.75 170.75 412.75 450.5" width="412.75" height="450.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 99.75 170.75 L 512.5 170.75 L 512.5 621.25 L 99.75 621.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="German_U-Shaped_Shield" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>German U-Shaped Shield</title>
+    <g id="German_U-Shaped_Shield_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Line_9">
+        <line x1="462.25" y1="535.5" x2="100" y2="173.25" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="150" y1="535.5" x2="512.25" y2="173.25" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="306" y1="180" x2="306" y2="171" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="306" y1="621" x2="306" y2="612" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_4">
+        <line x1="111.30556" y1="380.237" x2="500.934" y2="379.237" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="German_U-Shaped_Shield_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_13">
+        <title>path1323</title>
+        <path d="M 268.67824 609.3186 C 205.32532 595.25266 156.89781 551.413 135.7881 489.018 C 127.27196 463.8465 122.01242 414.95984 112.1669 269.46266 C 109.96818 236.96995 107.59217 203.32338 106.88688 194.6925 L 105.60453 179 L 305.93065 179 L 506.2568 179 L 504.8309 194.6925 C 503.5886 208.3644 492.9109 341.3364 486.52215 422.6953 C 485.32615 437.92626 481.9715 461.0169 479.06743 474.00784 C 458.149 567.58276 361.28584 629.8798 268.67824 609.3186 Z" fill="white"/>
+        <path d="M 268.67824 609.3186 C 205.32532 595.25266 156.89781 551.413 135.7881 489.018 C 127.27196 463.8465 122.01242 414.95984 112.1669 269.46266 C 109.96818 236.96995 107.59217 203.32338 106.88688 194.6925 L 105.60453 179 L 305.93065 179 L 506.2568 179 L 504.8309 194.6925 C 503.5886 208.3644 492.9109 341.3364 486.52215 422.6953 C 485.32615 437.92626 481.9715 461.0169 479.06743 474.00784 C 458.149 567.58276 361.28584 629.8798 268.67824 609.3186 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

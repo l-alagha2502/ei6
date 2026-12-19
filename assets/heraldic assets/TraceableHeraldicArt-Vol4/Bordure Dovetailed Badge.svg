@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Bordure_Dovetailed" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Bordure Dovetailed</title>
+    <g id="Bordure_Dovetailed_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_92">
+        <path d="M 672.6522 66.515625 L 589.5 66.515625 L 506.3478 66.515625 L 426.5156 66.515625 L 426.5156 146.34783 L 426.5156 229.5 L 426.5156 312.65217 L 426.5156 392.48438 L 506.3478 392.48438 L 589.5 392.48438 L 672.6522 392.48438 L 752.4844 392.48438 L 752.4844 312.65217 L 752.4844 229.5 L 752.4844 146.34783 L 752.4844 66.515625 Z M 687.9681 90 L 729 90 L 729 131.03193 L 707.4844 117 L 707.4844 175.69565 L 729 161.66372 L 729 214.1841 L 707.4844 200.15217 L 707.4844 258.84783 L 729 244.8159 L 729 297.33628 L 707.4844 283.30435 L 707.4844 342 L 729 327.96807 L 729 369 L 687.9681 369 L 702 347.48438 L 643.30435 347.48438 L 657.3363 369 L 604.8159 369 L 618.8478 347.48438 L 560.1522 347.48438 L 574.1841 369 L 521.6637 369 L 535.69565 347.48438 L 477 347.48438 L 491.03193 369 L 450 369 L 450 327.96807 L 471.5156 342 L 471.5156 283.30435 L 450 297.33628 L 450 244.8159 L 471.5156 258.84783 L 471.5156 200.15217 L 450 214.1841 L 450 161.66372 L 471.5156 175.69565 L 471.5156 117 L 450 131.03193 L 450 90 L 491.03193 90 L 477 111.51562 L 535.69565 111.51562 L 521.6637 90 L 574.1841 90 L 560.1522 111.51562 L 618.8478 111.51562 L 604.8159 90 L 657.3363 90 L 643.30435 111.51562 L 702 111.51562 Z" fill="#f3f3f3"/>
+        <path d="M 672.6522 66.515625 L 589.5 66.515625 L 506.3478 66.515625 L 426.5156 66.515625 L 426.5156 146.34783 L 426.5156 229.5 L 426.5156 312.65217 L 426.5156 392.48438 L 506.3478 392.48438 L 589.5 392.48438 L 672.6522 392.48438 L 752.4844 392.48438 L 752.4844 312.65217 L 752.4844 229.5 L 752.4844 146.34783 L 752.4844 66.515625 Z M 687.9681 90 L 729 90 L 729 131.03193 L 707.4844 117 L 707.4844 175.69565 L 729 161.66372 L 729 214.1841 L 707.4844 200.15217 L 707.4844 258.84783 L 729 244.8159 L 729 297.33628 L 707.4844 283.30435 L 707.4844 342 L 729 327.96807 L 729 369 L 687.9681 369 L 702 347.48438 L 643.30435 347.48438 L 657.3363 369 L 604.8159 369 L 618.8478 347.48438 L 560.1522 347.48438 L 574.1841 369 L 521.6637 369 L 535.69565 347.48438 L 477 347.48438 L 491.03193 369 L 450 369 L 450 327.96807 L 471.5156 342 L 471.5156 283.30435 L 450 297.33628 L 450 244.8159 L 471.5156 258.84783 L 471.5156 200.15217 L 450 214.1841 L 450 161.66372 L 471.5156 175.69565 L 471.5156 117 L 450 131.03193 L 450 90 L 491.03193 90 L 477 111.51562 L 535.69565 111.51562 L 521.6637 90 L 574.1841 90 L 560.1522 111.51562 L 618.8478 111.51562 L 604.8159 90 L 657.3363 90 L 643.30435 111.51562 L 702 111.51562 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_14">
+        <line x1="427.5" y1="67.5" x2="420.75" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_13">
+        <line x1="589.5" y1="67.5" x2="589.5" y2="58.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_12">
+        <line x1="751.5" y1="67.5" x2="758.25" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="420.75" y1="398.25" x2="427.5" y2="391.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="758.25" y1="398.25" x2="751.5" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="589.5" y1="400.5" x2="589.5" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="427.5" y1="229.5" x2="418.5" y2="229.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="760.5" y1="229.48438" x2="751.5" y2="229.48438" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_6">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_5">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

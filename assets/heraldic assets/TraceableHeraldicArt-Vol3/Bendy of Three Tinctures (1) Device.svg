@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Bendy_of_Three_Tinctures_(1)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Bendy of Three Tinctures (1)</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Bendy_of_Three_Tinctures_(1)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_47">
+        <path d="M 49.371304 275.8661 C 74.50433 360.87684 143.9874 447.31835 220.39004 500.6979 C 230.69594 493.4927 240.88013 485.67933 250.8497 477.3445 Z" fill="#ccc"/>
+        <path d="M 49.371304 275.8661 C 74.50433 360.87684 143.9874 447.31835 220.39004 500.6979 C 230.69594 493.4927 240.88013 485.67933 250.8497 477.3445 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_41">
+        <path d="M 345.1545 372.13886 C 360.6762 348.70593 373.69787 324.30204 383.30963 299.77617 L 150.03346 66.5 L 39.51563 66.5 Z" fill="#ccc"/>
+        <path d="M 345.1545 372.13886 C 360.6762 348.70593 373.69787 324.30204 383.30963 299.77617 L 150.03346 66.5 L 39.51563 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_5">
+        <text transform="translate(36 529)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division. Found in Italian armory.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Stemmario Trivulziano. Artist: Gian Antonio da Tradate. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="44" xml:space="preserve">(Arms of dal Carreto, page 118.)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_46">
+        <path d="M 39.41317 168.40275 C 39.41538 181.3834 39.416687 195.7264 39.416687 211.5 C 39.416687 232.47713 42.9436 254.12482 49.371304 275.8661 L 250.8497 477.3445 C 268.2171 462.82485 284.9332 446.7227 300.5068 429.49637 Z" fill="#f3f3f3"/>
+        <path d="M 39.41317 168.40275 C 39.41538 181.3834 39.416687 195.7264 39.416687 211.5 C 39.416687 232.47713 42.9436 254.12482 49.371304 275.8661 L 250.8497 477.3445 C 268.2171 462.82485 284.9332 446.7227 300.5068 429.49637 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_42">
+        <path d="M 39.41317 168.40275 L 300.5068 429.49637 C 316.8337 411.43676 331.90492 392.14156 345.1545 372.13886 L 39.51563 66.5 L 39.361014 66.5 C 39.361014 66.5 39.40094 96.6211 39.41317 168.40275 Z" fill="#e1e1e1"/>
+        <path d="M 39.41317 168.40275 L 300.5068 429.49637 C 316.8337 411.43676 331.90492 392.14156 345.1545 372.13886 L 39.51563 66.5 L 39.361014 66.5 C 39.361014 66.5 39.40094 96.6211 39.41317 168.40275 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_40">
+        <path d="M 383.30963 299.77617 C 394.96916 270.0251 401.611 240.09455 401.611 211.5 C 401.611 205.2243 401.6108 199.1735 401.61034 193.3436 L 274.76673 66.5 L 150.03346 66.5 Z" fill="#f3f3f3"/>
+        <path d="M 383.30963 299.77617 C 394.96916 270.0251 401.611 240.09455 401.611 211.5 C 401.611 205.2243 401.6108 199.1735 401.61034 193.3436 L 274.76673 66.5 L 150.03346 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_39">
+        <path d="M 401.61034 193.3436 C 401.6045 115.92949 401.5624 77.46685 401.5512 68.55121 L 399.5 66.5 L 274.76673 66.5 Z" fill="#e1e1e1"/>
+        <path d="M 401.61034 193.3436 C 401.6045 115.92949 401.5624 77.46685 401.5512 68.55121 L 399.5 66.5 L 274.76673 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

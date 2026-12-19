@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="67.5 60.75 229.5 297" width="229.5" height="297">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 67.5 60.75 L 297 60.75 L 297 346.5 L 283.96023 357.75 L 67.5 357.75 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Tower_(39)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Tower (39)</title>
+    <g id="Tower_(39)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_113">
+        <g id="Graphic_125">
+          <path d="M 204.444 121.6421 L 204.444 63.23684 L 160.056 63.23684 L 160.056 121.6421 L 118.00421 121.6421 L 118.00421 72.58168 L 71.28 72.58168 L 82.96105 166.0301 L 82.96105 166.0301 L 118.00421 166.0301 L 246.4958 166.0301 L 281.53895 166.0301 L 293.22 72.58168 L 246.4958 72.58168 L 246.4958 121.6421 Z" fill="#f3f3f3"/>
+          <path d="M 204.444 121.6421 L 204.444 63.23684 L 160.056 63.23684 L 160.056 121.6421 L 118.00421 121.6421 L 118.00421 72.58168 L 71.28 72.58168 L 82.96105 166.0301 L 82.96105 166.0301 L 118.00421 166.0301 L 246.4958 166.0301 L 281.53895 166.0301 L 293.22 72.58168 L 246.4958 72.58168 L 246.4958 121.6421 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_124">
+          <line x1="73.61621" y1="88.93516" x2="118.00421" y2="88.93516" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_123">
+          <line x1="246.4958" y1="88.93516" x2="290.8838" y2="88.93516" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_122">
+          <line x1="160.056" y1="79.59032" x2="204.444" y2="79.59032" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_121">
+          <line x1="80.62484" y1="142.668" x2="283.87516" y2="142.668" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_120">
+          <rect x="148.37495" y="166.0301" width="67.750105" height="135.50021" fill="#f3f3f3"/>
+          <rect x="148.37495" y="166.0301" width="67.750105" height="135.50021" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_119">
+          <line x1="148.37495" y1="238.45263" x2="216.12505" y2="238.45263" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_118">
+          <line x1="148.37495" y1="252.4699" x2="216.12505" y2="252.4699" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_117">
+          <rect x="103.98695" y="301.5303" width="156.5261" height="53.73284" fill="#f3f3f3"/>
+          <rect x="103.98695" y="301.5303" width="156.5261" height="53.73284" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_116">
+          <line x1="103.98695" y1="322.5562" x2="260.51305" y2="322.5562" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_115">
+          <path d="M 189.25863 270.69234 C 189.25863 266.04742 186.12076 262.28198 182.25 262.28198 C 178.37924 262.28198 175.24137 266.04742 175.24137 270.69234 L 175.24137 301.5303 L 189.25863 301.5303 Z" fill="#ccc"/>
+          <path d="M 189.25863 270.69234 C 189.25863 266.04742 186.12076 262.28198 182.25 262.28198 C 178.37924 262.28198 175.24137 266.04742 175.24137 270.69234 L 175.24137 301.5303 L 189.25863 301.5303 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_114">
+          <path d="M 189.25863 195.46636 C 189.25863 190.82144 186.12076 187.056 182.25 187.056 C 178.37924 187.056 175.24137 190.82144 175.24137 195.46636 L 175.24137 226.30434 L 189.25863 226.30434 Z" fill="#ccc"/>
+          <path d="M 189.25863 195.46636 C 189.25863 190.82144 186.12076 187.056 182.25 187.056 C 178.37924 187.056 175.24137 190.82144 175.24137 195.46636 L 175.24137 226.30434 L 189.25863 226.30434 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

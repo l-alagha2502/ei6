@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="40.5 67.5 229.5 229.5" width="229.5" height="229.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 67.5 L 270 67.5 L 270 297 L 40.5 297 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Lock_Plate_(2)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Lock Plate (2)</title>
+    <g id="Lock_Plate_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_69">
+        <g id="Graphic_76">
+          <title>rect826</title>
+          <rect x="45.000007" y="72.00002" width="220.49998" height="220.49998" fill="#f3f3f3"/>
+          <rect x="45.000007" y="72.00002" width="220.49998" height="220.49998" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.0000002"/>
+        </g>
+        <g id="Graphic_75">
+          <title>rect828</title>
+          <rect x="104.26734" y="131.26737" width="101.96531" height="101.96531" fill="#f3f3f3"/>
+          <rect x="104.26734" y="131.26737" width="101.96531" height="101.96531" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.0000002"/>
+        </g>
+        <g id="Graphic_74">
+          <title>path830</title>
+          <line x1="45.000014" y1="72" x2="104.26734" y2="131.26737" fill="#f5f5f5"/>
+          <line x1="45.000014" y1="72" x2="104.26734" y2="131.26737" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2.0000002"/>
+        </g>
+        <g id="Graphic_73">
+          <title>path832</title>
+          <line x1="265.5" y1="72" x2="206.23265" y2="131.26737" fill="#f5f5f5"/>
+          <line x1="265.5" y1="72" x2="206.23265" y2="131.26737" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2.0000002"/>
+        </g>
+        <g id="Graphic_72">
+          <title>path834</title>
+          <line x1="265.5" y1="292.5" x2="206.23265" y2="233.2327" fill="#f5f5f5"/>
+          <line x1="265.5" y1="292.5" x2="206.23265" y2="233.2327" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2.0000002"/>
+        </g>
+        <g id="Graphic_71">
+          <title>path836</title>
+          <line x1="45.000014" y1="292.5" x2="104.26734" y2="233.2327" fill="#f5f5f5"/>
+          <line x1="45.000014" y1="292.5" x2="104.26734" y2="233.2327" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2.0000002"/>
+        </g>
+        <g id="Graphic_70">
+          <title>path852</title>
+          <path d="M 155.24998 152.77142 C 152.58698 152.77125 150.03299 153.82905 148.14996 155.71208 C 146.26693 157.59511 145.20913 160.1491 145.2093 162.8121 C 145.21166 167.5295 148.49791 171.60903 153.10663 172.6158 L 151.0051 214.95682 L 159.49142 214.95682 L 157.38986 172.60884 C 161.99743 171.60405 165.2847 167.52795 165.2907 162.8121 C 165.29087 160.1491 164.23307 157.5951 162.35003 155.71207 C 160.467 153.82904 157.913 152.77124 155.24998 152.77142 Z" fill="#e1e1e1"/>
+          <path d="M 155.24998 152.77142 C 152.58698 152.77125 150.03299 153.82905 148.14996 155.71208 C 146.26693 157.59511 145.20913 160.1491 145.2093 162.8121 C 145.21166 167.5295 148.49791 171.60903 153.10663 172.6158 L 151.0051 214.95682 L 159.49142 214.95682 L 157.38986 172.60884 C 161.99743 171.60405 165.2847 167.52795 165.2907 162.8121 C 165.29087 160.1491 164.23307 157.5951 162.35003 155.71207 C 160.467 153.82904 157.913 152.77124 155.24998 152.77142 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

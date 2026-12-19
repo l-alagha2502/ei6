@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="36 369 144 144" width="144" height="144">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 369 L 180 369 L 180 513 L 36 513 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Swallowtails_(2)" stroke-dasharray="none" fill-opacity="1" stroke-opacity="1" fill="none" stroke="none">
+    <title>Swallowtails (2)</title>
+    <g id="Swallowtails_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_157">
+        <rect x="36" y="369" width="144" height="144" fill="#f3f3f3"/>
+      </g>
+      <g id="Graphic_331">
+        <path d="M 22.5 355.5 L 22.5 526.5 L 193.5 526.5 L 193.5 355.5 Z M 36 369 L 180 369 L 180 513 L 36 513 Z" fill="white"/>
+      </g>
+      <g id="Graphic_375">
+        <path d="M 36 414 L 63 441 L 36 468 L 81 468 L 81 513 L 108 486 L 135 513 L 135 468 L 180 468 L 153 441 L 180 414 L 135 414 L 135 369 L 108 396 L 81 369 L 81 414 Z" fill="#e1e1e1"/>
+        <path d="M 36 414 L 63 441 L 36 468 L 81 468 L 81 513 L 108 486 L 135 513 L 135 468 L 180 468 L 153 441 L 180 414 L 135 414 L 135 369 L 108 396 L 81 369 L 81 414 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>

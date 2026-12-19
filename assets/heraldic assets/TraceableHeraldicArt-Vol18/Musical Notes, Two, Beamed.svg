@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="45 72 274.5 274.5" width="274.5" height="274.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 45 72 L 319.5 72 L 319.5 336.10227 L 303.9034 346.5 L 45 346.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Musical_Notes,_Two,_Beamed" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Musical Notes, Two, Beamed</title>
+    <g id="Musical_Notes,_Two,_Beamed_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_113">
+        <path d="M 112.74457 220.67248 L 112.74457 90.09783 L 251.75543 90.09783 L 251.75543 220.67248 L 204.94565 277.33696 L 258.84783 342.58696 L 312.75 277.33696 L 265.94022 220.67248 L 265.94022 75.91304 L 261.68478 75.91304 L 261.68478 75.91304 L 99.97826 75.91304 L 99.97826 75.91304 L 98.55978 75.91304 L 98.55978 220.67248 L 51.75 277.33696 L 105.65217 342.58696 L 159.55435 277.33696 Z" fill="#f3f3f3"/>
+        <path d="M 112.74457 220.67248 L 112.74457 90.09783 L 251.75543 90.09783 L 251.75543 220.67248 L 204.94565 277.33696 L 258.84783 342.58696 L 312.75 277.33696 L 265.94022 220.67248 L 265.94022 75.91304 L 261.68478 75.91304 L 261.68478 75.91304 L 99.97826 75.91304 L 99.97826 75.91304 L 98.55978 75.91304 L 98.55978 220.67248 L 51.75 277.33696 L 105.65217 342.58696 L 159.55435 277.33696 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="40.5 72 144 333" width="144" height="333">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 72 L 184.5 72 L 184.5 405 L 40.5 405 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-06-24 07:34:33 +0000</dc:date>
+  </metadata>
+  <g id="Medalion_Ribbon" stroke-dasharray="none" stroke-opacity="1" fill="none" fill-opacity="1" stroke="none">
+    <title>Medalion Ribbon</title>
+    <g id="Medalion_Ribbon: Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_769">
+          <path d="M 182.25 75.75 L 42.75 75.75 L 42.75 334.82143 L 102.53571 394.60714 L 122.46429 394.60714 L 182.25 334.82143 Z" fill="#f3f3f3"/>
+          <path d="M 182.25 75.75 L 42.75 75.75 L 42.75 334.82143 L 102.53571 394.60714 L 122.46429 394.60714 L 182.25 334.82143 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_768">
+          <rect x="99.21429" y="394.60714" width="26.57143" height="6.642857" fill="#ccc"/>
+          <rect x="99.21429" y="394.60714" width="26.57143" height="6.642857" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_767">
+          <path d="M 69.32143 75.75 L 42.75 75.75 L 42.75 334.82143 L 69.32143 361.39286 Z M 155.67857 361.39286 L 182.25 334.82143 L 182.25 75.75 L 155.67857 75.75 Z" fill="#e1e1e1"/>
+          <path d="M 69.32143 75.75 L 42.75 75.75 L 42.75 334.82143 L 69.32143 361.39286 Z M 155.67857 361.39286 L 182.25 334.82143 L 182.25 75.75 L 155.67857 75.75 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="117.00452 174.375 377.9955 445.21735" width="377.9955" height="445.21735">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 117.00452 174.375 L 495 174.375 L 495 619.59235 L 117.00452 619.59235 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Heater_Shield_(2)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Heater Shield (2)</title>
+    <g id="Heater_Shield_(2)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Line_73">
+        <line x1="306.0192" y1="174.87" x2="306.0192" y2="617.13" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_72">
+        <line x1="139.69921" y1="372.5468" x2="472.3392" y2="372.5468" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_71">
+        <line x1="118.68023" y1="178.22045" x2="423.18" y2="494.28" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_70">
+        <line x1="493.31977" y1="178.22045" x2="188.25624" y2="494.28" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+    <g id="Heater_Shield_(2)_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_69">
+        <path d="M 489.7782 181.5709 C 489.7782 181.5709 506.34 481.05 306.004 610.4291 C 105.66 484.83 122.22985 181.5709 122.22985 181.5709 Z" fill="white"/>
+        <path d="M 489.7782 181.5709 C 489.7782 181.5709 506.34 481.05 306.004 610.4291 C 105.66 484.83 122.22985 181.5709 122.22985 181.5709 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

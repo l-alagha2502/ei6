@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Lozengy_(of_3,_2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Lozengy (of 3, 2)</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Lozengy_(of_3,_2)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_84">
+        <title>path138</title>
+        <path d="M 643.3848 283.76512 L 697.6282 229.5217 L 643.3848 175.27226 L 589.1293 229.51567 Z" fill="#e1e1e1"/>
+        <path d="M 643.3848 283.76512 L 697.6282 229.5217 L 643.3848 175.27226 L 589.1293 229.51567 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_72">
+        <title>path168</title>
+        <path d="M 480.55055 229.51567 L 534.8 283.76512 L 589.0917 229.47342 L 534.84225 175.22397 Z" fill="#e1e1e1"/>
+        <path d="M 480.55055 229.51567 L 534.8 283.76512 L 589.0917 229.47342 L 534.84225 175.22397 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_68">
+        <title>path178</title>
+        <path d="M 480.57047 120.95701 L 534.84407 175.22457 L 589.0875 120.98116 L 534.8199 66.7136 Z" fill="#e1e1e1"/>
+        <path d="M 480.57047 120.95701 L 534.84407 175.22457 L 589.0875 120.98116 L 534.8199 66.7136 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_46">
+        <title>path233</title>
+        <path d="M 643.3228 392.28455 L 643.36506 392.28455 L 697.6326 338.017 L 643.3832 283.76754 L 589.09146 338.0532 Z" fill="#e1e1e1"/>
+        <path d="M 643.3228 392.28455 L 643.36506 392.28455 L 697.6326 338.017 L 643.3832 283.76754 L 589.09146 338.0532 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_42">
+        <title>path243</title>
+        <path d="M 534.73964 392.28455 L 534.86036 392.28455 L 589.0917 338.0532 L 534.84225 283.80376 L 480.55055 338.09546 Z" fill="#e1e1e1"/>
+        <path d="M 534.73964 392.28455 L 534.86036 392.28455 L 589.0917 338.0532 L 534.84225 283.80376 L 480.55055 338.09546 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_36">
+        <title>path258</title>
+        <path d="M 426.315 283.8568 L 426.315 392.25308 L 480.5101 338.05795 Z" fill="#e1e1e1"/>
+        <path d="M 426.315 283.8568 L 426.315 392.25308 L 480.5101 338.05795 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_32">
+        <title>path268</title>
+        <path d="M 426.31317 175.2777 L 426.31317 283.75245 L 480.55055 229.51507 Z" fill="#e1e1e1"/>
+        <path d="M 426.31317 175.2777 L 426.31317 283.75245 L 480.55055 229.51507 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_26">
+        <title>path283</title>
+        <path d="M 426.31317 66.696696 L 426.31317 175.17145 L 480.55055 120.93407 Z" fill="#e1e1e1"/>
+        <path d="M 426.31317 66.696696 L 426.31317 175.17145 L 480.55055 120.93407 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_20">
+        <title>path298</title>
+        <path d="M 643.3844 66.69066 L 589.135 120.94011 L 643.3844 175.18352 L 643.3905 175.18956 L 697.6339 120.94615 Z" fill="#e1e1e1"/>
+        <path d="M 643.3844 66.69066 L 589.135 120.94011 L 643.3844 175.18352 L 643.3905 175.18956 L 697.6339 120.94615 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_16">
+        <title>path308</title>
+        <path d="M 752.2807 174.87808 L 752.2807 67.00697 L 751.9668 66.693074 L 697.6751 120.98478 L 751.9246 175.23423 Z" fill="#e1e1e1"/>
+        <path d="M 752.2807 174.87808 L 752.2807 67.00697 L 751.9668 66.693074 L 697.6751 120.98478 L 751.9246 175.23423 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_14">
+        <title>path313</title>
+        <path d="M 752.2807 284.17198 L 751.9246 283.81583 L 697.6751 338.0532 L 751.9004 392.28455 L 751.9427 392.28455 L 752.2807 391.9465 Z" fill="#e1e1e1"/>
+        <path d="M 752.2807 284.17198 L 751.9246 283.81583 L 697.6751 338.0532 L 751.9004 392.28455 L 751.9427 392.28455 L 752.2807 391.9465 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_12">
+        <title>path318</title>
+        <path d="M 752.2807 284.17198 L 752.2807 283.3812 L 752.2807 175.58857 L 751.9246 175.23242 L 697.68115 229.48187 L 751.9246 283.72528 L 751.8763 283.76754 L 751.8823 283.77357 L 751.9185 283.8098 L 751.9246 283.81583 Z" fill="#e1e1e1"/>
+        <path d="M 752.2807 284.17198 L 752.2807 283.3812 L 752.2807 175.58857 L 751.9246 175.23242 L 697.68115 229.48187 L 751.9246 283.72528 L 751.8763 283.76754 L 751.8823 283.77357 L 751.9185 283.8098 L 751.9246 283.81583 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

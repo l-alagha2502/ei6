@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="54 81 310.5 198" width="310.5" height="198">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 54 81 L 364.5 81 L 364.5 279 L 54 279 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Strongbox" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Strongbox</title>
+    <g id="Strongbox_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_1714">
+        <g id="Graphic_1722">
+          <path d="M 357.39286 172.44444 L 274.82143 274.44444 L 274.82143 196.73016 L 357.39286 94.73016 Z" fill="#f3f3f3"/>
+          <path d="M 357.39286 172.44444 L 274.82143 274.44444 L 274.82143 196.73016 L 357.39286 94.73016 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_1721">
+          <rect x="56.25" y="187.01587" width="223.42857" height="9.714286" fill="#f3f3f3"/>
+          <rect x="56.25" y="187.01587" width="223.42857" height="9.714286" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_1720">
+          <rect x="65.964286" y="196.73016" width="208.85714" height="77.71429" fill="#f3f3f3"/>
+          <rect x="65.964286" y="196.73016" width="208.85714" height="77.71429" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_1719">
+          <path d="M 56.25 187.01587 L 279.67857 187.01587 L 362.25 85.55556 L 138.82143 85.55556 Z" fill="#f3f3f3"/>
+          <path d="M 56.25 187.01587 L 279.67857 187.01587 L 362.25 85.55556 L 138.82143 85.55556 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_1718">
+          <path d="M 362.25 85.55556 L 279.67857 187.01587 L 279.67857 196.73016 L 362.25 95.40476 Z" fill="#f3f3f3"/>
+          <path d="M 362.25 85.55556 L 279.67857 187.01587 L 279.67857 196.73016 L 362.25 95.40476 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_1717">
+          <rect x="143.67857" y="206.44444" width="53.42857" height="34" fill="white"/>
+          <rect x="143.67857" y="206.44444" width="53.42857" height="34" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_1716">
+          <path d="M 152.85317 196.73016 L 167.96429 196.73016 C 167.96429 196.73016 163.10714 212.42247 163.10714 222.884 C 163.10714 233.34554 158.25 233.34554 158.25 222.884 C 158.25 212.42247 152.85317 196.73016 152.85317 196.73016 Z" fill="#e1e1e1"/>
+          <path d="M 152.85317 196.73016 L 167.96429 196.73016 C 167.96429 196.73016 163.10714 212.42247 163.10714 222.884 C 163.10714 233.34554 158.25 233.34554 158.25 222.884 C 158.25 212.42247 152.85317 196.73016 152.85317 196.73016 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_1715">
+          <path d="M 179.7114 225.76886 L 178.9738 233.42857 L 183.66905 233.42857 L 182.93144 225.76886 C 183.28018 225.59706 183.60713 225.36607 183.89731 225.0759 C 185.31994 223.65326 185.31994 221.34674 183.89731 219.92412 C 182.4747 218.50149 180.16816 218.50149 178.74554 219.92412 C 177.32291 221.34674 177.32291 223.65326 178.74554 225.0759 C 179.03572 225.36607 179.36268 225.59706 179.7114 225.76886 Z" fill="#e1e1e1"/>
+          <path d="M 179.7114 225.76886 L 178.9738 233.42857 L 183.66905 233.42857 L 182.93144 225.76886 C 183.28018 225.59706 183.60713 225.36607 183.89731 225.0759 C 185.31994 223.65326 185.31994 221.34674 183.89731 219.92412 C 182.4747 218.50149 180.16816 218.50149 178.74554 219.92412 C 177.32291 221.34674 177.32291 223.65326 178.74554 225.0759 C 179.03572 225.36607 179.36268 225.59706 179.7114 225.76886 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2020-07-19 10:28:02 +0000</dc:date>
+  </metadata>
+  <g id="Gyronny_of_3_Arrondi_(Widdershins)" fill="none" stroke="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Gyronny of 3 Arrondi (Widdershins)</title>
+    <g id="Fields: Master layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Gyronny_of_3_Arrondi_(Widdershins): Layer 3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_8">
+        <path d="M 426.5 152.96817 L 426.5 392.46875 L 573.87646 392.46875 C 567.9717 388.9376 562.3638 384.94304 557.1195 380.4605 C 507.036 337.6519 498.2214 269.36645 513.3844 232.10062 C 528.5475 194.8348 566.5513 174.53857 601.6992 192.02855 C 636.8471 209.51852 606.3188 238.65104 598.6173 239.6874 C 590.9158 240.72378 589.2485 233.92963 588.3863 227.5124 C 571.04994 220.02744 572.10204 235.01536 577.7744 251.56126 C 583.4467 268.10717 613.30794 273.67774 633.87025 234.11092 C 654.43256 194.5441 625.8027 145.2672 572.57755 125.85958 C 530.90474 110.66434 473.6188 109.4596 426.5 152.96817 Z" fill="#ccc"/>
+        <path d="M 426.5 152.96817 L 426.5 392.46875 L 573.87646 392.46875 C 567.9717 388.9376 562.3638 384.94304 557.1195 380.4605 C 507.036 337.6519 498.2214 269.36645 513.3844 232.10062 C 528.5475 194.8348 566.5513 174.53857 601.6992 192.02855 C 636.8471 209.51852 606.3188 238.65104 598.6173 239.6874 C 590.9158 240.72378 589.2485 233.92963 588.3863 227.5124 C 571.04994 220.02744 572.10204 235.01536 577.7744 251.56126 C 583.4467 268.10717 613.30794 273.67774 633.87025 234.11092 C 654.43256 194.5441 625.8027 145.2672 572.57755 125.85958 C 530.90474 110.66434 473.6188 109.4596 426.5 152.96817 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <path d="M 572.0846 392.46875 L 752.46875 392.46875 L 752.46875 66.5 L 709.8238 66.5 C 731.6611 101.26883 744.0103 142.09151 736.8531 180.62593 C 724.8215 245.40388 670.0919 287.18026 630.2372 292.6816 C 590.38254 298.1829 553.8036 275.41877 551.3764 236.2348 C 548.9492 197.05084 589.44285 208.92285 594.19114 215.07437 C 598.9394 221.2259 593.88914 226.06685 588.76275 230.02216 C 590.9488 248.77837 603.40265 240.37328 614.89565 227.18794 C 626.38865 214.0026 613.64125 183.68136 570.908 186.10788 C 524.7065 188.7761 498.8281 238.7412 508.6332 294.53936 C 514.76163 329.4145 533.5861 368.4485 572.0846 392.46876 Z" fill="#e1e1e1"/>
+        <path d="M 572.0846 392.46875 L 752.46875 392.46875 L 752.46875 66.5 L 709.8238 66.5 C 731.6611 101.26883 744.0103 142.09151 736.8531 180.62593 C 724.8215 245.40388 670.0919 287.18026 630.2372 292.6816 C 590.38254 298.1829 553.8036 275.41877 551.3764 236.2348 C 548.9492 197.05084 589.44285 208.92285 594.19114 215.07437 C 598.9394 221.2259 593.88914 226.06685 588.76275 230.02216 C 590.9488 248.77837 603.40265 240.37328 614.89565 227.18794 C 626.38865 214.0026 613.64125 183.68136 570.908 186.10788 C 524.7065 188.7761 498.8281 238.7412 508.6332 294.53936 C 514.76163 329.4145 533.5861 368.4485 572.0846 392.46876 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge: Master layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_13">
+        <line x1="427.5" y1="67.5" x2="420.75" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_12">
+        <line x1="589.5" y1="67.5" x2="589.5" y2="58.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="751.5" y1="67.5" x2="758.25" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="420.75" y1="398.25" x2="427.5" y2="391.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="758.25" y1="398.25" x2="751.5" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="589.5" y1="400.5" x2="589.5" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="427.5" y1="229.5" x2="418.5" y2="229.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="760.5" y1="229.5" x2="751.5" y2="229.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_5">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <rect x="426.375" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

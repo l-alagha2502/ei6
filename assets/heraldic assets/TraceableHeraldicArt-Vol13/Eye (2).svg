@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="54 94.5 310.5 175.5" width="310.5" height="175.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 54 94.5 L 364.5 94.5 L 364.5 270 L 54 270 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Eye_(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Eye (2)</title>
+    <g id="Eye_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_13">
+        <g id="Graphic_16">
+          <path d="M 58.5 182.25 C 65.61796 193.8333 74.19423 204.7739 84.2288 214.80842 C 153.27613 283.8561 265.22387 283.8561 334.2712 214.80842 C 344.30577 204.7739 352.88204 193.8333 360 182.25 C 352.88204 170.6667 344.30577 159.7261 334.2712 149.69158 C 265.22387 80.6439 153.27613 80.6439 84.2288 149.69158 C 74.19423 159.7261 65.61796 170.6667 58.5 182.25 Z" fill="#f3f3f3"/>
+          <path d="M 58.5 182.25 C 65.61796 193.8333 74.19423 204.7739 84.2288 214.80842 C 153.27613 283.8561 265.22387 283.8561 334.2712 214.80842 C 344.30577 204.7739 352.88204 193.8333 360 182.25 C 352.88204 170.6667 344.30577 159.7261 334.2712 149.69158 C 265.22387 80.6439 153.27613 80.6439 84.2288 149.69158 C 74.19423 159.7261 65.61796 170.6667 58.5 182.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_15">
+          <circle cx="209.1085" cy="182.1085" r="77.4753134402412" fill="#e1e1e1"/>
+          <circle cx="209.1085" cy="182.1085" r="77.4753134402412" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_14">
+          <circle cx="209.1085" cy="182.1085" r="21.7913577965229" fill="#a4aaac"/>
+          <circle cx="209.1085" cy="182.1085" r="21.7913577965229" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

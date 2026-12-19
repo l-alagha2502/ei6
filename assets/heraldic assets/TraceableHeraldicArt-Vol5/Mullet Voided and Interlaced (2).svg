@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="33.75 67.5 297 283.5" width="297" height="283.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 33.75 67.5 L 330.75 67.5 L 330.75 340.26136 L 313.875 351 L 33.75 351 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mullet_Voided_and_Interlaced_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Mullet Voided and Interlaced (2)</title>
+    <g id="Mullet_Voided_and_Interlaced_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_113">
+        <g id="Graphic_118">
+          <path d="M 148.57469 176.97441 L 144.37833 189.90828 L 78.86084 189.90828 L 182.07092 264.84283 L 171.22988 272.89838 L 39.03502 176.97441 Z" fill="#f3f3f3"/>
+          <path d="M 148.57469 176.97441 L 144.37833 189.90828 L 78.86084 189.90828 L 182.07092 264.84283 L 171.22988 272.89838 L 39.03502 176.97441 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_117">
+          <path d="M 127.47849 241.19085 L 93.62887 345.36927 L 225.70845 249.28662 L 221.39723 236.48688 L 118.23656 311.48944 L 138.48258 249.1786 Z" fill="#f3f3f3"/>
+          <path d="M 127.47849 241.19085 L 93.62887 345.36927 L 225.70845 249.28662 L 221.39723 236.48688 L 118.23656 311.48944 L 138.48258 249.1786 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_116">
+          <path d="M 182.03287 281.0985 L 270.65232 345.4843 L 220.08713 190.17799 L 206.58161 190.32286 L 246.0349 311.61155 L 193.03013 273.10134 Z" fill="#f3f3f3"/>
+          <path d="M 182.03287 281.0985 L 270.65232 345.4843 L 220.08713 190.17799 L 206.58161 190.32286 L 246.0349 311.61155 L 193.03013 273.10134 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_115">
+          <path d="M 236.84553 241.54634 L 232.63812 228.61607 L 285.64288 190.10585 L 158.09874 190.14788 L 162.1344 177.2586 L 325.465 177.16054 Z" fill="#f3f3f3"/>
+          <path d="M 236.84553 241.54634 L 232.63812 228.61607 L 285.64288 190.10585 L 158.09874 190.14788 L 162.1344 177.2586 L 325.465 177.16054 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_114">
+          <path d="M 216.16723 177.19411 L 202.56238 177.20229 L 182.31637 114.89145 L 142.90094 236.2198 L 131.88507 228.40013 L 182.31762 73.0157 Z" fill="#f3f3f3"/>
+          <path d="M 216.16723 177.19411 L 202.56238 177.20229 L 182.31637 114.89145 L 142.90094 236.2198 L 131.88507 228.40013 L 182.31762 73.0157 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

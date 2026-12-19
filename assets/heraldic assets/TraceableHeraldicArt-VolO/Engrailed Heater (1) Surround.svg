@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="119 170.75 373.875 450.5" width="373.875" height="450.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 119 170.75 L 492.875 170.75 L 492.875 621.25 L 119 621.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Engrailed_Heater_(1)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Engrailed Heater (1)</title>
+    <g id="Engrailed_Heater_(1)_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Line_70">
+        <line x1="486" y1="180" x2="492.75" y2="173.25" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_69">
+        <line x1="306" y1="180" x2="306" y2="171" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_68">
+        <line x1="126" y1="180" x2="119.25" y2="173.25" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_67">
+        <line x1="432.5625" y1="486.5625" x2="425.8125" y2="479.8125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_66">
+        <line x1="179.43065" y1="486.5625" x2="186.18065" y2="479.8125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_65">
+        <line x1="306" y1="621" x2="306" y2="612" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_64">
+        <line x1="477.65" y1="360" x2="486.65" y2="360" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_63">
+        <line x1="125.35" y1="360" x2="134.35" y2="360" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Engrailed_Heater_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_48">
+        <path d="M 486 180 C 486 180 441 207 396 207 C 351 207 306 180 306 180 C 306 180 266 207 216 207 C 166 207 126.06213 180 126.06213 180 C 126.06213 180 126 195.42154 126 297.40268 C 126 399.3838 210.81348 545.30806 306.09538 612 C 401.44187 545.30806 485.9447 399.8813 485.9447 297.40268 C 485.9447 194.92407 486 180 486 180 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

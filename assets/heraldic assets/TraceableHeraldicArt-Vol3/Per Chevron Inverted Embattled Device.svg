@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Chevron_Inverted_Embattled" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Chevron Inverted Embattled</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Chevron_Inverted_Embattled_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <path d="M 401.47465 165.65017 L 399.7281 167.39674 L 374.90985 142.5785 L 347.82715 169.6612 L 372.6454 194.47943 L 344.88186 222.24295 L 320.06363 197.42472 L 292.98093 224.5074 L 317.79916 249.32565 L 290.03564 277.08917 L 265.2174 252.27093 L 237.3456 280.14273 L 262.03008 304.8272 L 220.3573 346.5 L 178.6845 304.8272 L 203.74817 279.76356 L 176.01907 252.03446 L 150.96436 277.08917 L 123.20084 249.32565 L 148.25555 224.27093 L 121.17286 197.18824 L 96.11814 222.24295 L 68.35462 194.47943 L 93.40934 169.42471 L 66.326645 142.34201 L 41.271923 167.39674 L 39.412626 165.53744 C 39.41516 179.26403 39.416667 194.5567 39.416667 211.5 C 39.416667 314.5 124.41667 433.66667 220.32415 500.6979 C 316.16667 433.66667 401.47917 314 401.47917 211.5 C 401.47917 194.6145 401.47747 179.3573 401.47464 165.65016 Z" fill="#e1e1e1"/>
+        <path d="M 401.47465 165.65017 L 399.7281 167.39674 L 374.90985 142.5785 L 347.82715 169.6612 L 372.6454 194.47943 L 344.88186 222.24295 L 320.06363 197.42472 L 292.98093 224.5074 L 317.79916 249.32565 L 290.03564 277.08917 L 265.2174 252.27093 L 237.3456 280.14273 L 262.03008 304.8272 L 220.3573 346.5 L 178.6845 304.8272 L 203.74817 279.76356 L 176.01907 252.03446 L 150.96436 277.08917 L 123.20084 249.32565 L 148.25555 224.27093 L 121.17286 197.18824 L 96.11814 222.24295 L 68.35462 194.47943 L 93.40934 169.42471 L 66.326645 142.34201 L 41.271923 167.39674 L 39.412626 165.53744 C 39.41516 179.26403 39.416667 194.5567 39.416667 211.5 C 39.416667 314.5 124.41667 433.66667 220.32415 500.6979 C 316.16667 433.66667 401.47917 314 401.47917 211.5 C 401.47917 194.6145 401.47747 179.3573 401.47464 165.65016 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_3">
+        <text transform="translate(36 529)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">May use any two tinctures, except sable </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="44" xml:space="preserve">and purpure or sable and azure.</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

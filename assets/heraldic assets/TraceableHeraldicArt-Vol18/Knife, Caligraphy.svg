@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="85.5 63 54 351" width="54" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 85.5 63 L 139.5 63 L 139.5 414 L 85.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Knife,_Caligraphy" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Knife, Caligraphy</title>
+    <g id="Knife,_Caligraphy_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_771">
+          <path d="M 128.99449 208.9877 C 128.99449 208.9877 131.0644 398.2142 126.63813 410.6331 C 125.174 411.55127 107.14296 412.9897 94.82733 409.69956 C 111.47519 361.64856 110.73273 208.9877 110.73273 208.9877 Z" fill="#f3f3f3"/>
+          <path d="M 128.99449 208.9877 C 128.99449 208.9877 131.0644 398.2142 126.63813 410.6331 C 125.174 411.55127 107.14296 412.9897 94.82733 409.69956 C 111.47519 361.64856 110.73273 208.9877 110.73273 208.9877 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_770">
+          <path d="M 124.28178 65.25 C 124.28178 65.25 123.69269 98.82807 130.17267 103.54078 C 127.30705 113.66979 130.14836 168.10753 128.99449 182.4787 C 126.88133 195.27742 112.42641 190.65418 110.91273 182.61506 C 109.39906 174.57595 95.79876 154.45905 98.95095 118.8571 C 102.10315 83.25513 124.28178 65.25 124.28178 65.25 Z" fill="#e1e1e1"/>
+          <path d="M 124.28178 65.25 C 124.28178 65.25 123.69269 98.82807 130.17267 103.54078 C 127.30705 113.66979 130.14836 168.10753 128.99449 182.4787 C 126.88133 195.27742 112.42641 190.65418 110.91273 182.61506 C 109.39906 174.57595 95.79876 154.45905 98.95095 118.8571 C 102.10315 83.25513 124.28178 65.25 124.28178 65.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_769">
+          <ellipse cx="119.58062" cy="279.00347" rx="3.53453932844333" ry="2.80063505813074" fill="#ccc"/>
+          <ellipse cx="119.58062" cy="279.00347" rx="3.53453932844333" ry="2.80063505813074" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_768">
+          <ellipse cx="114.26727" cy="390.09515" rx="3.53453932844334" ry="2.80063505813075" fill="#ccc"/>
+          <ellipse cx="114.26727" cy="390.09515" rx="3.53453932844334" ry="2.80063505813075" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_767">
+          <path d="M 128.99449 182.4787 L 128.99449 216.64586 C 128.99449 216.64586 120.40897 218.0334 110.73273 216.35131 L 110.73273 182.4787 C 121.36851 183.7641 128.99449 182.4787 128.99449 182.4787 Z" fill="#ccc"/>
+          <path d="M 128.99449 182.4787 L 128.99449 216.64586 C 128.99449 216.64586 120.40897 218.0334 110.73273 216.35131 L 110.73273 182.4787 C 121.36851 183.7641 128.99449 182.4787 128.99449 182.4787 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

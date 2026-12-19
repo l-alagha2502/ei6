@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="207 179.75 198 450.5" width="198" height="450.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 207 179.75 L 405 179.75 L 405 630.25 L 207 630.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Kite_Outline_(3)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Kite Outline (3)</title>
+    <g id="Kite_Outline_(3)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Line_8">
+        <line x1="306" y1="630" x2="306" y2="621" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_19">
+        <line x1="306" y1="630" x2="306" y2="180" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_17">
+        <line x1="212.125" y1="353.29122" x2="399.875" y2="353.29122" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Group_20">
+        <g id="Line_18">
+          <line x1="364.63584" y1="476.9552" x2="236.33414" y2="207" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_16">
+          <line x1="247.36416" y1="476.9552" x2="375.66586" y2="207" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+      </g>
+    </g>
+    <g id="Kite_Outline_(3)_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_5">
+        <path d="M 306.06715 189 C 279.1343 189 216 198 216 297 C 216 369 279 549 306.06153 622.1979 C 333 549 396 369 396 297 C 396 198 333 189 306.06715 189 Z" fill="white"/>
+        <path d="M 306.06715 189 C 279.1343 189 216 198 216 297 C 216 369 279 549 306.06153 622.1979 C 333 549 396 369 396 297 C 396 198 333 189 306.06715 189 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_26">
+        <circle cx="306" cy="306" r="27.0000431433511" fill="#f3f3f3"/>
+        <circle cx="306" cy="306" r="27.0000431433511" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="116.8 170.70731 378.5 450.5854" width="378.5" height="450.5854">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 116.8 170.70731 L 495.3 170.70731 L 495.3 621.2927 L 116.8 621.2927 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Oval_Field" stroke="none" stroke-dasharray="none" fill="none" stroke-opacity="1" fill-opacity="1">
+    <title>Oval Field</title>
+    <g id="Oval_Field_Ticks" clip-path="url(#artboard_clip_path)">
+      <title>Ticks</title>
+      <g id="Line_13">
+        <line x1="174.92833" y1="246.76352" x2="168.17833" y2="240.01352" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_12">
+        <line x1="437.26167" y1="246.76352" x2="444.01167" y2="240.01352" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="443.92167" y1="551.62186" x2="437.17167" y2="544.87186" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="168.08833" y1="552.2885" x2="174.83833" y2="545.5385" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="305.96" y1="621.0427" x2="305.96" y2="612.0427" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="306.14" y1="179.9573" x2="306.14" y2="170.95731" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="126.05" y1="395.8177" x2="117.05" y2="395.8177" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="495.05" y1="395.8177" x2="486.05" y2="395.8177" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Oval_Field_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_14">
+        <path d="M 433.3291 243.22241 C 503.62376 327.5756 503.62376 464.339 433.3291 548.6922 C 363.03476 633.0458 249.06524 633.0458 178.77092 548.6922 C 108.47624 464.339 108.47624 327.5756 178.77092 243.22241 C 249.06524 158.8688 363.03476 158.8688 433.3291 243.22241" fill="white"/>
+        <path d="M 433.3291 243.22241 C 503.62376 327.5756 503.62376 464.339 433.3291 548.6922 C 363.03476 633.0458 249.06524 633.0458 178.77092 548.6922 C 108.47624 464.339 108.47624 327.5756 178.77092 243.22241 C 249.06524 158.8688 363.03476 158.8688 433.3291 243.22241" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

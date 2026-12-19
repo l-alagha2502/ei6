@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="123.80565 187 364.25133 436.41794" width="364.25133" height="436.41794">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 123.80565 187 L 488.057 187 L 488.057 623.41794 L 123.80565 623.41794 Z"/>
+    </clipPath>
+    <clipPath id="outer_stroke_clip_path">
+      <path d="M 123.80565 187 L 488.057 187 L 488.057 623.41794 L 123.80565 623.41794 Z M 125.875 189.09897 L 125.875 189.09897 C 125.875 189.09897 125.93065 230.09896 125.93065 333.09896 C 125.93065 436.09896 209.93065 554.09896 305.83813 621.1302 C 401.68065 554.09896 485.99315 435.59896 485.99315 333.09896 C 485.99315 230.59896 485.93065 189.09897 485.93065 189.09897 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Device_Outline" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Device Outline</title>
+    <g id="Device_Outline_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_5">
+        <path d="M 487.05565 188 L 124.86818 188 C 124.86818 188 124.80565 230.5 124.80565 333 C 124.80565 435.5 210.14922 555.16667 306.02663 622.1979 C 401.96903 555.16667 487 436 487 333 C 487 230 487.05565 188 487.05565 188 Z" fill="white"/>
+        <path d="M 487.05565 188 L 124.86818 188 C 124.86818 188 124.80565 230.5 124.80565 333 C 124.80565 435.5 210.14922 555.16667 306.02663 622.1979 C 401.96903 555.16667 487 436 487 333 C 487 230 487.05565 188 487.05565 188 Z" stroke="#d93020" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_56">
+        <path d="M 125.875 189.09897 L 485.93065 189.09897 C 485.93065 189.09897 485.99315 230.59896 485.99315 333.09896 C 485.99315 435.59896 401.68065 554.09896 305.83813 621.1302 C 209.93065 554.09896 125.93065 436.09896 125.93065 333.09896 C 125.93065 230.09896 125.875 189.09897 125.875 189.09897 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="4" clip-path="url(#outer_stroke_clip_path)"/>
+      </g>
+    </g>
+  </g>
+</svg>

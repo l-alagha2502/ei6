@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="45 72 274.5 274.5" width="274.5" height="274.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 45 72 L 319.5 72 L 319.5 336.10227 L 303.9034 346.5 L 45 346.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Octagon_Voided" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Octagon Voided</title>
+    <g id="Octagon_Voided_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_113">
+        <path d="M 130.05 78.75 L 51.75 157.05 L 51.75 261.45 L 130.05 339.75 L 234.45 339.75 L 312.75 261.45 L 312.75 157.05 L 234.45 78.75 Z M 140.85 105.75 L 223.65 105.75 L 285.75 167.85 L 285.75 250.65 L 223.65 312.75 L 140.85 312.75 L 78.75 250.65 L 78.75 167.85 Z" fill="#f3f3f3"/>
+        <path d="M 130.05 78.75 L 51.75 157.05 L 51.75 261.45 L 130.05 339.75 L 234.45 339.75 L 312.75 261.45 L 312.75 157.05 L 234.45 78.75 Z M 140.85 105.75 L 223.65 105.75 L 285.75 167.85 L 285.75 250.65 L 223.65 312.75 L 140.85 312.75 L 78.75 250.65 L 78.75 167.85 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

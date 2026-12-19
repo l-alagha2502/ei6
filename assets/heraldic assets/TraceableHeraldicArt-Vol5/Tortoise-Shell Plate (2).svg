@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="49.5 60.75 265.5 297" width="265.5" height="297">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 49.5 60.75 L 315 60.75 L 315 346.5 L 299.91477 357.75 L 49.5 357.75 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Tortoise-Shell_Plate_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Tortoise-Shell Plate (2)</title>
+    <g id="Tortoise-Shell_Plate_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_119">
+        <g id="Graphic_117">
+          <path d="M 182.56373 96.74491 L 84.66927 153.15432 L 84.66927 265.97314 L 182.56373 322.38255 L 280.4582 265.97314 L 280.4582 153.15432 Z M 182.87747 107.38567 L 271.81102 158.63157 L 271.81102 261.12336 L 182.87747 312.36926 L 93.94391 261.12336 L 93.94391 158.63157 Z" fill="#f3f3f3"/>
+          <path d="M 182.56373 96.74491 L 84.66927 153.15432 L 84.66927 265.97314 L 182.56373 322.38255 L 280.4582 265.97314 L 280.4582 153.15432 Z M 182.87747 107.38567 L 271.81102 158.63157 L 271.81102 261.12336 L 182.87747 312.36926 L 93.94391 261.12336 L 93.94391 158.63157 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_116">
+          <path d="M 182.25 63 L 55.34684 136.125 L 55.34684 282.375 L 182.25 355.5 L 309.15316 282.375 L 309.15316 136.125 Z M 182.52887 96.71005 L 280.42334 153.11946 L 280.42334 265.9383 L 182.52887 322.3477 L 84.63441 265.9383 L 84.63441 153.11946 Z" fill="#f3f3f3"/>
+          <path d="M 182.25 63 L 55.34684 136.125 L 55.34684 282.375 L 182.25 355.5 L 309.15316 282.375 L 309.15316 136.125 Z M 182.52887 96.71005 L 280.42334 153.11946 L 280.42334 265.9383 L 182.52887 322.3477 L 84.63441 265.9383 L 84.63441 153.11946 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

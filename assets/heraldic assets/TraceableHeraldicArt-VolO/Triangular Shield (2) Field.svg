@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="93.375 178.3125 425.2545 437.34235" width="425.2545" height="437.34235">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 93.375 178.3125 L 518.6295 178.3125 L 518.6295 615.65485 L 93.375 615.65485 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Triangular_Shield_(2)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Triangular Shield (2)</title>
+    <g id="Triangular_Shield_(2)_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Group_54">
+        <g id="Line_60">
+          <line x1="306.0771" y1="170.86719" x2="306.0771" y2="621.1328" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_59">
+          <line x1="128.06733" y1="348.26953" x2="484.08686" y2="348.26953" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_58">
+          <path d="M 521.8013 202.2206 L 306.46376 348.5988 C 306.43633 348.61744 306.41094 348.63892 306.388 348.66288 L 188.22802 472.0525" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_57">
+          <path d="M 522.84046 201.48983 L 307.5029 347.86803 C 307.47548 347.88668 307.45008 347.90815 307.42714 347.9321 L 189.26717 471.32174" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_56">
+          <path d="M 89.15954 201.64401 L 304.4971 348.0222 C 304.52452 348.04086 304.54992 348.06234 304.57286 348.0863 L 422.73283 471.4759" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_55">
+          <path d="M 94.86009 204.55387 C 94.86009 204.55387 92.8252 275.7957 174.88057 431.40865 C 256.93593 587.0216 306.21947 612.8925 306.21947 612.8925 C 306.21947 612.8925 353.57184 589.5255 437.52496 431.61276 C 521.4781 273.70003 517.57884 204.55387 517.57884 204.55387 C 517.57884 204.55387 445.50853 179.4159 306.14916 179.4159 C 166.78978 179.4159 94.86009 204.55387 94.86009 204.55387 Z" fill="white"/>
+          <path d="M 94.86009 204.55387 C 94.86009 204.55387 92.8252 275.7957 174.88057 431.40865 C 256.93593 587.0216 306.21947 612.8925 306.21947 612.8925 C 306.21947 612.8925 353.57184 589.5255 437.52496 431.61276 C 521.4781 273.70003 517.57884 204.55387 517.57884 204.55387 C 517.57884 204.55387 445.50853 179.4159 306.14916 179.4159 C 166.78978 179.4159 94.86009 204.55387 94.86009 204.55387 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 393.4375 L 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Chevronelly_Issuant_From_Dexter" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Chevronelly Issuant From Dexter</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Chevronelly_Issuant_From_Dexter_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <path d="M 698.71875 392.46875 L 631.21875 392.46875 L 752.46875 271.21875 L 752.46875 338.71875 Z M 698.75 66.5 L 752.46875 120.21875 L 752.46875 187.71875 L 631.25 66.5 Z M 563.71875 392.46875 L 496.21875 392.46875 L 659.21875 229.46875 L 496.25 66.5 L 563.75 66.5 L 726.71875 229.46875 Z M 428.71875 392.46875 L 426.5 392.46875 L 426.5 327.1875 L 524.21875 229.46875 L 426.5 131.75 L 426.5 66.5 L 428.75 66.5 L 591.71875 229.46875 Z M 426.5 259.6875 L 426.5 199.25 L 456.71875 229.46875 Z" fill="#e1e1e1"/>
+        <path d="M 698.71875 392.46875 L 631.21875 392.46875 L 752.46875 271.21875 L 752.46875 338.71875 Z M 698.75 66.5 L 752.46875 120.21875 L 752.46875 187.71875 L 631.25 66.5 Z M 563.71875 392.46875 L 496.21875 392.46875 L 659.21875 229.46875 L 496.25 66.5 L 563.75 66.5 L 726.71875 229.46875 Z M 428.71875 392.46875 L 426.5 392.46875 L 426.5 327.1875 L 524.21875 229.46875 L 426.5 131.75 L 426.5 66.5 L 428.75 66.5 L 591.71875 229.46875 Z M 426.5 259.6875 L 426.5 199.25 L 456.71875 229.46875 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

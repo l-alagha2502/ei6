@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="89 179 434 434" width="434" height="434">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 89 179 L 523 179 L 523 613 L 89 613 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Renaissance_Shield" fill="none" stroke-opacity="1" fill-opacity="1" stroke="none" stroke-dasharray="none">
+    <title>Renaissance Shield</title>
+    <g id="Renaissance_Shield_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_8">
+        <path d="M 306 198 C 306 198 270 180 243 180 C 216 180 171 198 153 198 C 135 198 117 180 117 180 L 90 207 C 90 207 90 207 117 234 C 144 261 126 261 126 387 C 126 513 162 540 234 567 C 286.06154 586.5231 300.47858 601.3406 304.471 608.05006 L 306 612 L 307.529 608.05006 C 311.52142 601.3406 325.93846 586.5231 378 567 C 450 540 486 513 486 387 C 486 261 468 261 495 234 C 522 207 522 207 522 207 L 495 180 C 495 180 477 198 459 198 C 441 198 396 180 369 180 C 342 180 306 198 306 198 Z" fill="white"/>
+        <path d="M 306 198 C 306 198 270 180 243 180 C 216 180 171 198 153 198 C 135 198 117 180 117 180 L 90 207 C 90 207 90 207 117 234 C 144 261 126 261 126 387 C 126 513 162 540 234 567 C 286.06154 586.5231 300.47858 601.3406 304.471 608.05006 L 306 612 L 307.529 608.05006 C 311.52142 601.3406 325.93846 586.5231 378 567 C 450 540 486 513 486 387 C 486 261 468 261 495 234 C 522 207 522 207 522 207 L 495 180 C 495 180 477 198 459 198 C 441 198 396 180 369 180 C 342 180 306 198 306 198 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

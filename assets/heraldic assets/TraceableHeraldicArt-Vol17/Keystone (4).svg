@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="36 60.75 292.5 297" width="292.5" height="297">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 60.75 L 328.5 60.75 L 328.5 346.5 L 317.42045 355.5 L 36 357.75 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Keystone_(4)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Keystone (4)</title>
+    <g id="Keystone_(4)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_111">
+        <path d="M 40.5 64.546875 L 324 64.546875 L 229.5 353.95312 L 135 353.95312 Z" fill="#f3f3f3"/>
+        <path d="M 40.5 64.546875 L 324 64.546875 L 229.5 353.95312 L 135 353.95312 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

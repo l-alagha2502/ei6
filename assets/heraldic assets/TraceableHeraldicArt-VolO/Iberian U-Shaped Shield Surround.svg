@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="123.78637 178 364.28857 437.9375" width="364.28857" height="437.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 123.78637 178 L 488.07494 178 L 488.07494 615.9375 L 123.78637 615.9375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Iberian_U-Shaped_Shield" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Iberian U-Shaped Shield</title>
+    <g id="Iberian_U-Shaped_Shield_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_12">
+        <path d="M 124.80565 431.89123 C 124.80562 431.9275 124.80559 431.96375 124.80558 432 C 124.78703 478.3782 142.47053 524.7621 177.85608 560.1475 C 248.58974 630.8815 363.27157 630.8815 434.00523 560.1475 C 469.3908 524.7621 487.0743 478.37817 487.05573 432 L 487.05565 431.89123 L 487.05565 179 L 124.80565 179 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

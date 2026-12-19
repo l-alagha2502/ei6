@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Formy_Throughout" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross Formy Throughout</title>
+    <g id="Esc____Badge_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_22">
+        <line x1="40.416667" y1="67.5" x2="33.666667" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_21">
+        <line x1="220.41667" y1="67.5" x2="220.41667" y2="58.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_20">
+        <line x1="400.41667" y1="67.5" x2="407.16667" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_19">
+        <line x1="89.35417" y1="378.5625" x2="96.10417" y2="371.8125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_18">
+        <line x1="351.486" y1="378.5625" x2="344.736" y2="371.8125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_17">
+        <line x1="220.41667" y1="508.5" x2="220.41667" y2="499.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_16">
+        <line x1="42.666667" y1="247.5" x2="33.666667" y2="247.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_15">
+        <line x1="407.16667" y1="247.5" x2="398.16667" y2="247.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Cross_Formy_Throughout_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_12">
+        <text transform="translate(36 546.5)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">A cross with flared arms.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Source: Beyeren Armorial. (Folio 32r.)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_47">
+        <path d="M 39.402246 128.10996 C 39.410497 149.59429 39.416687 177.15619 39.416687 211.5 C 39.416687 246.21543 49.07603 282.76736 65.55688 318.5407 C 107.52544 278.6205 184.91407 266.48048 202.97732 264.13215 L 202.97732 264.13215 C 200.29396 284.82383 184.80977 383.2655 129.61967 417.39508 C 156.71306 449.3676 187.92694 478.0172 220.39004 500.6979 C 252.82726 478.0199 284.0588 449.31726 311.18765 417.29295 C 256.13143 383.0696 240.6754 284.80323 237.9947 264.13215 C 256.0453 266.47883 333.3381 278.60348 375.3268 318.45675 C 391.89116 282.63796 401.611 246.09142 401.611 211.5 C 401.611 177.12824 401.604 149.50342 401.59464 127.96566 C 388.2402 205.93895 261.7622 225.9813 237.9947 229.0712 C 241.00252 205.87763 260.0939 84.99536 333.16106 66.5 L 107.81097 66.5 C 180.87814 84.99536 199.96951 205.87764 202.97732 229.0712 C 179.2245 225.9832 52.887914 205.96368 39.402246 128.10997 Z" fill="#f3f3f3"/>
+        <path d="M 39.402246 128.10996 C 39.410497 149.59429 39.416687 177.15619 39.416687 211.5 C 39.416687 246.21543 49.07603 282.76736 65.55688 318.5407 C 107.52544 278.6205 184.91407 266.48048 202.97732 264.13215 L 202.97732 264.13215 C 200.29396 284.82383 184.80977 383.2655 129.61967 417.39508 C 156.71306 449.3676 187.92694 478.0172 220.39004 500.6979 C 252.82726 478.0199 284.0588 449.31726 311.18765 417.29295 C 256.13143 383.0696 240.6754 284.80323 237.9947 264.13215 C 256.0453 266.47883 333.3381 278.60348 375.3268 318.45675 C 391.89116 282.63796 401.611 246.09142 401.611 211.5 C 401.611 177.12824 401.604 149.50342 401.59464 127.96566 C 388.2402 205.93895 261.7622 225.9813 237.9947 229.0712 C 241.00252 205.87763 260.0939 84.99536 333.16106 66.5 L 107.81097 66.5 C 180.87814 84.99536 199.96951 205.87764 202.97732 229.0712 C 179.2245 225.9832 52.887914 205.96368 39.402246 128.10997 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="40.148438 63 284.20312 351" width="284.20312" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.148438 63 L 324.35156 63 L 324.35156 414 L 40.148438 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Crosslet_Fitchy_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross Crosslet Fitchy (2)</title>
+    <g id="Cross_Crosslet_Fitchy_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_10">
+        <rect x="296.53704" y="407.3976" width="76.752" height="92.1024" id="path"/>
+        <clipPath id="clip_path">
+          <use xl:href="#path"/>
+        </clipPath>
+        <g clip-path="url(#clip_path)">
+          <image xl:href="image92.pdf" width="277" height="347" transform="translate(298.90304 408.3388) scale(.26)"/>
+        </g>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 117 221.625 L 164.25 221.625 L 164.25 263.25 L 182.25 410.625 L 200.25 263.25 L 200.25 221.625 L 247.5 221.625 L 247.5 253.125 L 283.5 253.125 L 283.5 221.625 L 319.5 221.625 L 319.5 185.625 L 283.5 185.625 L 283.5 154.125 L 247.5 154.125 L 247.5 185.625 L 200.25 185.625 L 200.25 138.375 L 231.75 138.375 L 231.75 102.375 L 200.25 102.375 L 200.25 66.375 L 164.25 66.375 L 164.25 102.375 L 132.75 102.375 L 132.75 138.375 L 164.25 138.375 L 164.25 185.625 L 117 185.625 L 117 154.125 L 81 154.125 L 81 185.625 L 45 185.625 L 45 221.625 L 81 221.625 L 81 253.125 L 117 253.125 Z" fill="#f3f3f3"/>
+        <path d="M 117 221.625 L 164.25 221.625 L 164.25 263.25 L 182.25 410.625 L 200.25 263.25 L 200.25 221.625 L 247.5 221.625 L 247.5 253.125 L 283.5 253.125 L 283.5 221.625 L 319.5 221.625 L 319.5 185.625 L 283.5 185.625 L 283.5 154.125 L 247.5 154.125 L 247.5 185.625 L 200.25 185.625 L 200.25 138.375 L 231.75 138.375 L 231.75 102.375 L 200.25 102.375 L 200.25 66.375 L 164.25 66.375 L 164.25 102.375 L 132.75 102.375 L 132.75 138.375 L 164.25 138.375 L 164.25 185.625 L 117 185.625 L 117 154.125 L 81 154.125 L 81 185.625 L 45 185.625 L 45 221.625 L 81 221.625 L 81 253.125 L 117 253.125 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

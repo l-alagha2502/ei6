@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="179 188 254 434" width="254" height="434">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 179 188 L 433 188 L 433 622 L 179 622 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Roman_Scutum" stroke="none" stroke-dasharray="none" fill="none" stroke-opacity="1" fill-opacity="1">
+    <title>Roman Scutum</title>
+    <g id="Roman_Scutum_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_30">
+        <path d="M 306 189 C 387 189 405 198 418.5 211.5 C 432 225 432 243 432 405 L 432 405 C 432 567 432 585 418.5 598.5 C 405 612 387 621 306 621 C 225 621 207 612 193.5 598.5 C 180 585 180 567 180 405 C 180 243 180 225 193.5 211.5 C 207 198 225 189 306 189 Z" fill="white"/>
+        <path d="M 306 189 C 387 189 405 198 418.5 211.5 C 432 225 432 243 432 405 L 432 405 C 432 567 432 585 418.5 598.5 C 405 612 387 621 306 621 C 225 621 207 612 193.5 598.5 C 180 585 180 567 180 405 C 180 243 180 225 193.5 211.5 C 207 198 225 189 306 189 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_33">
+        <path d="M 280.8 355.5 C 287.1 351 297 351 306 351 C 315 351 324.9 351 331.2 355.5 C 337.5 360 342 377.676 342 405 C 342 432.324 337.5 450 331.2 454.5 C 324.9 459 315 459 306 459 C 297 459 287.1 459 280.8 454.5 C 274.5 450 270 432.324 270 405 C 270 377.676 274.5 360 280.8 355.5 Z" fill="#f3f3f3" fill-opacity=".5"/>
+        <path d="M 280.8 355.5 C 287.1 351 297 351 306 351 C 315 351 324.9 351 331.2 355.5 C 337.5 360 342 377.676 342 405 C 342 432.324 337.5 450 331.2 454.5 C 324.9 459 315 459 306 459 C 297 459 287.1 459 280.8 454.5 C 274.5 450 270 432.324 270 405 C 270 377.676 274.5 360 280.8 355.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_34">
+        <circle cx="306" cy="405" r="27.0000431433512" fill="#f3f3f3" fill-opacity=".5"/>
+        <circle cx="306" cy="405" r="27.0000431433512" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>

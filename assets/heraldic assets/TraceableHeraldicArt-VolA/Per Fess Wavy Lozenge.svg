@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="39.22039 66.33334 362.53125 434.53125" width="362.53125" height="434.53125">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 220.48601 66.33334 L 401.75164 283.59896 L 220.48601 500.8646 L 39.22039 283.59896 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Fess_Wavy" stroke-opacity="1" fill="none" fill-opacity="1" stroke="none" stroke-dasharray="none">
+    <title>Per Fess Wavy</title>
+    <g id="L_C_Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_5">
+        <title>Diamond</title>
+        <path d="M 220.48601 67.59896 L 400.486 283.59896 L 220.48601 499.59896 L 40.486014 283.59896 Z" fill="#f3f3f3"/>
+        <path d="M 220.48601 67.59896 L 400.486 283.59896 L 220.48601 499.59896 L 40.486014 283.59896 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Fess_Wavy_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 543)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division. May use any two tinctures.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Artist: Ursula Messerschmitt. Adapted by Mathghamhain Ua Ruadháin.</tspan>
+        </text>
+      </g>
+      <g id="Graphic_48">
+        <path d="M 385.3242 265.40478 C 377.81275 267.914 371.8311 273.97753 371.8311 283.46506 C 371.8311 308.8888 328.9074 309.8418 328.63704 283.46506 C 328.36676 257.09022 285.44304 257.07307 285.44304 283.46506 C 285.44304 309.8574 242.24904 309.61925 242.24904 283.46506 C 242.24904 257.31272 199.05425 257.09028 199.05498 283.46506 C 199.05564 309.84017 156.50778 309.8643 155.86098 283.46506 C 155.21425 257.06775 112.66824 257.08825 112.66824 283.46506 C 112.66824 309.84215 69.47425 309.2136 69.47425 283.46506 C 69.47425 273.79127 63.376345 267.70888 55.762895 265.2667 L 40.486014 283.59896 L 220.48601 499.59896 L 400.486 283.59896 Z" fill="#e1e1e1"/>
+        <path d="M 385.3242 265.40478 C 377.81275 267.914 371.8311 273.97753 371.8311 283.46506 C 371.8311 308.8888 328.9074 309.8418 328.63704 283.46506 C 328.36676 257.09022 285.44304 257.07307 285.44304 283.46506 C 285.44304 309.8574 242.24904 309.61925 242.24904 283.46506 C 242.24904 257.31272 199.05425 257.09028 199.05498 283.46506 C 199.05564 309.84017 156.50778 309.8643 155.86098 283.46506 C 155.21425 257.06775 112.66824 257.08825 112.66824 283.46506 C 112.66824 309.84215 69.47425 309.2136 69.47425 283.46506 C 69.47425 273.79127 63.376345 267.70888 55.762895 265.2667 L 40.486014 283.59896 L 220.48601 499.59896 L 400.486 283.59896 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Loz___Circle_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Group_41">
+        <g id="Line_25">
+          <line x1="123.31161" y1="167.05098" x2="130.56503" y2="175.65047" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_34">
+          <line x1="317.6884" y1="167.05098" x2="310.43497" y2="175.65047" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_37">
+          <line x1="317.6884" y1="399.949" x2="310.43497" y2="391.34953" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_40">
+          <line x1="123.31161" y1="399.949" x2="130.56503" y2="391.34953" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+      </g>
+      <g id="Graphic_39">
+        <title>Diamond</title>
+        <path d="M 220.5 499.5 L 400.5 283.5 L 220.5 67.5 L 40.5 283.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

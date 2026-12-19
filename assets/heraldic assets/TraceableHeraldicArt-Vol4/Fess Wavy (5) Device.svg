@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Fess_Wavy_(5)" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Fess Wavy (5)</title>
+    <g id="Fess_Wavy_(5)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_130">
+        <path d="M 42.882124 248.51848 C 47.02366 271.48425 54.75354 294.8303 65.31519 317.85946 C 90.69045 303.8588 66.32999 245.875 108 245.875 C 155.50951 245.875 117.375 320.875 164.25 320.875 C 211.125 320.875 173.10845 245.875 220.5 245.875 C 268.0095 245.875 229.875 320.875 276.75 320.875 C 323.625 320.875 285.60845 245.875 333 245.875 C 374.7165 245.875 350.40144 303.7 375.5854 317.80166 C 386.1939 294.76326 393.9661 271.42938 398.1374 248.51348 C 395.56835 249.2358 392.62672 249.625 389.25 249.625 C 342.375 249.625 379.4631 174.625 333 174.625 C 286.65487 174.625 323.625 249.625 276.75 249.625 C 229.875 249.625 266.9631 174.625 220.5 174.625 C 174.15487 174.625 211.125 249.625 164.25 249.625 C 117.375 249.625 154.46309 174.625 108 174.625 C 61.65487 174.625 98.625 249.625 51.75 249.625 C 48.381076 249.625 45.44585 249.2376 42.88214 248.51848 Z" fill="#f3f3f3"/>
+        <path d="M 42.882124 248.51848 C 47.02366 271.48425 54.75354 294.8303 65.31519 317.85946 C 90.69045 303.8588 66.32999 245.875 108 245.875 C 155.50951 245.875 117.375 320.875 164.25 320.875 C 211.125 320.875 173.10845 245.875 220.5 245.875 C 268.0095 245.875 229.875 320.875 276.75 320.875 C 323.625 320.875 285.60845 245.875 333 245.875 C 374.7165 245.875 350.40144 303.7 375.5854 317.80166 C 386.1939 294.76326 393.9661 271.42938 398.1374 248.51348 C 395.56835 249.2358 392.62672 249.625 389.25 249.625 C 342.375 249.625 379.4631 174.625 333 174.625 C 286.65487 174.625 323.625 249.625 276.75 249.625 C 229.875 249.625 266.9631 174.625 220.5 174.625 C 174.15487 174.625 211.125 249.625 164.25 249.625 C 117.375 249.625 154.46309 174.625 108 174.625 C 61.65487 174.625 98.625 249.625 51.75 249.625 C 48.381076 249.625 45.44585 249.2376 42.88214 248.51848 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_22">
+        <line x1="40.416667" y1="67.5" x2="33.666667" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_21">
+        <line x1="220.41667" y1="67.5" x2="220.41667" y2="58.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_20">
+        <line x1="400.41667" y1="67.5" x2="407.16667" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_19">
+        <line x1="89.35417" y1="378.5625" x2="96.10417" y2="371.8125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_18">
+        <line x1="351.486" y1="378.5625" x2="344.736" y2="371.8125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_17">
+        <line x1="220.41667" y1="508.5" x2="220.41667" y2="499.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_16">
+        <line x1="42.666667" y1="247.5" x2="33.666667" y2="247.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_15">
+        <line x1="407.16667" y1="247.5" x2="398.16667" y2="247.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="36 90 351 90" width="351" height="90">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 90 L 387 90 L 387 180 L 36 180 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Windmill_Sail" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Windmill Sail</title>
+    <g id="Windmill_Sail_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_385">
+        <g id="Graphic_395">
+          <path d="M 173.25 112.5 L 173.25 157.5 L 249.75 157.5 L 249.75 112.5 Z M 195.75 126 L 227.25 126 L 227.25 139.5 L 195.75 139.5 Z" fill="#f3f3f3"/>
+          <path d="M 173.25 112.5 L 173.25 157.5 L 249.75 157.5 L 249.75 112.5 Z M 195.75 126 L 227.25 126 L 227.25 139.5 L 195.75 139.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_394">
+          <rect x="173.25" y="155.25" width="76.5" height="2.25" fill="#ccc"/>
+          <rect x="173.25" y="155.25" width="76.5" height="2.25" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_393">
+          <rect x="38.25" y="121.5" width="135" height="27" fill="#f3f3f3"/>
+          <rect x="38.25" y="121.5" width="135" height="27" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_392">
+          <rect x="38.25" y="146.25" width="135" height="2.25" fill="#ccc"/>
+          <rect x="38.25" y="146.25" width="135" height="2.25" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_391">
+          <path d="M 56.25 103.5 L 56.25 130.5 L 67.5 130.5 L 67.5 103.5 L 100.125 103.5 L 100.125 130.5 L 111.375 130.5 L 111.375 103.5 L 144 103.5 L 144 130.5 L 155.25 130.5 L 155.25 103.5 L 155.25 92.25 L 144 92.25 L 111.375 92.25 L 100.125 92.25 L 67.5 92.25 L 56.25 92.25 Z" fill="#f3f3f3"/>
+          <path d="M 56.25 103.5 L 56.25 130.5 L 67.5 130.5 L 67.5 103.5 L 100.125 103.5 L 100.125 130.5 L 111.375 130.5 L 111.375 103.5 L 144 103.5 L 144 130.5 L 155.25 130.5 L 155.25 103.5 L 155.25 92.25 L 144 92.25 L 111.375 92.25 L 100.125 92.25 L 67.5 92.25 L 56.25 92.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_390">
+          <path d="M 67.5 177.75 L 100.125 177.75 L 111.375 177.75 L 144 177.75 L 155.25 177.75 L 155.25 166.5 L 155.25 148.5 L 144 148.5 L 144 166.5 L 111.375 166.5 L 111.375 148.5 L 100.125 148.5 L 100.125 166.5 L 67.5 166.5 L 67.5 148.5 L 56.25 148.5 L 56.25 166.5 L 56.25 177.75 Z" fill="#f3f3f3"/>
+          <path d="M 67.5 177.75 L 100.125 177.75 L 111.375 177.75 L 144 177.75 L 155.25 177.75 L 155.25 166.5 L 155.25 148.5 L 144 148.5 L 144 166.5 L 111.375 166.5 L 111.375 148.5 L 100.125 148.5 L 100.125 166.5 L 67.5 166.5 L 67.5 148.5 L 56.25 148.5 L 56.25 166.5 L 56.25 177.75 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_389">
+          <rect x="249.75" y="121.5" width="135" height="27" fill="#f3f3f3"/>
+          <rect x="249.75" y="121.5" width="135" height="27" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_388">
+          <rect x="249.75" y="146.25" width="135" height="2.25" fill="#ccc"/>
+          <rect x="249.75" y="146.25" width="135" height="2.25" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_387">
+          <path d="M 267.75 103.5 L 267.75 130.5 L 279 130.5 L 279 103.5 L 311.625 103.5 L 311.625 130.5 L 322.875 130.5 L 322.875 103.5 L 355.5 103.5 L 355.5 130.5 L 366.75 130.5 L 366.75 103.5 L 366.75 92.25 L 355.5 92.25 L 322.875 92.25 L 311.625 92.25 L 279 92.25 L 267.75 92.25 Z" fill="#f3f3f3"/>
+          <path d="M 267.75 103.5 L 267.75 130.5 L 279 130.5 L 279 103.5 L 311.625 103.5 L 311.625 130.5 L 322.875 130.5 L 322.875 103.5 L 355.5 103.5 L 355.5 130.5 L 366.75 130.5 L 366.75 103.5 L 366.75 92.25 L 355.5 92.25 L 322.875 92.25 L 311.625 92.25 L 279 92.25 L 267.75 92.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_386">
+          <path d="M 279 177.75 L 311.625 177.75 L 322.875 177.75 L 355.5 177.75 L 366.75 177.75 L 366.75 166.5 L 366.75 148.5 L 355.5 148.5 L 355.5 166.5 L 322.875 166.5 L 322.875 148.5 L 311.625 148.5 L 311.625 166.5 L 279 166.5 L 279 148.5 L 267.75 148.5 L 267.75 166.5 L 267.75 177.75 Z" fill="#f3f3f3"/>
+          <path d="M 279 177.75 L 311.625 177.75 L 322.875 177.75 L 355.5 177.75 L 366.75 177.75 L 366.75 166.5 L 366.75 148.5 L 355.5 148.5 L 355.5 166.5 L 322.875 166.5 L 322.875 148.5 L 311.625 148.5 L 311.625 166.5 L 279 166.5 L 279 148.5 L 267.75 148.5 L 267.75 166.5 L 267.75 177.75 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

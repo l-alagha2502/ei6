@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="40.5 63 144 351" width="144" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 63 L 184.5 63 L 184.5 414 L 40.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Boar_s_Tusk_(2)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Boar&apos;s Tusk (2)</title>
+    <g id="Boar_s_Tusk_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_766">
+        <path d="M 63.39068 393.8062 C 67.23449 404.4583 88.61985 410.26265 110.76492 405.65358 C 132.91 401.0445 144.1887 392.14477 141.98902 379.82714 C 139.81314 367.02073 120.20218 311.85296 125.92339 250.647 C 131.6446 189.44106 187.4681 76.62113 173.77463 70.07058 C 160.08116 63.52004 59.94137 158.51302 51.4384 248.94935 C 42.93544 339.3857 59.79229 383.0969 63.39068 393.8062 Z" fill="#f3f3f3"/>
+        <path d="M 63.39068 393.8062 C 67.23449 404.4583 88.61985 410.26265 110.76492 405.65358 C 132.91 401.0445 144.1887 392.14477 141.98902 379.82714 C 139.81314 367.02073 120.20218 311.85296 125.92339 250.647 C 131.6446 189.44106 187.4681 76.62113 173.77463 70.07058 C 160.08116 63.52004 59.94137 158.51302 51.4384 248.94935 C 42.93544 339.3857 59.79229 383.0969 63.39068 393.8062 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

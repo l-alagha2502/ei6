@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="115.83786 205.84045 380.45883 380.28455" width="380.45883" height="380.28455">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 115.83786 205.84045 L 496.2967 205.84045 L 496.2967 586.125 L 115.83786 586.125 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Circular_Field" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Circular Field</title>
+    <g id="Circular_Field_Ticks" clip-path="url(#artboard_clip_path)">
+      <title>Ticks</title>
+      <g id="Line_13">
+        <line x1="434.29444" y1="267.75556" x2="441.75694" y2="260.29306" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_12">
+        <line x1="306.05" y1="216.9" x2="306.05" y2="206.95" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="177.80556" y1="267.75556" x2="170.34306" y2="260.29306" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="441.75694" y1="531.70694" x2="434.29444" y2="524.24444" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="170.34306" y1="531.70694" x2="177.80556" y2="524.24444" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="306.05" y1="585.05" x2="306.05" y2="575.1" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="485.15" y1="396" x2="495.1" y2="396" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="117" y1="396" x2="126.95" y2="396" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Circular_Field_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_5">
+        <circle cx="306.06727" cy="395.98273" r="180.188569173196" fill="white"/>
+        <circle cx="306.06727" cy="395.98273" r="180.188569173196" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

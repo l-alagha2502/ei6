@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="315 67.5 43 432" width="43" height="432">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 315 67.5 L 358 67.5 L 358 499.5 L 315 499.5 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-03-20 06:28:53 +0000</dc:date>
+  </metadata>
+  <g id="Dovetailed_Line" stroke-dasharray="none" stroke="none" fill-opacity="1" stroke-opacity="1" fill="none">
+    <title>Dovetailed Line</title>
+    <g id="Dovetailed_Line: Layer 2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_324">
+        <g id="Graphic_326"/>
+        <g id="Line_325">
+          <path d="M 318.763 142.875 C 318.763 142.875 318.763 116.29688 318.763 116.29688 C 318.763 116.29688 354.2005 133.90625 354.2005 133.90625 C 354.2005 133.90625 354.2005 80.859375 354.2005 80.859375 C 354.2005 80.859375 318.763 98.57813 318.763 98.57813 C 318.763 98.57813 318.763 72 318.763 72" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_321">
+        <g id="Graphic_323"/>
+        <g id="Line_322">
+          <path d="M 318.763 213.75 C 318.763 213.75 318.763 187.17187 318.763 187.17187 C 318.763 187.17187 354.2005 204.78125 354.2005 204.78125 C 354.2005 204.78125 354.2005 151.73437 354.2005 151.73437 C 354.2005 151.73437 318.763 169.45312 318.763 169.45312 C 318.763 169.45312 318.763 142.875 318.763 142.875" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_318">
+        <g id="Graphic_320"/>
+        <g id="Line_319">
+          <path d="M 318.763 284.625 C 318.763 284.625 318.763 258.04687 318.763 258.04687 C 318.763 258.04687 354.2005 275.65625 354.2005 275.65625 C 354.2005 275.65625 354.2005 222.60937 354.2005 222.60937 C 354.2005 222.60937 318.763 240.32812 318.763 240.32812 C 318.763 240.32812 318.763 213.75 318.763 213.75" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_315">
+        <g id="Graphic_317"/>
+        <g id="Line_316">
+          <path d="M 318.763 355.5 C 318.763 355.5 318.763 328.92187 318.763 328.92187 C 318.763 328.92187 354.2005 346.53125 354.2005 346.53125 C 354.2005 346.53125 354.2005 293.48437 354.2005 293.48437 C 354.2005 293.48437 318.763 311.20312 318.763 311.20312 C 318.763 311.20312 318.763 284.625 318.763 284.625" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_312">
+        <g id="Graphic_314"/>
+        <g id="Line_313">
+          <path d="M 318.763 426.375 C 318.763 426.375 318.763 399.79687 318.763 399.79687 C 318.763 399.79687 354.2005 417.40625 354.2005 417.40625 C 354.2005 417.40625 354.2005 364.35937 354.2005 364.35937 C 354.2005 364.35937 318.763 382.07812 318.763 382.07812 C 318.763 382.07812 318.763 355.5 318.763 355.5" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_309">
+        <g id="Graphic_311"/>
+        <g id="Line_310">
+          <path d="M 318.763 497.25 C 318.763 497.25 318.763 470.6719 318.763 470.6719 C 318.763 470.6719 354.2005 488.28125 354.2005 488.28125 C 354.2005 488.28125 354.2005 435.2344 354.2005 435.2344 C 354.2005 435.2344 318.763 452.9531 318.763 452.9531 C 318.763 452.9531 318.763 426.375 318.763 426.375" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

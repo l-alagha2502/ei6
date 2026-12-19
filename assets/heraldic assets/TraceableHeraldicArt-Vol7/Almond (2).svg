@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="40.5 63 144 351" width="144" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 63 L 184.5 63 L 184.5 414 L 40.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Almond_(2)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Almond (2)</title>
+    <g id="Almond_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_766">
+        <title>Bézier</title>
+        <path d="M 166.4579 231.78784 C 178.6963 269.0536 191.52835 356.04013 161.73191 388.12016 C 131.93563 420.20035 93.07835 420.20035 63.28207 388.12016 C 33.485636 356.04013 46.250354 266.63934 58.649606 231.411 C 71.048675 196.1826 112.50699 64.8197 112.50699 64.8197 C 112.50699 64.8197 154.21972 194.522 166.4579 231.78784 Z" fill="#f3f3f3"/>
+        <path d="M 166.4579 231.78784 C 178.6963 269.0536 191.52835 356.04013 161.73191 388.12016 C 131.93563 420.20035 93.07835 420.20035 63.28207 388.12016 C 33.485636 356.04013 46.250354 266.63934 58.649606 231.411 C 71.048675 196.1826 112.50699 64.8197 112.50699 64.8197 C 112.50699 64.8197 154.21972 194.522 166.4579 231.78784 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

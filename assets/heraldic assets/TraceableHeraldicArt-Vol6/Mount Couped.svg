@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="63 72 238.5 274.5" width="238.5" height="274.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 72 L 301.5 72 L 301.5 336.10227 L 292.4659 344.42045 L 63 346.5 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-04-11 19:20:03 +0000</dc:date>
+  </metadata>
+  <g id="Mount_Couped" fill-opacity="1" fill="none" stroke-dasharray="none" stroke="none" stroke-opacity="1">
+    <title>Mount Couped</title>
+    <g id="Mount_Couped: Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_111">
+        <path d="M 182.25 77.625 C 249.75 77.625 249.75 151.875 263.25 199.125 C 276.75 246.375 297 273.375 297 290.25 C 297 307.125 290.25 340.875 182.25 340.875 C 74.25 340.875 67.5 307.125 67.5 290.25 C 67.5 273.375 87.75 246.375 101.25 199.125 C 114.75 151.875 114.75 77.625 182.25 77.625 Z" fill="#f3f3f3"/>
+        <path d="M 182.25 77.625 C 249.75 77.625 249.75 151.875 263.25 199.125 C 276.75 246.375 297 273.375 297 290.25 C 297 307.125 290.25 340.875 182.25 340.875 C 74.25 340.875 67.5 307.125 67.5 290.25 C 67.5 273.375 87.75 246.375 101.25 199.125 C 114.75 151.875 114.75 77.625 182.25 77.625 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

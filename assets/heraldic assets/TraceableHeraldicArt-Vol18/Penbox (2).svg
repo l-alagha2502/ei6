@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="49.5 67.5 324 135" width="324" height="135">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 49.5 67.5 L 373.5 67.5 L 373.5 202.5 L 49.5 202.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Penbox_(2)" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Penbox (2)</title>
+    <g id="Penbox_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_400">
+        <g id="Graphic_406">
+          <path d="M 369 148.35729 L 218.69427 148.35729 L 198.9172 176.04519 L 369 176.04519 Z" fill="#f3f3f3"/>
+          <path d="M 369 148.35729 L 218.69427 148.35729 L 198.9172 176.04519 L 369 176.04519 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_405">
+          <path d="M 369 120.66939 L 218.69427 120.66939 L 198.9172 92.9815 L 369 92.9815 Z" fill="#f3f3f3"/>
+          <path d="M 369 120.66939 L 218.69427 120.66939 L 198.9172 92.9815 L 369 92.9815 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_404">
+          <path d="M 164.7516 196.81111 C 180.0432 196.81111 192.4395 184.41482 192.4395 169.12321 L 192.4395 99.90347 C 192.4395 84.61187 180.0432 72.21557 164.7516 72.21557 Z M 164.7516 72.21557 Z" fill="#f3f3f3"/>
+          <path d="M 164.7516 196.81111 C 180.0432 196.81111 192.4395 184.41482 192.4395 169.12321 L 192.4395 99.90347 C 192.4395 84.61187 180.0432 72.21557 164.7516 72.21557 Z M 164.7516 72.21557 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_403">
+          <circle cx="140.03025" cy="164.17895" r="16.8105364156852" fill="#f3f3f3"/>
+          <circle cx="140.03025" cy="164.17895" r="16.8105364156852" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_402">
+          <circle cx="140.03025" cy="104.84774" r="16.8105364156852" fill="#f3f3f3"/>
+          <circle cx="140.03025" cy="104.84774" r="16.8105364156852" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_401">
+          <path d="M 115.30892 73.204425 C 99.69676 73.450725 84.15953 79.53035 72.24664 91.4433 C 60.09809 103.59179 54.01587 119.5094 54 135.43193 L 54 135.55692 C 54.01587 151.47945 60.09809 167.39706 72.24664 179.54555 C 84.15953 191.4585 99.69676 197.53813 115.30892 197.78443 Z" fill="#f3f3f3"/>
+          <path d="M 115.30892 73.204425 C 99.69676 73.450725 84.15953 79.53035 72.24664 91.4433 C 60.09809 103.59179 54.01587 119.5094 54 135.43193 L 54 135.55692 C 54.01587 151.47945 60.09809 167.39706 72.24664 179.54555 C 84.15953 191.4585 99.69676 197.53813 115.30892 197.78443 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

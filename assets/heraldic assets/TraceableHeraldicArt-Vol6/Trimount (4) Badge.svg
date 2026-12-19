@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="425.5156 62.140625 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5156 62.140625 L 753.4531 62.140625 L 753.4531 390.07813 L 425.5156 390.07813 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Trimount_(4)" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Trimount (4)</title>
+    <g id="Trimount_(4)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_46">
+        <path d="M 697.3653 389.09375 L 697.3653 356.5638 C 698.1609 337.2593 683.60715 320.75474 664.3548 319.12854 C 645.1025 317.50233 627.98645 331.3318 625.5326 350.49625 L 625.5326 325.97507 C 626.06755 312.7486 619.3162 300.29132 607.9426 293.51882 C 596.56894 286.7463 582.3998 286.7463 571.0262 293.51882 C 559.65256 300.29132 552.9012 312.7486 553.4361 325.97507 L 553.4361 350.49625 C 550.9823 331.3318 533.8663 317.50233 514.61394 319.12854 C 495.3616 320.75474 480.80783 337.2593 481.6034 356.5638 L 481.6034 389.09375 Z" fill="#f3f3f3"/>
+        <path d="M 697.3653 389.09375 L 697.3653 356.5638 C 698.1609 337.2593 683.60715 320.75474 664.3548 319.12854 C 645.1025 317.50233 627.98645 331.3318 625.5326 350.49625 L 625.5326 325.97507 C 626.06755 312.7486 619.3162 300.29132 607.9426 293.51882 C 596.56894 286.7463 582.3998 286.7463 571.0262 293.51882 C 559.65256 300.29132 552.9012 312.7486 553.4361 325.97507 L 553.4361 350.49625 C 550.9823 331.3318 533.8663 317.50233 514.61394 319.12854 C 495.3616 320.75474 480.80783 337.2593 481.6034 356.5638 L 481.6034 389.09375 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_13">
+        <line x1="427.5" y1="64.3863" x2="420.75" y2="57.6363" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_12">
+        <line x1="589.5" y1="64.125" x2="589.5" y2="55.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="751.5" y1="64.125" x2="758.25" y2="57.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="420.75" y1="394.875" x2="427.5" y2="388.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="758.25" y1="394.875" x2="751.5" y2="388.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="589.5" y1="397.125" x2="589.5" y2="388.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="427.5" y1="226.125" x2="418.5" y2="226.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="760.5" y1="226.125" x2="751.5" y2="226.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_5">
+        <rect x="426.5" y="63.125" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <rect x="426.5" y="63.125" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_3">
+        <rect x="426.5" y="63.125" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

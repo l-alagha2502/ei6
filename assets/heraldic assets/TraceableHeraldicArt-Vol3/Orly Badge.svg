@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-02-07 07:28:44 +0000</dc:date>
+  </metadata>
+  <g id="Orly" stroke="none" fill="none" stroke-opacity="1" stroke-dasharray="none" fill-opacity="1">
+    <title>Orly</title>
+    <g id="Fields_1: Master layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Orly: Layer 3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_22">
+        <path d="M 426.5 66.5 L 426.5 392.46875 L 752.46875 392.46875 L 752.46875 66.5 Z M 446.5596 86.55962 L 732.4091 86.55962 L 732.4091 372.40913 L 446.5596 372.40913 Z" fill="#e1e1e1"/>
+        <path d="M 426.5 66.5 L 426.5 392.46875 L 752.46875 392.46875 L 752.46875 66.5 Z M 446.5596 86.55962 L 732.4091 86.55962 L 732.4091 372.40913 L 446.5596 372.40913 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_23">
+        <path d="M 466.61923 106.61923 L 466.61923 352.3495 L 712.3495 352.3495 L 712.3495 106.61923 Z M 486.67885 126.67885 L 692.2899 126.67885 L 692.2899 332.2899 L 486.67885 332.2899 Z" fill="#e1e1e1"/>
+        <path d="M 466.61923 106.61923 L 466.61923 352.3495 L 712.3495 352.3495 L 712.3495 106.61923 Z M 486.67885 126.67885 L 692.2899 126.67885 L 692.2899 332.2899 L 486.67885 332.2899 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_24">
+        <path d="M 506.73846 146.73846 L 506.73846 312.2303 L 672.2303 312.2303 L 672.2303 146.73846 Z M 526.7981 166.79808 L 652.1707 166.79808 L 652.1707 292.17067 L 526.7981 292.17067 Z" fill="#e1e1e1"/>
+        <path d="M 506.73846 146.73846 L 506.73846 312.2303 L 672.2303 312.2303 L 672.2303 146.73846 Z M 526.7981 166.79808 L 652.1707 166.79808 L 652.1707 292.17067 L 526.7981 292.17067 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_25">
+        <path d="M 546.8577 186.8577 L 546.8577 272.11106 L 632.11106 272.11106 L 632.11106 186.8577 Z M 566.9173 206.9173 L 612.05144 206.9173 L 612.05144 252.05144 L 566.9173 252.05144 Z" fill="#e1e1e1"/>
+        <path d="M 546.8577 186.8577 L 546.8577 272.11106 L 632.11106 272.11106 L 632.11106 186.8577 Z M 566.9173 206.9173 L 612.05144 206.9173 L 612.05144 252.05144 L 566.9173 252.05144 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

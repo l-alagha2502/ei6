@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="94 62 185 307" width="185" height="307">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 94 62 L 279 62 L 279 369 L 94 369 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Ermine_Spot_(15)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Ermine Spot (15)</title>
+    <g id="Ermine_Spot_(15)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_18">
+        <g id="Graphic_23">
+          <circle cx="224.4157" cy="131.3559" r="16.5239415740629" fill="#f3f3f3"/>
+          <circle cx="224.4157" cy="131.3559" r="16.5239415740629" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_22">
+          <circle cx="148.0222" cy="131.3559" r="16.5239415740629" fill="#f3f3f3"/>
+          <circle cx="148.0222" cy="131.3559" r="16.5239415740629" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_21">
+          <circle cx="186.5" cy="83.58191" r="16.5239415740629" fill="#f3f3f3"/>
+          <circle cx="186.5" cy="83.58191" r="16.5239415740629" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_20">
+          <path d="M 186.4853 132.03157 C 201.71503 245.45644 271.53453 301.29543 271.53453 301.29543 L 203.39668 267.16692 L 186.39718 364 L 169.60332 266.99066 L 101.46547 301.08978 C 101.46547 301.08978 171.34505 246.27918 186.4853 132.03157 Z" fill="#f3f3f3"/>
+          <path d="M 186.4853 132.03157 C 201.71503 245.45644 271.53453 301.29543 271.53453 301.29543 L 203.39668 267.16692 L 186.39718 364 L 169.60332 266.99066 L 101.46547 301.08978 C 101.46547 301.08978 171.34505 246.27918 186.4853 132.03157 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_19">
+          <circle cx="186.442" cy="83.52392" r="16.5239415740628" fill="#f3f3f3"/>
+          <circle cx="186.442" cy="83.52392" r="16.5239415740628" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

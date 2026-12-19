@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="187.94865 188 236.1027 435.67075" width="236.1027" height="435.67075">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 187.94865 188 L 424.05135 188 L 424.05135 623.67075 L 187.94865 623.67075 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Kite_Outline_(1)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Kite Outline (1)</title>
+    <g id="Kite_Outline_(1)_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_5">
+        <path d="M 306.08734 189 C 243.08734 189 188.94865 221.5 188.94865 324 C 188.94865 426.5 244.11008 555.16667 306.08003 622.1979 C 368.09198 555.16667 423.05135 427 423.05135 324 C 423.05135 221 369.08734 189 306.08734 189 Z" fill="white"/>
+        <path d="M 306.08734 189 C 243.08734 189 188.94865 221.5 188.94865 324 C 188.94865 426.5 244.11008 555.16667 306.08003 622.1979 C 368.09198 555.16667 423.05135 427 423.05135 324 C 423.05135 221 369.08734 189 306.08734 189 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

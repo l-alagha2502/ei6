@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Chevron_Throughout_Ploy" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Chevron Throughout Ployé</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Chevron_Throughout_Ploy_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Line_12">
+        <line x1="420.75" y1="398.25" x2="427.5" y2="391.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_15">
+        <path d="M 752.34375 319.30672 L 751.9762 318.73834 C 745.97 313.98875 686.393 278.85818 647.96875 225.14917 C 609.7494 171.72651 591.74235 77.102335 589.8355 68.03165 L 589.4844 67.48869 L 589.1332 68.031645 C 587.2264 77.102325 569.2194 171.7265 531 225.14917 C 492.5758 278.85818 432.99873 313.98874 426.9926 318.73834 L 426.5 319.5 L 426.5 319.12613 L 426.375 392.46875 L 752.34375 392.46875 Z" fill="#e1e1e1"/>
+        <path d="M 752.34375 319.30672 L 751.9762 318.73834 C 745.97 313.98875 686.393 278.85818 647.96875 225.14917 C 609.7494 171.72651 591.74235 77.102335 589.8355 68.03165 L 589.4844 67.48869 L 589.1332 68.031645 C 587.2264 77.102325 569.2194 171.7265 531 225.14917 C 492.5758 278.85818 432.99873 313.98874 426.9926 318.73834 L 426.5 319.5 L 426.5 319.12613 L 426.375 392.46875 L 752.34375 392.46875 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

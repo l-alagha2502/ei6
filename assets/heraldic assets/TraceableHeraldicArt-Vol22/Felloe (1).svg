@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="36 81 351 108" width="351" height="108">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 81 L 387 81 L 387 189 L 36 189 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Felloe_(1)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Felloe (1)</title>
+    <g id="Felloe_(1)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_385">
+        <g id="Graphic_387">
+          <path d="M 349.7601 84.31206 C 263.06238 128.06812 159.93762 128.06812 73.239885 84.31206 L 45 98.432 L 45 141.16948 C 147.69456 200.52743 275.30544 200.52743 378 141.16948 L 378 141.16948 L 378 98.432 Z" fill="#f5f5f5"/>
+          <path d="M 349.7601 84.31206 C 263.06238 128.06812 159.93762 128.06812 73.239885 84.31206 L 45 98.432 L 45 141.16948 C 147.69456 200.52743 275.30544 200.52743 378 141.16948 L 378 141.16948 L 378 98.432 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_386">
+          <path d="M 45 98.63124 C 45 98.63124 113.55882 143.1223 211.5 143.1223 C 309.44118 143.1223 378 98.63124 378 98.63124" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="49.5 63 126 351" width="126" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 49.5 63 L 175.5 63 L 175.5 414 L 49.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Scythe_Blade_(3)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Scythe Blade (3)</title>
+    <g id="Scythe_Blade_(3)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_766">
+        <path d="M 61.043375 68.06435 L 61.043375 68.06435 C 61.043375 68.06435 119.52195 99.33419 129.78137 191.24268 C 140.04079 283.15118 88.50837 355.4152 88.50837 355.4152 L 110.40338 360.32626 L 96.72403 385.5658 L 71.118935 381.4262 L 56.12289 403.5612 C 56.12289 403.5612 91.98526 400.5491 118.72092 408.93565 C 133.62937 375.64094 190.87732 306.34004 159.74552 189.83235 C 128.61371 73.32466 61.043375 68.06435 61.043375 68.06435 Z" fill="#f3f3f3"/>
+        <path d="M 61.043375 68.06435 L 61.043375 68.06435 C 61.043375 68.06435 119.52195 99.33419 129.78137 191.24268 C 140.04079 283.15118 88.50837 355.4152 88.50837 355.4152 L 110.40338 360.32626 L 96.72403 385.5658 L 71.118935 381.4262 L 56.12289 403.5612 C 56.12289 403.5612 91.98526 400.5491 118.72092 408.93565 C 133.62937 375.64094 190.87732 306.34004 159.74552 189.83235 C 128.61371 73.32466 61.043375 68.06435 61.043375 68.06435 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

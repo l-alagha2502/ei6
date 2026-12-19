@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="58.5 72 175.5 333" width="175.5" height="333">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 58.5 72 L 234 72 L 234 353.76923 L 209.7 405 L 58.5 405 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Trowel_(2)" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Trowel (2)</title>
+    <g id="Trowel_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_174">
+        <g id="Graphic_173">
+          <title>path4044</title>
+          <path d="M 146.25 76.5 C 87.62145 119.69999 62.935745 169.0714 62.93574 240.0428 L 136.99286 240.0428 L 136.99286 292.49993 L 161.67857 292.49993 L 161.67857 307.9285 L 180.19284 307.9285 L 180.19284 273.98566 L 155.50714 273.98566 L 155.50714 240.0428 L 229.56426 240.0428 C 229.56426 169.0714 204.87856 119.69999 146.25 76.5 Z" fill="#f5f5f5"/>
+          <path d="M 146.25 76.5 C 87.62145 119.69999 62.935745 169.0714 62.93574 240.0428 L 136.99286 240.0428 L 136.99286 292.49993 L 161.67857 292.49993 L 161.67857 307.9285 L 180.19284 307.9285 L 180.19284 273.98566 L 155.50714 273.98566 L 155.50714 240.0428 L 229.56426 240.0428 C 229.56426 169.0714 204.87856 119.69999 146.25 76.5 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_172">
+          <title>path4052</title>
+          <rect x="152.42143" y="307.9286" width="40.114285" height="92.57142" fill="#e1e1e1"/>
+          <rect x="152.42143" y="307.9286" width="40.114285" height="92.57142" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_171">
+          <title>path4046</title>
+          <path d="M 217.2214 240.0429 C 217.2214 172.1572 195.62141 135.12865 140.07857 91.92866" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".75"/>
+        </g>
+        <g id="Graphic_170">
+          <title>path4054</title>
+          <line x1="182.04426" y1="307.9286" x2="182.04426" y2="400.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".75"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

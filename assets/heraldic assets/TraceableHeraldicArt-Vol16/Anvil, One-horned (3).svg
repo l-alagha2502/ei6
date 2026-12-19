@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="67.5 94.5 283.5 173.42695" width="283.5" height="173.42695">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 67.5 94.5 L 351 94.5 L 351 267.92695 L 67.5 267.92695 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Anvil,_One-horned_(3)" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Anvil, One-horned (3)</title>
+    <g id="Anvil,_One-horned_(3)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_25">
+        <path d="M 74.25 97.75893 L 344.25 97.75893 L 344.25 264.66802 L 243.61364 191.03166 L 142.97727 264.66802 L 142.97727 176.30439 C 86.52273 154.21348 74.25 97.75893 74.25 97.75893 Z" fill="#f3f3f3"/>
+        <path d="M 74.25 97.75893 L 344.25 97.75893 L 344.25 264.66802 L 243.61364 191.03166 L 142.97727 264.66802 L 142.97727 176.30439 C 86.52273 154.21348 74.25 97.75893 74.25 97.75893 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

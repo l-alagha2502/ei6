@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="58.5 67.5 108 342" width="108" height="342">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 58.5 67.5 L 166.5 67.5 L 166.5 409.5 L 58.5 409.5 Z"/>
+    </clipPath>
+    <clipPath id="outer_stroke_clip_path">
+      <path d="M 58.5 67.5 L 166.5 67.5 L 166.5 409.5 L 58.5 409.5 Z M 82.935 112.5 L 82.935 119.25 L 141.435 119.25 L 141.435 112.5 Z"/>
+    </clipPath>
+    <clipPath id="outer_stroke_clip_path_2">
+      <path d="M 58.5 67.5 L 166.5 67.5 L 166.5 409.5 L 58.5 409.5 Z M 82.935 172.125 L 82.935 178.875 L 141.435 178.875 L 141.435 172.125 Z"/>
+    </clipPath>
+    <clipPath id="outer_stroke_clip_path_3">
+      <path d="M 58.5 67.5 L 166.5 67.5 L 166.5 409.5 L 58.5 409.5 Z M 82.935 231.75 L 82.935 238.5 L 141.435 238.5 L 141.435 231.75 Z"/>
+    </clipPath>
+    <clipPath id="outer_stroke_clip_path_4">
+      <path d="M 58.5 67.5 L 166.5 67.5 L 166.5 409.5 L 58.5 409.5 Z M 78.435 291.375 L 78.435 298.125 L 145.935 298.125 L 145.935 291.375 Z"/>
+    </clipPath>
+    <clipPath id="outer_stroke_clip_path_5">
+      <path d="M 58.5 67.5 L 166.5 67.5 L 166.5 409.5 L 58.5 409.5 Z M 71.685 351 L 71.685 357.75 L 152.685 357.75 L 152.685 351 Z"/>
+    </clipPath>
+    <clipPath id="outer_stroke_clip_path_6">
+      <path d="M 58.5 67.5 L 166.5 67.5 L 166.5 409.5 L 58.5 409.5 Z M 79.935 72 L 79.935 72 C 79.10657 72 78.435 72.67157 78.435 73.5 C 78.435 73.5 80.685 164.25 78.435 220.5 C 76.185 276.75 62.685 403.5 62.685 403.5 C 62.685 404.32843 63.35657 405 64.185 405 L 70.185 405 C 71.01343 405 71.685 404.32843 71.685 403.5 C 71.685 403.5 85.185 276.75 87.435 220.5 C 89.685 164.25 87.435 73.5 87.435 73.5 C 87.435 72.67157 86.76343 72 85.935 72 Z"/>
+    </clipPath>
+    <clipPath id="outer_stroke_clip_path_7">
+      <path d="M 58.5 67.5 L 166.5 67.5 L 166.5 409.5 L 58.5 409.5 Z M 145.065 72 L 145.065 72 C 145.89343 72 146.565 72.67157 146.565 73.5 C 146.565 73.5 144.315 164.25 146.565 220.5 C 148.815 276.75 162.315 403.5 162.315 403.5 C 162.315 404.32843 161.64343 405 160.815 405 L 154.815 405 C 153.98657 405 153.315 404.32843 153.315 403.5 C 153.315 403.5 139.815 276.75 137.565 220.5 C 135.315 164.25 137.565 73.5 137.565 73.5 C 137.565 72.67157 138.23657 72 139.065 72 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Ladder_(4)" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Ladder (4)</title>
+    <g id="Ladder_(4)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_773">
+          <rect x="82.935" y="112.5" width="58.5" height="6.75" fill="#f3f3f3"/>
+          <rect x="82.935" y="112.5" width="58.5" height="6.75" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" clip-path="url(#outer_stroke_clip_path)"/>
+        </g>
+        <g id="Graphic_772">
+          <rect x="82.935" y="172.125" width="58.5" height="6.75" fill="#f3f3f3"/>
+          <rect x="82.935" y="172.125" width="58.5" height="6.75" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" clip-path="url(#outer_stroke_clip_path_2)"/>
+        </g>
+        <g id="Graphic_771">
+          <rect x="82.935" y="231.75" width="58.5" height="6.75" fill="#f3f3f3"/>
+          <rect x="82.935" y="231.75" width="58.5" height="6.75" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" clip-path="url(#outer_stroke_clip_path_3)"/>
+        </g>
+        <g id="Graphic_770">
+          <rect x="78.435" y="291.375" width="67.5" height="6.75" fill="#f3f3f3"/>
+          <rect x="78.435" y="291.375" width="67.5" height="6.75" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" clip-path="url(#outer_stroke_clip_path_4)"/>
+        </g>
+        <g id="Graphic_769">
+          <rect x="71.685" y="351" width="81" height="6.75" fill="#f3f3f3"/>
+          <rect x="71.685" y="351" width="81" height="6.75" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" clip-path="url(#outer_stroke_clip_path_5)"/>
+        </g>
+        <g id="Graphic_768">
+          <path d="M 79.935 72 L 85.935 72 C 86.76343 72 87.435 72.67157 87.435 73.5 C 87.435 73.5 89.685 164.25 87.435 220.5 C 85.185 276.75 71.685 403.5 71.685 403.5 C 71.685 404.32843 71.01343 405 70.185 405 L 64.185 405 C 63.35657 405 62.685 404.32843 62.685 403.5 C 62.685 403.5 76.185 276.75 78.435 220.5 C 80.685 164.25 78.435 73.5 78.435 73.5 C 78.435 72.67157 79.10657 72 79.935 72 Z" fill="#f3f3f3"/>
+          <path d="M 79.935 72 L 85.935 72 C 86.76343 72 87.435 72.67157 87.435 73.5 C 87.435 73.5 89.685 164.25 87.435 220.5 C 85.185 276.75 71.685 403.5 71.685 403.5 C 71.685 404.32843 71.01343 405 70.185 405 L 64.185 405 C 63.35657 405 62.685 404.32843 62.685 403.5 C 62.685 403.5 76.185 276.75 78.435 220.5 C 80.685 164.25 78.435 73.5 78.435 73.5 C 78.435 72.67157 79.10657 72 79.935 72 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" clip-path="url(#outer_stroke_clip_path_6)"/>
+        </g>
+        <g id="Graphic_767">
+          <path d="M 145.065 72 L 139.065 72 C 138.23657 72 137.565 72.67157 137.565 73.5 C 137.565 73.5 135.315 164.25 137.565 220.5 C 139.815 276.75 153.315 403.5 153.315 403.5 C 153.315 404.32843 153.98657 405 154.815 405 L 160.815 405 C 161.64343 405 162.315 404.32843 162.315 403.5 C 162.315 403.5 148.815 276.75 146.565 220.5 C 144.315 164.25 146.565 73.5 146.565 73.5 C 146.565 72.67157 145.89343 72 145.065 72 Z" fill="#f3f3f3"/>
+          <path d="M 145.065 72 L 139.065 72 C 138.23657 72 137.565 72.67157 137.565 73.5 C 137.565 73.5 135.315 164.25 137.565 220.5 C 139.815 276.75 153.315 403.5 153.315 403.5 C 153.315 404.32843 153.98657 405 154.815 405 L 160.815 405 C 161.64343 405 162.315 404.32843 162.315 403.5 C 162.315 403.5 148.815 276.75 146.565 220.5 C 144.315 164.25 146.565 73.5 146.565 73.5 C 146.565 72.67157 145.89343 72 145.065 72 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" clip-path="url(#outer_stroke_clip_path_7)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

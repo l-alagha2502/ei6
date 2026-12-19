@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="36 62.73805 292.5 292.5" width="292.5" height="292.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 62.73805 L 328.5 62.73805 L 328.5 355.23805 L 36 355.23805 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Nailpuller,_Japanese" stroke-opacity="1" fill="none" fill-opacity="1" stroke="none" stroke-dasharray="none">
+    <title>Nailpuller, Japanese</title>
+    <g id="Nailpuller,_Japanese_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_60">
+        <path d="M 182.25 64.98805 L 38.25 208.98805 L 182.25 352.98805 L 326.25 208.98805 Z M 182.25 168.98805 L 222.25 208.98805 L 182.25 248.98805 L 142.25 208.98805 Z" fill="#f3f3f3"/>
+        <path d="M 182.25 64.98805 L 38.25 208.98805 L 182.25 352.98805 L 326.25 208.98805 Z M 182.25 168.98805 L 222.25 208.98805 L 182.25 248.98805 L 142.25 208.98805 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

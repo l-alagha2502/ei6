@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="206 69 71 432" width="71" height="432">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 206 69 L 277 69 L 277 501 L 206 501 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-03-20 06:28:53 +0000</dc:date>
+  </metadata>
+  <g id="Indented_Line_(2)" stroke-dasharray="none" stroke="none" fill-opacity="1" stroke-opacity="1" fill="none">
+    <title>Indented Line (2)</title>
+    <g id="Indented_Line_(2): Layer 2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_369">
+        <g id="Group_385">
+          <g id="Graphic_387"/>
+          <g id="Line_386">
+            <path d="M 209.19827 142.85918 C 209.19827 142.85918 273.50297 107.42959 273.50297 107.42959 C 273.50297 107.42959 209.19827 72 209.19827 72" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+        <g id="Group_382">
+          <g id="Graphic_384"/>
+          <g id="Line_383">
+            <path d="M 209.19827 213.71836 C 209.19827 213.71836 273.50297 178.28877 273.50297 178.28877 C 273.50297 178.28877 209.19827 142.85918 209.19827 142.85918" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+        <g id="Group_379">
+          <g id="Graphic_381"/>
+          <g id="Line_380">
+            <path d="M 209.19827 284.57754 C 209.19827 284.57754 273.50297 249.14795 273.50297 249.14795 C 273.50297 249.14795 209.19827 213.71836 209.19827 213.71836" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+        <g id="Group_376">
+          <g id="Graphic_378"/>
+          <g id="Line_377">
+            <path d="M 209.19827 355.4367 C 209.19827 355.4367 273.50297 320.00713 273.50297 320.00713 C 273.50297 320.00713 209.19827 284.57754 209.19827 284.57754" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+        <g id="Group_373">
+          <g id="Graphic_375"/>
+          <g id="Line_374">
+            <path d="M 209.19827 426.2959 C 209.19827 426.2959 273.50297 390.8663 273.50297 390.8663 C 273.50297 390.8663 209.19827 355.4367 209.19827 355.4367" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+        <g id="Group_370">
+          <g id="Graphic_372"/>
+          <g id="Line_371">
+            <path d="M 209.19827 497.1551 C 209.19827 497.1551 273.50297 461.7255 273.50297 461.7255 C 273.50297 461.7255 209.19827 426.2959 209.19827 426.2959" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

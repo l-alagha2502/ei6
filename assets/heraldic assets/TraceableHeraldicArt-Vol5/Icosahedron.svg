@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="54 67.5 256.5 283.5" width="256.5" height="283.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 54 67.5 L 310.5 67.5 L 310.5 340.26136 L 295.92614 351 L 54 351 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Icosahedron" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Icosahedron</title>
+    <g id="Icosahedron_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_113">
+        <title>layer1</title>
+        <g id="Group_114">
+          <title>g977</title>
+          <g id="Graphic_121">
+            <title>path815</title>
+            <path d="M 303.06055 279 L 182.25 348.75 L 61.439455 279 L 61.439455 139.5 L 182.25 69.75 L 303.06055 139.5 Z" fill="#f3f3f3"/>
+            <path d="M 303.06055 279 L 182.25 348.75 L 61.439455 279 L 61.439455 139.5 L 182.25 69.75 L 303.06055 139.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Graphic_120">
+            <title>path818</title>
+            <path d="M 182.25 294.9787 L 100.19683 152.85844 L 264.30317 152.85844 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Graphic_119">
+            <title>path821</title>
+            <path d="M 61.43948 279 L 182.25 294.9787 L 303.06055 279" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Graphic_118">
+            <title>path823</title>
+            <line x1="182.25" y1="294.9787" x2="182.25" y2="348.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Graphic_117">
+            <title>path827</title>
+            <path d="M 61.439455 139.5 L 100.19683 152.85844 L 182.25 69.75 L 264.30317 152.85844 L 303.06055 139.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Graphic_116">
+            <title>path829</title>
+            <line x1="100.19683" y1="152.85844" x2="61.43948" y2="279" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Graphic_115">
+            <title>path831</title>
+            <line x1="264.30317" y1="152.85844" x2="303.06055" y2="279" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

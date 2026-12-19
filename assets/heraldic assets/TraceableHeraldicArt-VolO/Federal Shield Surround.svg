@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="106.43065 178.59896 399 442.65104" width="399" height="442.65104">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 106.43065 178.59896 L 505.43065 178.59896 L 505.43065 621.25 L 106.43065 621.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Federal_Shield" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Federal Shield</title>
+    <g id="Federal_Shield_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Line_27">
+        <line x1="306" y1="621" x2="306" y2="198" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_26">
+        <line x1="472.5" y1="535.5" x2="144" y2="207" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_21">
+        <line x1="119.25" y1="369" x2="495" y2="369" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_34">
+        <line x1="139.5" y1="535.5" x2="468" y2="207" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Federal_Shield_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_33">
+        <path d="M 305.93065 612.09896 C 305.93065 612.09896 314.93066 589.59896 377.93065 567.09896 C 440.93065 544.59896 503.93065 513.09896 503.93065 450.09896 C 503.93065 387.09896 463.43065 355.59896 463.43065 301.59896 C 463.43065 270.09896 485.93065 243.09896 485.93065 243.09896 L 431.93065 180.09896 C 431.93065 180.09896 377.93065 211.59896 305.93065 211.59896 L 305.93065 211.59896 C 233.93065 211.59896 179.93065 180.09896 179.93065 180.09896 L 125.93065 243.09896 C 125.93065 243.09896 148.43065 270.09896 148.43065 301.59896 C 148.43065 355.59896 107.93065 387.09896 107.93065 450.09896 C 107.93065 513.09896 170.93065 544.59896 233.93065 567.09896 C 296.93065 589.59896 305.93065 612.09896 305.93065 612.09896 Z" fill="white"/>
+        <path d="M 305.93065 612.09896 C 305.93065 612.09896 314.93066 589.59896 377.93065 567.09896 C 440.93065 544.59896 503.93065 513.09896 503.93065 450.09896 C 503.93065 387.09896 463.43065 355.59896 463.43065 301.59896 C 463.43065 270.09896 485.93065 243.09896 485.93065 243.09896 L 431.93065 180.09896 C 431.93065 180.09896 377.93065 211.59896 305.93065 211.59896 L 305.93065 211.59896 C 233.93065 211.59896 179.93065 180.09896 179.93065 180.09896 L 125.93065 243.09896 C 125.93065 243.09896 148.43065 270.09896 148.43065 301.59896 C 148.43065 355.59896 107.93065 387.09896 107.93065 450.09896 C 107.93065 513.09896 170.93065 544.59896 233.93065 567.09896 C 296.93065 589.59896 305.93065 612.09896 305.93065 612.09896 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

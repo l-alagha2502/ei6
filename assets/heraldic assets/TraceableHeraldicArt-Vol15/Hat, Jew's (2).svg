@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="63 85.5 292.5 193.5" width="292.5" height="193.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 85.5 L 355.5 85.5 L 355.5 279 L 63 279 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Hat,_Jew_s_(2)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Hat, Jew&apos;s (2)</title>
+    <g id="Hat,_Jew_s_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_403">
+        <g id="Graphic_402">
+          <path d="M 67.5 250.97727 C 67.5 262.83884 130.96364 272.45455 209.25 272.45455 C 287.53636 272.45455 351 262.83884 351 250.97727 L 286.56818 225.20455 L 131.93182 225.20455 Z" fill="#f3f3f3"/>
+          <path d="M 67.5 250.97727 C 67.5 262.83884 130.96364 272.45455 209.25 272.45455 C 287.53636 272.45455 351 262.83884 351 250.97727 L 286.56818 225.20455 L 131.93182 225.20455 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_401">
+          <path d="M 209.25 247.63636 L 346.1815 249.42504 C 339.56514 260.7163 272.89522 269.06885 197.27005 268.081 C 130.81807 267.21296 78.13231 259.3467 72.31851 249.42504 L 209.25 247.63636 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_400">
+          <path d="M 219.98864 179.2838 L 219.98864 117.81818 L 198.51136 117.81818 L 198.51136 179.2838 C 171.38004 185.2805 131.93182 210.17355 131.93182 225.20455 C 131.93182 232.3215 166.54835 238.0909 209.25 238.0909 C 251.95165 238.0909 286.56818 232.3215 286.56818 225.20455 C 286.56818 210.17355 247.11996 185.2805 219.98864 179.2838 Z" fill="#f3f3f3"/>
+          <path d="M 219.98864 179.2838 L 219.98864 117.81818 L 198.51136 117.81818 L 198.51136 179.2838 C 171.38004 185.2805 131.93182 210.17355 131.93182 225.20455 C 131.93182 232.3215 166.54835 238.0909 209.25 238.0909 C 251.95165 238.0909 286.56818 232.3215 286.56818 225.20455 C 286.56818 210.17355 247.11996 185.2805 219.98864 179.2838 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_399">
+          <circle cx="209.25" cy="113.52273" r="21.4773070458476" fill="#f3f3f3"/>
+          <circle cx="209.25" cy="113.52273" r="21.4773070458476" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

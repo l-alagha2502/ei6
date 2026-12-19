@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="54 58.5 256.5 238.5" width="256.5" height="238.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 54 58.5 L 310.5 58.5 L 310.5 297 L 54 297 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mjolnir_or_Thor_s_Hammer_(2)" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Mjolnir or Thor&apos;s Hammer (2)</title>
+    <g id="Mjolnir_or_Thor_s_Hammer_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_13">
+        <title>Bee (1)</title>
+        <rect x="76.5" y="296.57683" width="275.2955" height="192.09375" id="path"/>
+        <clipPath id="clip_path">
+          <use xl:href="#path"/>
+        </clipPath>
+        <g clip-path="url(#clip_path)">
+          <image xl:href="image866.pdf" width="255" height="235" transform="translate(113.42275 299.7987) scale(.79)"/>
+        </g>
+      </g>
+      <g id="Graphic_5">
+        <path d="M 105.78583 59.57478 C 105.83233 59.58724 105.96894 59.449406 106.11178 59.28832 C 106.23138 59.12101 106.22848 58.94579 106.11223 58.91464 C 105.97273 58.87726 105.83612 59.0151 105.78628 59.2011 C 105.73644 59.38711 105.73933 59.56232 105.78583 59.57478 Z" fill="black"/>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 213.40172 71.766345 C 194.68741 58.19031 169.36458 58.19031 150.65027 71.766345 C 145.0941 75.39596 141.62828 81.48137 141.34105 88.11181 C 141.05383 94.74225 143.98043 101.10456 149.20193 105.20105 C 157.83734 132.84416 156.54356 162.63566 145.54424 189.42608 L 56.25 189.42608 L 56.25 257.18537 L 182.27455 293.91568 L 308.25 257.18537 L 308.25 189.42608 L 218.9619 189.42608 C 209.25395 163.24698 207.90525 134.70117 215.1017 107.72339 C 220.15538 102.98621 222.87814 96.27157 222.55102 89.35249 C 222.2239 82.43342 218.8798 76.0056 213.40172 71.766345 Z" fill="#f3f3f3"/>
+        <path d="M 213.40172 71.766345 C 194.68741 58.19031 169.36458 58.19031 150.65027 71.766345 C 145.0941 75.39596 141.62828 81.48137 141.34105 88.11181 C 141.05383 94.74225 143.98043 101.10456 149.20193 105.20105 C 157.83734 132.84416 156.54356 162.63566 145.54424 189.42608 L 56.25 189.42608 L 56.25 257.18537 L 182.27455 293.91568 L 308.25 257.18537 L 308.25 189.42608 L 218.9619 189.42608 C 209.25395 163.24698 207.90525 134.70117 215.1017 107.72339 C 220.15538 102.98621 222.87814 96.27157 222.55102 89.35249 C 222.2239 82.43342 218.8798 76.0056 213.40172 71.766345 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

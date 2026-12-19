@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Paly_and_Per_Fess" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Paly and Per Fess</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Paly_and_Per_Fess_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 543)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Multi-part field division. Must use two contrasting tinctures.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Source: BnF MS Allemand 304. Artist unknown. (Page 571.)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_34">
+        <path d="M 39.361025 66.5 C 39.361025 66.5 39.4167 108.5 39.4167 211.5 C 39.4167 223.36202 40.54447 235.43847 42.686793 247.625 L 99.73604 247.625 L 99.73604 66.5 Z" fill="#e1e1e1"/>
+        <path d="M 39.361025 66.5 C 39.361025 66.5 39.4167 108.5 39.4167 211.5 C 39.4167 223.36202 40.54447 235.43847 42.686793 247.625 L 99.73604 247.625 L 99.73604 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+      <g id="Graphic_33">
+        <path d="M 99.73602 378.28527 C 117.30753 403.9413 137.8374 428.31123 160.11103 450.27587 L 160.11103 247.625 L 99.73602 247.625 Z" fill="#e1e1e1"/>
+        <path d="M 99.73602 378.28527 C 117.30753 403.9413 137.8374 428.31123 160.11103 450.27587 L 160.11103 247.625 L 99.73602 247.625 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+      <g id="Graphic_25">
+        <rect x="160.11102" y="66.5" width="60.37501" height="181.125" fill="#e1e1e1"/>
+        <rect x="160.11102" y="66.5" width="60.37501" height="181.125" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+      <g id="Graphic_31">
+        <path d="M 220.48602 500.6308 C 241.3698 486.0215 261.75257 468.91566 280.86103 450.0348 L 280.86103 247.625 L 220.48602 247.625 Z" fill="#e1e1e1"/>
+        <path d="M 220.48602 500.6308 C 241.3698 486.0215 261.75257 468.91566 280.86103 450.0348 L 280.86103 247.625 L 220.48602 247.625 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+      <g id="Graphic_23">
+        <rect x="280.861" y="66.5" width="60.37501" height="181.125" fill="#e1e1e1"/>
+        <rect x="280.861" y="66.5" width="60.37501" height="181.125" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+      <g id="Graphic_30">
+        <path d="M 341.236 377.95666 C 369.8072 336.23017 390.5801 291.1537 398.3056 247.625 L 341.236 247.625 Z" fill="#e1e1e1"/>
+        <path d="M 341.236 377.95666 C 369.8072 336.23017 390.5801 291.1537 398.3056 247.625 L 341.236 247.625 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

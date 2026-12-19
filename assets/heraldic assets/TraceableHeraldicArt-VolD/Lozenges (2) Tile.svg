@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="36 369 144 144" width="144" height="144">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 369 L 180 369 L 180 513 L 36 513 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Lozenges_(2)" stroke-dasharray="none" fill-opacity="1" stroke-opacity="1" fill="none" stroke="none">
+    <title>Lozenges (2)</title>
+    <g id="Lozenges_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_302">
+        <rect x="36" y="369" width="144" height="144" fill="#f3f3f3"/>
+      </g>
+      <g id="Graphic_292">
+        <path d="M 36 387 C 40.606596 387 45.21319 385.24264 48.72791 381.7279 C 52.24264 378.2132 54.00001 373.6066 54.00001 369 L 36 369 Z" fill="black"/>
+      </g>
+      <g id="Graphic_293">
+        <path d="M 36 385.875 C 40.35067 385.875 44.701344 384.22747 48.020796 380.9324 C 51.340265 377.63736 53 373.3187 53 369 L 36 369 Z" fill="#e1e1e1"/>
+      </g>
+      <g id="Graphic_295">
+        <path d="M 162 369 C 162 373.6066 163.75736 378.2132 167.2721 381.7279 C 170.7868 385.24264 175.3934 387 180 387 L 180 369 Z" fill="black"/>
+      </g>
+      <g id="Graphic_296">
+        <path d="M 163.125 369 C 163.125 373.35067 164.77253 377.70134 168.0676 381.0208 C 171.36264 384.34027 175.68132 386 180 386 L 180 369 Z" fill="#e1e1e1"/>
+      </g>
+      <g id="Graphic_300">
+        <path d="M 180 495 C 175.3934 495 170.7868 496.75736 167.2721 500.2721 C 163.75736 503.7868 162 508.3934 162 513 L 180 513 Z" fill="black"/>
+      </g>
+      <g id="Graphic_301">
+        <path d="M 180 496.125 C 175.64933 496.125 171.29866 497.77253 167.9792 501.0676 C 164.65973 504.36264 163 508.6813 163 513 L 180 513 Z" fill="#e1e1e1"/>
+      </g>
+      <g id="Graphic_303">
+        <path d="M 36 441 L 108 369 L 180 441 L 108 513 Z" fill="#e1e1e1"/>
+        <path d="M 36 441 L 108 369 L 180 441 L 108 513 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_304">
+        <circle cx="108" cy="441" r="18.0000287622345" fill="#f3f3f3"/>
+        <circle cx="108" cy="441" r="18.0000287622345" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_305">
+        <path d="M 54.00001 513 C 54.00001 508.3934 52.24264 503.7868 48.72791 500.2721 C 45.21319 496.75736 40.606596 495 36 495 L 36 513 Z" fill="black"/>
+      </g>
+      <g id="Graphic_306">
+        <path d="M 52.875 513 C 52.875 508.6493 51.22747 504.29866 47.93241 500.9792 C 44.637363 497.65973 40.31868 496 36 496 L 36 513 Z" fill="#e1e1e1"/>
+      </g>
+    </g>
+  </g>
+</svg>

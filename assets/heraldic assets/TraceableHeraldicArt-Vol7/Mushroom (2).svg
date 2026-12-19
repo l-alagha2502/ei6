@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="36 94.5 292.5 285.44042" width="292.5" height="285.44042">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 94.5 L 328.5 94.5 L 328.5 379.9404 L 36 379.9404 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mushroom_(2)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Mushroom (2)</title>
+    <g id="Mushroom_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_51">
+        <g id="Graphic_75">
+          <path d="M 38.25011 198.89544 C 38.30813 191.44703 52.367 184.00226 80.42673 178.3193 C 136.66217 166.9298 227.83776 166.9298 284.0732 178.3193 C 312.13293 184.00226 326.1918 191.44703 326.24982 198.89544 C 326.21463 142.54172 289.79424 96.86581 182.24996 96.86581 C 74.70569 96.86581 38.285303 142.54172 38.250014 198.89544 Z M 326.24993 198.94174 C 326.24993 198.93627 326.24993 198.9308 326.24993 198.92533 C 326.25 198.9308 326.25 198.93627 326.25 198.94174 Z" fill="#f3f3f3"/>
+          <path d="M 38.25011 198.89544 C 38.30813 191.44703 52.367 184.00226 80.42673 178.3193 C 136.66217 166.9298 227.83776 166.9298 284.0732 178.3193 C 312.13293 184.00226 326.1918 191.44703 326.24982 198.89544 C 326.21463 142.54172 289.79424 96.86581 182.24996 96.86581 C 74.70569 96.86581 38.285303 142.54172 38.250014 198.89544 Z M 326.24993 198.94174 C 326.24993 198.93627 326.24993 198.9308 326.24993 198.92533 C 326.25 198.9308 326.25 198.93627 326.25 198.94174 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_74">
+          <ellipse cx="182.24996" cy="198.94174" rx="144.000194097825" ry="29.1645962729771" fill="#f3f3f3"/>
+          <ellipse cx="182.24996" cy="198.94174" rx="144.000194097825" ry="29.1645962729771" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Group_53">
+          <g id="Line_73">
+            <line x1="182.24996" y1="228.1063" x2="182.24996" y2="169.77719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_72">
+            <line x1="152.31069" y1="227.46897" x2="212.18924" y2="170.4145" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_71">
+            <line x1="132.99908" y1="226.34745" x2="231.50085" y2="171.53603" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_70">
+            <line x1="110.24998" y1="224.19898" x2="254.24995" y2="173.6845" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_69">
+            <line x1="89.68857" y1="221.28308" x2="274.81136" y2="176.6004" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_68">
+            <line x1="71.93959" y1="217.68835" x2="292.56034" y2="180.19513" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_67">
+            <line x1="57.54234" y1="213.524" x2="306.9576" y2="184.35946" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_66">
+            <line x1="46.93426" y1="208.9166" x2="317.56567" y2="188.96687" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_65">
+            <line x1="40.437683" y1="204.0061" x2="324.06224" y2="193.87737" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_64">
+            <line x1="38.25" y1="198.94174" x2="326.24993" y2="198.94174" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_63">
+            <line x1="40.437683" y1="193.87737" x2="324.06224" y2="204.0061" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_62">
+            <line x1="46.93426" y1="188.96687" x2="317.56567" y2="208.9166" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_61">
+            <line x1="57.54234" y1="184.35946" x2="306.9576" y2="213.524" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_60">
+            <line x1="71.93959" y1="180.19513" x2="292.56034" y2="217.68835" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_59">
+            <line x1="89.68857" y1="176.6004" x2="274.81136" y2="221.28308" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_58">
+            <line x1="110.24998" y1="173.6845" x2="254.24995" y2="224.19898" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_57">
+            <line x1="132.99908" y1="171.53603" x2="231.50085" y2="226.34745" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_56">
+            <line x1="152.31069" y1="170.4145" x2="212.18924" y2="227.46897" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_55">
+            <line x1="169.70108" y1="227.98816" x2="194.80193" y2="169.88102" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+          <g id="Line_54">
+            <line x1="194.80193" y1="227.98816" x2="169.70108" y2="169.88102" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".25"/>
+          </g>
+        </g>
+        <g id="Graphic_52">
+          <path d="M 156.81485 199.7347 C 157.71557 204.17693 162.19934 224.61104 162.19934 257.27084 C 162.19934 293.72652 151.26263 308.3088 151.26263 337.47335 C 151.26263 366.6379 162.04083 373.92904 162.04083 373.92904 C 162.04083 373.92904 171.02267 377.5746 182.69906 377.5746 C 194.37544 377.5746 202.4591 373.92904 202.4591 373.92904 C 202.4591 373.92904 213.2373 366.6379 213.2373 337.47335 C 213.2373 308.3088 202.4591 293.72652 202.4591 257.27084 C 202.4591 224.61104 206.78436 204.17693 207.68508 199.7347 C 207.79384 199.4713 207.8482 199.20652 207.8482 198.94174 C 207.8482 197.14663 205.34902 195.35153 200.35063 193.98191 C 190.3539 191.24266 174.14602 191.24266 164.1493 193.98191 C 159.15091 195.35153 156.65172 197.14663 156.65172 198.94174 L 156.65173 198.94174 C 156.65173 198.94174 156.71016 199.2184 156.81485 199.7347 Z" fill="#f3f3f3"/>
+          <path d="M 156.81485 199.7347 C 157.71557 204.17693 162.19934 224.61104 162.19934 257.27084 C 162.19934 293.72652 151.26263 308.3088 151.26263 337.47335 C 151.26263 366.6379 162.04083 373.92904 162.04083 373.92904 C 162.04083 373.92904 171.02267 377.5746 182.69906 377.5746 C 194.37544 377.5746 202.4591 373.92904 202.4591 373.92904 C 202.4591 373.92904 213.2373 366.6379 213.2373 337.47335 C 213.2373 308.3088 202.4591 293.72652 202.4591 257.27084 C 202.4591 224.61104 206.78436 204.17693 207.68508 199.7347 C 207.79384 199.4713 207.8482 199.20652 207.8482 198.94174 C 207.8482 197.14663 205.34902 195.35153 200.35063 193.98191 C 190.3539 191.24266 174.14602 191.24266 164.1493 193.98191 C 159.15091 195.35153 156.65172 197.14663 156.65172 198.94174 L 156.65173 198.94174 C 156.65173 198.94174 156.71016 199.2184 156.81485 199.7347 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

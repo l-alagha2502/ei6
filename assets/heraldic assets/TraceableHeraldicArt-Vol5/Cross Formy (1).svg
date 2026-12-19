@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="40.5 67 284 284" width="284" height="284">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 67 L 324.5 67 L 324.5 351 L 40.5 351 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Formy_(1)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross Formy (1)</title>
+    <g id="Cross_Formy_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_3">
+        <path d="M 207 184.5 C 207 184.5 202.5 126 265.5 72 L 99 72 C 162 126 157.5 184.5 157.5 184.5 C 157.5 184.5 99 189 45 126 L 45 292.5 C 99 229.5 157.5 234 157.5 234 C 157.5 234 162 292.5 99 346.5 L 265.5 346.5 C 202.5 292.5 207 234 207 234 C 207 234 265.5 229.5 319.5 292.5 L 319.5 126 C 265.5 189 207 184.5 207 184.5 Z" fill="#f3f3f3"/>
+        <path d="M 207 184.5 C 207 184.5 202.5 126 265.5 72 L 99 72 C 162 126 157.5 184.5 157.5 184.5 C 157.5 184.5 99 189 45 126 L 45 292.5 C 99 229.5 157.5 234 157.5 234 C 157.5 234 162 292.5 99 346.5 L 265.5 346.5 C 202.5 292.5 207 234 207 234 C 207 234 265.5 229.5 319.5 292.5 L 319.5 126 C 265.5 189 207 184.5 207 184.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

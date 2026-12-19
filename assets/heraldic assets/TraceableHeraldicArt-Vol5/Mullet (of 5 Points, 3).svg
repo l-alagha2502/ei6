@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="40.5 76.5 283.5 265.5" width="283.5" height="265.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 76.5 L 324 76.5 L 324 331.9432 L 307.89205 342 L 40.5 342 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mullet_(of_5_Points,_3)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Mullet (of 5 Points, 3)</title>
+    <g id="Mullet_(of_5_Points,_3)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_113">
+        <path d="M 182.25 81 L 156.864 188.82127 L 46.92598 158.37907 L 141.1746 227.89784 L 92.92278 337.5 L 182.25 257.74086 L 271.57722 337.5 L 223.3254 227.89784 L 317.57402 158.37907 L 207.636 188.82127 Z" fill="#f3f3f3"/>
+        <path d="M 182.4 80.36185 L 156.8367 189.11017 M 157.84832 188.94082 L 46.329246 158.28502 M 46.722964 158.22259 L 142.06822 227.8376 M 141.78356 227.10973 L 93.11301 338.27163 M 92.94878 337.99933 L 182.94609 256.84352 M 182.08495 256.9455 L 271.4835 337.342 M 271.4398 337.75185 L 222.7765 227.12128 M 222.67421 228.3336 L 317.91178 158.29652 M 317.97933 158.51753 L 206.81884 188.96648 M 207.41278 189.35144 L 182.0523 80.148705 M 182.58272 80.25042 L 157.08363 188.57033 M 157.94224 188.9289 L 47.2172 158.39185 M 46.873897 158.06207 L 141.80872 227.27922 M 141.96774 227.01064 L 93.54511 337.45327 M 93.00427 337.79724 L 182.54572 257.11433 M 182.21571 256.81408 L 271.284 336.83256 M 271.4795 337.6644 L 223.23373 227.87556 M 222.78904 228.19477 L 317.4776 158.49858 M 318.13565 158.50685 L 207.43731 188.7813 M 207.43635 189.25 L 182.29442 80.89371" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

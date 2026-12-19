@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Bend_Dovetailed_(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Bend Dovetailed (2)</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Bend_Dovetailed_(2)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_25">
+        <path d="M 334.01288 388.20658 L 289.5881 343.77627 L 335.00045 318.60977 L 334.8839 318.49323 L 281.3719 264.98123 L 268.78542 287.6874 L 268.75305 287.64857 L 256.16656 310.36122 L 202.5704 256.76505 L 247.98923 231.59855 L 247.95038 231.5597 L 194.3607 177.96354 L 169.18771 223.38237 L 115.64982 169.838 L 161.06218 144.6715 L 161.0298 144.63265 L 107.43364 91.04296 L 82.26714 136.45532 L 39.384807 93.9077 C 39.399937 116.83167 39.4167 154.98279 39.4167 211.5 C 39.4167 314.5 124.44765 433.66667 220.39005 500.6979 C 262.3793 471.34177 302.34818 431.89025 334.01288 388.20658 Z" fill="#e1e1e1"/>
+        <path d="M 334.01288 388.20658 L 289.5881 343.77627 L 335.00045 318.60977 L 334.8839 318.49323 L 281.3719 264.98123 L 268.78542 287.6874 L 268.75305 287.64857 L 256.16656 310.36122 L 202.5704 256.76505 L 247.98923 231.59855 L 247.95038 231.5597 L 194.3607 177.96354 L 169.18771 223.38237 L 115.64982 169.838 L 161.06218 144.6715 L 161.0298 144.63265 L 107.43364 91.04296 L 82.26714 136.45532 L 39.384807 93.9077 C 39.399937 116.83167 39.4167 154.98279 39.4167 211.5 C 39.4167 314.5 124.44765 433.66667 220.39005 500.6979 C 262.3793 471.34177 302.34818 431.89025 334.01288 388.20658 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+      <g id="Graphic_5">
+        <text transform="translate(36 529)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Source: Viking Answer Lady SVG Images For Heralds. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="44" xml:space="preserve">Artist: Gunnvôr silfrahárr. Adapted by Mathghamhain Ua Ruadháin.</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="85.5 85.5 193.5 306" width="193.5" height="306">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 85.5 85.5 L 279 85.5 L 279 391.5 L 85.5 391.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Quoin" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Quoin</title>
+    <g id="Quoin_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <g id="Graphic_57">
+          <path d="M 125.4079 92.25 L 239.0921 92.25 C 239.0921 92.25 240.75 227.25 272.25 371.25 C 272.25 371.25 239.0921 384.75 182.25 384.75 C 125.4079 384.75 92.24831 371.1072 92.25 371.25 C 123.75 231.75 125.4079 92.25 125.4079 92.25 Z" fill="#f3f3f3"/>
+          <path d="M 125.4079 92.25 L 239.0921 92.25 C 239.0921 92.25 240.75 227.25 272.25 371.25 C 272.25 371.25 239.0921 384.75 182.25 384.75 C 125.4079 384.75 92.24831 371.1072 92.25 371.25 C 123.75 231.75 125.4079 92.25 125.4079 92.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_56">
+          <line x1="155.25" y1="136.56818" x2="240.11132" y2="136.56818" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_55">
+          <line x1="155.25" y1="136.56818" x2="92.25" y2="371.13314" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_54">
+          <line x1="155.25" y1="136.56818" x2="125.61132" y2="92.25" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

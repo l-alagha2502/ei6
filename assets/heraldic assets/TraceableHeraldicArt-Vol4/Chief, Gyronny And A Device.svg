@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Chief,_Gyronny_And_A" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Chief, Gyronny And A</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Chief,_Gyronny_And_A_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_7">
+        <path d="M 39.412826 166.43612 C 39.415245 179.93064 39.416687 194.92554 39.416687 211.5 C 39.416687 241.69884 46.72611 273.2874 59.476895 304.54423 L 220.5 304.5442 Z M 401.60664 166.4213 C 401.6066 166.11341 401.6065 165.8063 401.60645 165.49998 L 220.5 165.49997 L 220.5 304.5442 M 332.65026 390.0768 C 352.6403 362.77976 369.4048 333.788 381.3976 304.5442 L 220.5 304.5442 Z M 108.17983 390.2064 C 139.37938 432.82954 178.48264 471.2824 219.63145 500.1667 L 220.5 500.16667 L 220.5 304.5442 M 220.5 304.5442 L 108.17982 390.2064 M 220.5 304.5442 L 401.60665 166.4213" fill="#e1e1e1"/>
+        <path d="M 39.412826 166.43612 C 39.415245 179.93064 39.416687 194.92554 39.416687 211.5 C 39.416687 241.69884 46.72611 273.2874 59.476895 304.54423 L 220.5 304.5442 Z M 401.60664 166.4213 C 401.6066 166.11341 401.6065 165.8063 401.60645 165.49998 L 220.5 165.49997 L 220.5 304.5442 M 332.65026 390.0768 C 352.6403 362.77976 369.4048 333.788 381.3976 304.5442 L 220.5 304.5442 Z M 108.17983 390.2064 C 139.37938 432.82954 178.48264 471.2824 219.63145 500.1667 L 220.5 500.16667 L 220.5 304.5442 M 220.5 304.5442 L 108.17982 390.2064 M 220.5 304.5442 L 401.60665 166.4213" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_5">
+        <text transform="translate(36 529)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Peripheral ordinary and field division. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">When a gyronny field is combined with a chief, </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="44" xml:space="preserve">the gyronny’s center shifts downwards.</tspan>
+        </text>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 39.41526 165.5 L 401.47757 165.5 C 401.4684 99.58952 401.4223 69.66178 401.41714 66.5 L 39.361437 66.5 C 39.366057 69.64592 39.407104 99.30865 39.41526 165.49997 Z" fill="#ccc"/>
+        <path d="M 39.41526 165.5 L 401.47757 165.5 C 401.4684 99.58952 401.4223 69.66178 401.41714 66.5 L 39.361437 66.5 C 39.366057 69.64592 39.407104 99.30865 39.41526 165.49997 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_22">
+        <line x1="40.416667" y1="67.5" x2="33.666667" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_21">
+        <line x1="220.41667" y1="67.5" x2="220.41667" y2="58.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_20">
+        <line x1="400.41667" y1="67.5" x2="407.16667" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_19">
+        <line x1="89.35417" y1="378.5625" x2="96.10417" y2="371.8125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_18">
+        <line x1="351.486" y1="378.5625" x2="344.736" y2="371.8125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_17">
+        <line x1="220.41667" y1="508.5" x2="220.41667" y2="499.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_16">
+        <line x1="42.666667" y1="247.5" x2="33.666667" y2="247.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_15">
+        <line x1="407.16667" y1="247.5" x2="398.16667" y2="247.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="76.5 67.5 211.5 283.5" width="211.5" height="283.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 76.5 67.5 L 288 67.5 L 288 340.26136 L 275.98295 351 L 76.5 351 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Tassel_(3)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Tassel (3)</title>
+    <g id="Tassel_(3)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_113">
+        <g id="Graphic_119">
+          <path d="M 181.22543 100.53226 C 150.21998 186.0748 83.109375 328.50895 83.109375 328.50895 C 109.05991 338.1504 132.23953 335.22588 132.23953 335.22588 C 132.23953 335.22588 128.25 343.8683 134.4375 345.0558 C 166.17408 349.14474 179.80048 339.94016 179.80048 339.94016 C 179.80048 339.94016 178.13817 348.85233 185.0625 347.8683 C 214.63276 344.23973 231.54098 330.76598 231.54098 330.76598 C 231.54098 330.76598 230.72917 336.97248 237.9375 336.6183 C 263.90625 332.58354 281.3651 321.3339 281.39062 320.60322 C 281.41613 319.87253 221.70852 212.07062 181.22543 100.53226 Z" fill="#f3f3f3"/>
+          <path d="M 181.22543 100.53226 C 150.21998 186.0748 83.109375 328.50895 83.109375 328.50895 C 109.05991 338.1504 132.23953 335.22588 132.23953 335.22588 C 132.23953 335.22588 128.25 343.8683 134.4375 345.0558 C 166.17408 349.14474 179.80048 339.94016 179.80048 339.94016 C 179.80048 339.94016 178.13817 348.85233 185.0625 347.8683 C 214.63276 344.23973 231.54098 330.76598 231.54098 330.76598 C 231.54098 330.76598 230.72917 336.97248 237.9375 336.6183 C 263.90625 332.58354 281.3651 321.3339 281.39062 320.60322 C 281.41613 319.87253 221.70852 212.07062 181.22543 100.53226 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_118">
+          <circle cx="181.22543" cy="102.72565" r="32.16989331596" fill="#f3f3f3"/>
+          <circle cx="181.22543" cy="102.72565" r="32.16989331596" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_117">
+          <circle cx="181.0088" cy="102.83397" r="6.79683772921326" fill="#f3f3f3"/>
+          <circle cx="181.0088" cy="102.83397" r="6.79683772921326" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_116">
+          <path d="M 132.12772 335.22588 C 132.12772 335.22588 163.6207 250.7648 170.05534 160.1602" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_115">
+          <path d="M 231.6736 331.4348 C 231.6736 331.4348 226.09945 274.09034 192.8017 161.37875" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_114">
+          <path d="M 179.74482 339.89045 C 179.74482 339.89045 191.23111 234.43787 180.61615 141.0695" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

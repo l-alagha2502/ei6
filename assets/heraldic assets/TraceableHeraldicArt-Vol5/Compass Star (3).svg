@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="40.5 60.75 283.5 297" width="283.5" height="297">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 60.75 L 324 60.75 L 324 346.5 L 313.26136 355.5 L 40.5 357.75 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Compass_Star_(3)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Compass Star (3)</title>
+    <g id="Compass_Star_(3)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_111">
+        <g id="Graphic_113">
+          <path d="M 256.5 135 L 218.39266 209.25 L 256.5 283.5 L 182.25 245.39266 L 108 283.5 L 146.10734 209.25 L 108 135 L 182.25 173.10734 Z" fill="#f3f3f3"/>
+          <path d="M 256.5 135 L 218.39266 209.25 L 256.5 283.5 L 182.25 245.39266 L 108 283.5 L 146.10734 209.25 L 108 135 L 182.25 173.10734 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_112">
+          <path d="M 182.25 68.70536 L 216.45644 175.04356 L 322.79464 209.25 L 216.45644 243.45644 L 182.25 349.79464 L 148.04356 243.45644 L 41.705357 209.25 L 148.04356 175.04356 Z" fill="#f3f3f3"/>
+          <path d="M 182.25 68.70536 L 216.45644 175.04356 L 322.79464 209.25 L 216.45644 243.45644 L 182.25 349.79464 L 148.04356 243.45644 L 41.705357 209.25 L 148.04356 175.04356 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

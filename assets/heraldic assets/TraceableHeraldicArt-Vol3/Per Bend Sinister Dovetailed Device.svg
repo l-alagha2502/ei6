@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Bend_Sinister_Dovetailed" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Bend Sinister Dovetailed</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Bend_Sinister_Dovetailed_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_7">
+        <text transform="translate(36 529)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">May use any two tinctures, except sable and purpure </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="44" xml:space="preserve">or sable and azure.</tspan>
+        </text>
+      </g>
+      <g id="Graphic_4">
+        <path d="M 401.611 66.5 L 39.423536 66.5 C 39.423536 66.5 39.361014 109 39.361014 211.5 C 39.361014 314 124.70458 433.66667 220.582 500.6979 C 316.5244 433.66667 401.55534 314.5 401.55534 211.5 C 401.55534 108.5 401.611 66.5 401.611 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 401.59 89.87653 C 401.57423 112.2393 401.55536 151.53045 401.55536 211.5 C 401.55536 314.5 316.55536 433.66667 220.64788 500.6979 C 177.96633 470.8469 137.37308 430.55727 105.47272 385.9938 L 131.58232 359.88422 L 88.8665 345.81747 L 131.87462 302.80935 L 145.94137 345.52517 L 188.92648 302.54006 L 146.21066 288.4733 L 189.21878 245.4652 L 203.28553 288.181 L 246.27064 245.1959 L 203.55482 231.12915 L 246.56294 188.12103 L 260.6297 230.83685 L 303.6148 187.85174 L 260.89898 173.785 L 303.9071 130.77687 L 317.97385 173.49269 L 360.95896 130.50758 L 318.24314 116.44083 L 361.25126 73.43271 L 375.318 116.14853 Z" fill="#e1e1e1"/>
+        <path d="M 401.59 89.87653 C 401.57423 112.2393 401.55536 151.53045 401.55536 211.5 C 401.55536 314.5 316.55536 433.66667 220.64788 500.6979 C 177.96633 470.8469 137.37308 430.55727 105.47272 385.9938 L 131.58232 359.88422 L 88.8665 345.81747 L 131.87462 302.80935 L 145.94137 345.52517 L 188.92648 302.54006 L 146.21066 288.4733 L 189.21878 245.4652 L 203.28553 288.181 L 246.27064 245.1959 L 203.55482 231.12915 L 246.56294 188.12103 L 260.6297 230.83685 L 303.6148 187.85174 L 260.89898 173.785 L 303.9071 130.77687 L 317.97385 173.49269 L 360.95896 130.50758 L 318.24314 116.44083 L 361.25126 73.43271 L 375.318 116.14853 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

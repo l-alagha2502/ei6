@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="67.5 76.5 157.5 324" width="157.5" height="324">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 67.5 76.5 L 225 76.5 L 225 400.5 L 67.5 400.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Candlestick_(5)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Candlestick (5)</title>
+    <g id="Candlestick_(5)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_70">
+        <g id="Graphic_94">
+          <ellipse cx="146.25" cy="369" rx="76.5001222394951" ry="29.2500467386305" fill="#f3f3f3"/>
+          <ellipse cx="146.25" cy="369" rx="76.5001222394951" ry="29.2500467386305" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_93">
+          <path d="M 101.25 362.25 C 105.75 312.75 121.39722 272.25 146.25 272.25 C 171.10278 272.25 186.75 312.75 191.25 362.25 C 191.25 362.25 191.25 375.75 146.25 375.75 C 101.25 375.75 101.25 362.25 101.25 362.25 Z" fill="#f3f3f3"/>
+          <path d="M 101.25 362.25 C 105.75 312.75 121.39722 272.25 146.25 272.25 C 171.10278 272.25 186.75 312.75 191.25 362.25 C 191.25 362.25 191.25 375.75 146.25 375.75 C 101.25 375.75 101.25 362.25 101.25 362.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_92">
+          <path d="M 119.25 90.5625 C 121.95 121.225 131.33833 146.3125 146.25 146.3125 C 161.16167 146.3125 170.55 121.225 173.25 90.5625 Z" fill="#f3f3f3"/>
+          <path d="M 119.25 90.5625 C 121.95 121.225 131.33833 146.3125 146.25 146.3125 C 161.16167 146.3125 170.55 121.225 173.25 90.5625 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_91">
+          <path d="M 132.75 137.8125 C 132.75 137.8125 132.75 141.1364 146.25 141.1364 C 159.75 141.1364 159.75 137.8125 159.75 137.8125 L 159.75 276.7072 C 159.75 276.7072 159.75 278.23305 146.25 278.23305 C 132.75 278.23305 132.75 276.7072 132.75 276.7072 Z" fill="#f3f3f3"/>
+          <path d="M 132.75 137.8125 C 132.75 137.8125 132.75 141.1364 146.25 141.1364 C 159.75 141.1364 159.75 137.8125 159.75 137.8125 L 159.75 276.7072 C 159.75 276.7072 159.75 278.23305 146.25 278.23305 C 132.75 278.23305 132.75 276.7072 132.75 276.7072 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_90">
+          <ellipse cx="146.25" cy="89.07353" rx="27.0000431433512" ry="10.3235459077519" fill="#f3f3f3"/>
+          <ellipse cx="146.25" cy="89.07353" rx="27.0000431433512" ry="10.3235459077519" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_89">
+          <path d="M 132.75 187.8965 C 127.2224 188.64189 122.03337 189.8598 117.6122 191.55026 C 101.7959 197.59763 101.7959 207.40237 117.6122 213.44974 C 133.42843 219.49715 159.07157 219.49715 174.8878 213.44974 C 190.7041 207.40237 190.7041 197.59763 174.8878 191.55026 C 170.46663 189.8598 165.2776 188.64189 159.75 187.8965 L 159.75 197.55085 L 159.69911 197.55085 C 160.0321 199.01724 158.73104 200.52767 155.79593 201.64991 C 150.52386 203.66572 141.97614 203.66572 136.70407 201.64991 C 133.76896 200.52767 132.4679 199.01724 132.80089 197.55085 L 132.75 197.55085 Z" fill="#f3f3f3"/>
+          <path d="M 132.75 187.8965 C 127.2224 188.64189 122.03337 189.8598 117.6122 191.55026 C 101.7959 197.59763 101.7959 207.40237 117.6122 213.44974 C 133.42843 219.49715 159.07157 219.49715 174.8878 213.44974 C 190.7041 207.40237 190.7041 197.59763 174.8878 191.55026 C 170.46663 189.8598 165.2776 188.64189 159.75 187.8965 L 159.75 197.55085 L 159.69911 197.55085 C 160.0321 199.01724 158.73104 200.52767 155.79593 201.64991 C 150.52386 203.66572 141.97614 203.66572 136.70407 201.64991 C 133.76896 200.52767 132.4679 199.01724 132.80089 197.55085 L 132.75 197.55085 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_88">
+          <path d="M 146.25 87.75 C 133.10294 86.98529 122.22058 93.30882 122.22058 93.30882" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_87">
+          <path d="M 146.30882 83.30882 C 128.36765 83.30882 120.27941 89.77941 120.27941 89.77941" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_86">
+          <path d="M 146.30882 92.30882 C 134.10294 92.30882 126.45588 96.39706 126.45588 96.39706" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_85">
+          <path d="M 146.04668 114.32588 C 163.33713 114.32588 170.98418 107.98973 170.98418 107.98973" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_84">
+          <path d="M 145.98786 107.9844 C 164.07242 107.9844 172.0136 100.93091 172.0136 100.93091" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_83">
+          <path d="M 146.2647 161.05842 C 157.84823 161.05842 160.05411 156.22946 160.05411 156.22946" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_82">
+          <path d="M 146.25 152.04371 C 157.83353 152.04371 160.0394 147.21476 160.0394 147.21476" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_81">
+          <path d="M 146.50978 323.7838 C 179.87453 323.7838 182.05731 312.3153 182.05731 312.3153" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_80">
+          <path d="M 146.27598 179.0697 C 157.85951 179.0697 160.0654 174.24074 160.0654 174.24074" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_79">
+          <path d="M 146.26128 170.05499 C 157.8448 170.05499 160.05069 165.22603 160.05069 165.22603" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_78">
+          <path d="M 146.2647 237.94406 C 157.84823 237.94406 160.05411 233.1151 160.05411 233.1151" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_77">
+          <path d="M 146.25 228.92935 C 157.83353 228.92935 160.0394 224.1004 160.0394 224.1004" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_76">
+          <path d="M 146.27598 255.95534 C 157.85951 255.95534 160.0654 251.12638 160.0654 251.12638" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_75">
+          <path d="M 146.26128 246.94063 C 157.8448 246.94063 160.05069 242.11167 160.05069 242.11167" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_74">
+          <path d="M 146.52192 333.35563 C 182.16797 333.35563 184.5 321.103 184.5 321.103" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_73">
+          <path d="M 146.53825 343.6481 C 184.28081 343.6481 186.75 330.67482 186.75 330.67482" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_72">
+          <path d="M 146.55049 354.48106 C 185.86544 354.48106 188.4375 340.9673 188.4375 340.9673" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_71">
+          <path d="M 146.55865 365.67433 C 186.92186 365.67433 189.5625 351.80025 189.5625 351.80025" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="123.74502 173 364.50995 446" width="364.50995" height="446">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 123.74502 173 L 488.255 173 L 488.255 619 L 123.74502 619 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Engrailed_Heater_(2)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Engrailed Heater (2)</title>
+    <g id="Engrailed_Heater_(2)_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Line_69">
+        <line x1="306" y1="618.75" x2="306" y2="173.25" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_63">
+        <line x1="128.25" y1="393.62083" x2="483.75" y2="393.62083" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_73">
+        <line x1="441.995" y1="506.08593" x2="123.99502" y2="242.83593" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_75">
+        <line x1="170.00498" y1="506.08593" x2="488.005" y2="242.83593" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Engrailed_Heater_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_71">
+        <path d="M 306 180 C 356.4 224.22622 420.19974 247.27427 483.09356 247.1086 C 484.9979 261.7408 486 276.99366 486 292.87565 C 486 472.5192 408.988 570.5759 306 612 C 203.01202 570.5759 126 472.5192 126 292.87565 C 126 276.99366 127.00212 261.7408 128.90644 247.1086 C 191.80026 247.27427 255.6 224.22622 306 180 Z" fill="white"/>
+        <path d="M 306 180 C 356.4 224.22622 420.19974 247.27427 483.09356 247.1086 C 484.9979 261.7408 486 276.99366 486 292.87565 C 486 472.5192 408.988 570.5759 306 612 C 203.01202 570.5759 126 472.5192 126 292.87565 C 126 276.99366 127.00212 261.7408 128.90644 247.1086 C 191.80026 247.27427 255.6 224.22622 306 180 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

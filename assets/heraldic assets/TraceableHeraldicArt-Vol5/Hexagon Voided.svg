@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="36 90 292.5 254.24866" width="292.5" height="254.24866">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 90 L 328.5 90 L 328.5 344.24866 L 36 344.24866 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Hexagon_Voided" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Hexagon Voided</title>
+    <g id="Hexagon_Voided_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_22">
+        <path d="M 40.5 217.12433 L 111.375 339.82255 L 253.125 339.82255 L 324 217.12433 L 253.125 94.4261 L 111.375 94.4261 Z M 76.5 217.12433 L 129.375 125.58756 L 235.125 125.58756 L 288 217.12433 L 235.125 308.6611 L 129.375 308.6611 Z" fill="#f3f3f3"/>
+        <path d="M 40.5 217.12433 L 111.375 339.82255 L 253.125 339.82255 L 324 217.12433 L 253.125 94.4261 L 111.375 94.4261 Z M 76.5 217.12433 L 129.375 125.58756 L 235.125 125.58756 L 288 217.12433 L 235.125 308.6611 L 129.375 308.6611 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

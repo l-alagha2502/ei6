@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="81 63 63 351" width="63" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 81 63 L 144 63 L 144 414 L 81 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Grozing_Iron_(2)" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Grozing Iron (2)</title>
+    <g id="Grozing_Iron_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_769">
+          <path d="M 131.2683 113.37805 C 131.2683 80.012195 122.92683 67.5 102.07317 67.5 C 81.21951 67.5 85.39024 92.52439 85.39024 92.52439 C 85.39024 92.52439 102.07317 84.18293 106.2439 100.86585 C 110.41463 117.54878 93.73171 117.54878 93.73171 117.54878 C 93.73171 117.54878 93.73171 343.36083 93.73171 363.62195 C 93.73171 396.9878 102.07317 409.5 122.92683 409.5 C 143.78049 409.5 139.60976 384.4756 139.60976 384.4756 C 139.60976 384.4756 122.92683 392.81707 118.7561 376.13415 C 114.58537 359.4512 131.2683 359.4512 131.2683 359.4512 C 131.2683 359.4512 131.2683 135.67997 131.2683 113.37805 Z" fill="#f3f3f3"/>
+          <path d="M 131.2683 113.37805 C 131.2683 80.012195 122.92683 67.5 102.07317 67.5 C 81.21951 67.5 85.39024 92.52439 85.39024 92.52439 C 85.39024 92.52439 102.07317 84.18293 106.2439 100.86585 C 110.41463 117.54878 93.73171 117.54878 93.73171 117.54878 C 93.73171 117.54878 93.73171 343.36083 93.73171 363.62195 C 93.73171 396.9878 102.07317 409.5 122.92683 409.5 C 143.78049 409.5 139.60976 384.4756 139.60976 384.4756 C 139.60976 384.4756 122.92683 392.81707 118.7561 376.13415 C 114.58537 359.4512 131.2683 359.4512 131.2683 359.4512 C 131.2683 359.4512 131.2683 135.67997 131.2683 113.37805 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_768">
+          <line x1="102.07317" y1="125.89024" x2="102.07317" y2="330.2561" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_767">
+          <line x1="122.92683" y1="146.7439" x2="122.92683" y2="351.10976" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

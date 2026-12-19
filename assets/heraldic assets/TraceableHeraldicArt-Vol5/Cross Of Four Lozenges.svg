@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="36 63 292.5 292.5" width="292.5" height="292.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 63 L 328.5 63 L 328.5 355.5 L 36 355.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Of_Four_Lozenges" stroke-opacity="1" stroke-dasharray="none" fill-opacity="1" fill="none" stroke="none">
+    <title>Cross Of Four Lozenges</title>
+    <g id="Cross_Of_Four_Lozenges_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_16">
+        <path d="M 182.25 351 L 221.28024 280.125 L 182.25 209.25 L 143.21976 280.125 Z M 40.5 209.25 L 111.375 248.28024 L 182.25 209.25 L 111.375 170.21976 Z M 182.25 209.25 L 221.28024 138.375 L 182.25 67.5 L 143.21976 138.375 Z M 182.25 209.25 L 253.125 248.28024 L 324 209.25 L 253.125 170.21976 Z" fill="#f3f3f3"/>
+        <path d="M 182.25 351 L 221.28024 280.125 L 182.25 209.25 L 143.21976 280.125 Z M 40.5 209.25 L 111.375 248.28024 L 182.25 209.25 L 111.375 170.21976 Z M 182.25 209.25 L 221.28024 138.375 L 182.25 67.5 L 143.21976 138.375 Z M 182.25 209.25 L 253.125 248.28024 L 324 209.25 L 253.125 170.21976 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Chap__Ploy" stroke="none" stroke-opacity="1" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Chapé Ployé</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Chap__Ploy_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_4">
+        <text transform="translate(36 515)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11">Unequal field division. Must use two contrasting tinctures.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30">The central area is blazoned first, then the corners, as “</tspan>
+          <tspan font-family="Cochin" font-style="italic" font-size="12" fill="black" y="30">tincture</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" y="30"> chapé </tspan>
+          <tspan font-family="Cochin" font-style="italic" font-size="12" fill="black" y="30">tincture</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" y="30">.” Term is </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="44">French, suggesting the upper corners are “cloaked” or “mantled.” Corners are typically </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="58">not charged. Issues from sides of device and reaches the center chief. </tspan>
+        </text>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 401.3442 216.88632 C 401.43367 215.32305 401.47917 213.534 401.47917 211.5 C 401.47917 162.20794 401.4647 126.79166 401.4497 103.30492 C 401.4497 103.26809 401.44966 103.23128 401.44964 103.1945 C 401.46414 77.84265 401.47917 66.5 401.47917 66.5 L 401.41667 66.5 L 39.423514 66.5 L 39.361014 66.5 C 39.361014 66.5 39.376043 77.842655 39.39048 103.19452 C 39.390503 103.2313 39.390524 103.2681 39.390545 103.30494 C 39.375467 126.79167 39.361014 162.20795 39.361014 211.5 C 39.361014 213.534 39.40651 215.32305 39.49599 216.8863 C 40.613814 254.85668 53.259095 292.1377 64.988344 317.40446 C 68.71825 325.4393 64.35553 318.7592 67.5 324 C 67.5 324 130.5 292.5 171 234 C 208.58606 179.70902 218.53542 86.53024 220.4201 69.51778 C 222.30476 86.53026 232.25412 179.70903 269.84018 234 C 310.34018 292.5 373.25322 324 373.25322 324 C 376.3977 318.7592 372.12194 325.4393 375.85185 317.40444 C 387.5811 292.1377 399.17083 254.8566 401.3442 216.88632 Z" fill="#e1e1e1"/>
+        <path d="M 401.3442 216.88632 C 401.43367 215.32305 401.47917 213.534 401.47917 211.5 C 401.47917 162.20794 401.4647 126.79166 401.4497 103.30492 C 401.4497 103.26809 401.44966 103.23128 401.44964 103.1945 C 401.46414 77.84265 401.47917 66.5 401.47917 66.5 L 401.41667 66.5 L 39.423514 66.5 L 39.361014 66.5 C 39.361014 66.5 39.376043 77.842655 39.39048 103.19452 C 39.390503 103.2313 39.390524 103.2681 39.390545 103.30494 C 39.375467 126.79167 39.361014 162.20795 39.361014 211.5 C 39.361014 213.534 39.40651 215.32305 39.49599 216.8863 C 40.613814 254.85668 53.259095 292.1377 64.988344 317.40446 C 68.71825 325.4393 64.35553 318.7592 67.5 324 C 67.5 324 130.5 292.5 171 234 C 208.58606 179.70902 218.53542 86.53024 220.4201 69.51778 C 222.30476 86.53026 232.25412 179.70903 269.84018 234 C 310.34018 292.5 373.25322 324 373.25322 324 C 376.3977 318.7592 372.12194 325.4393 375.85185 317.40444 C 387.5811 292.1377 399.17083 254.8566 401.3442 216.88632 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

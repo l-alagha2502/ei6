@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Chevronelly_(of_6,_2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Chevronelly (of 6, 2)</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Chevronelly_(of_6,_2)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 543)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division. Must use two contrasting tinctures.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Source: Wernigerode Armorial. Artist unknown. (Folio 57v.)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_29">
+        <path d="M 39.413854 172.70477 C 39.415643 184.5335 39.41668 197.44917 39.41668 211.5 C 39.41668 224.61014 40.79376 237.9822 43.39513 251.4753 L 220.4201 159.97925 L 397.4575 251.4817 C 400.08664 237.9713 401.4792 224.59555 401.4792 211.5 C 401.4792 197.4672 401.478 184.55897 401.476 172.73042 L 220.4201 79.15098 Z" fill="#e1e1e1"/>
+        <path d="M 39.413854 172.70477 C 39.415643 184.5335 39.41668 197.44917 39.41668 211.5 C 39.41668 224.61014 40.79376 237.9822 43.39513 251.4753 L 220.4201 159.97925 L 397.4575 251.4817 C 400.08664 237.9713 401.4792 224.59555 401.4792 211.5 C 401.4792 197.4672 401.478 184.55897 401.476 172.73042 L 220.4201 79.15098 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_30">
+        <path d="M 66.413184 320.4066 C 76.31093 341.578 88.58348 362.4603 102.6414 382.5102 L 220.4201 321.6358 L 338.0303 382.4231 C 352.1026 362.3721 364.39726 341.49738 374.32165 320.35214 L 220.4201 240.80752 Z" fill="#e1e1e1"/>
+        <path d="M 66.413184 320.4066 C 76.31093 341.578 88.58348 362.4603 102.6414 382.5102 L 220.4201 321.6358 L 338.0303 382.4231 C 352.1026 362.3721 364.39726 341.49738 374.32165 320.35214 L 220.4201 240.80752 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_31">
+        <path d="M 149.23554 439.2561 C 171.33878 462.4464 195.46507 483.3235 220.32417 500.6979 C 245.1706 483.3206 269.30937 462.4058 291.4375 439.1697 L 220.4201 402.46407 Z" fill="#e1e1e1"/>
+        <path d="M 149.23554 439.2561 C 171.33878 462.4464 195.46507 483.3235 220.32417 500.6979 C 245.1706 483.3206 269.30937 462.4058 291.4375 439.1697 L 220.4201 402.46407 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

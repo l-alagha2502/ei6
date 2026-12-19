@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="30.555295 54.56075 325.8894 309.93925" width="325.8894" height="309.93925">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 166.88515 159.71385 L 112.37623 114.23367 L 138.78627 180.12888 L 30.555295 172.94701 L 122.3374 230.75333 L 62.23899 268.54024 L 133.07021 263.78554 L 92.79463 364.5 L 176.13394 295.07317 L 193.5 363.90695 L 210.86606 295.07317 L 294.20537 364.5 L 253.9298 263.78554 L 324.761 268.54024 L 264.6626 230.75333 L 356.4447 172.94701 L 248.21373 180.12888 L 274.62377 114.23367 L 220.11485 159.71385 L 193.5 54.56075 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mullet_of_5_Greater_and_5_Lesser_Points" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Mullet of 5 Greater and 5 Lesser Points</title>
+    <g id="Mullet_of_5_Greater_and_5_Lesser_Points_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_18">
+        <path d="M 168.33453 162.42673 L 116.79402 119.42328 L 141.76584 181.73001 L 39.428844 174.93925 L 126.21273 229.59758 L 69.387125 265.32672 L 136.36106 260.83095 L 98.27879 356.06075 L 177.07965 290.41473 L 193.5 355.5 L 209.92035 290.41473 L 288.7212 356.06075 L 250.63894 260.83095 L 317.61288 265.32672 L 260.78727 229.59758 L 347.57116 174.93925 L 245.23416 181.73001 L 270.20598 119.42328 L 218.66547 162.42673 L 193.5 63 Z" fill="#f3f3f3"/>
+        <path d="M 168.33453 162.42673 L 116.79402 119.42328 L 141.76584 181.73001 L 39.428844 174.93925 L 126.21273 229.59758 L 69.387125 265.32672 L 136.36106 260.83095 L 98.27879 356.06075 L 177.07965 290.41473 L 193.5 355.5 L 209.92035 290.41473 L 288.7212 356.06075 L 250.63894 260.83095 L 317.61288 265.32672 L 260.78727 229.59758 L 347.57116 174.93925 L 245.23416 181.73001 L 270.20598 119.42328 L 218.66547 162.42673 L 193.5 63 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

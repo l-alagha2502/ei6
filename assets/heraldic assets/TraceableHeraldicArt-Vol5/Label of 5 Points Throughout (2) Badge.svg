@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 62 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 62 L 753.4375 62 L 753.4375 389.9375 L 425.5 389.9375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Label_of_5_Points_Throughout_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Label of 5 Points Throughout (2)</title>
+    <g id="Label_of_5_Points_Throughout_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_11">
+        <path d="M 461.0282 115.56264 L 448.8266 170.4696 L 484.54923 170.4696 L 472.3477 115.56264 L 522.4264 115.56264 L 510.22485 170.4696 L 545.94745 170.4696 L 533.7459 115.56264 L 583.8246 115.56264 L 571.6231 170.4696 L 607.3457 170.4696 L 595.1441 115.56264 L 645.22284 115.56264 L 633.0213 170.4696 L 668.7439 170.4696 L 656.54235 115.56264 L 706.6211 115.56264 L 694.4195 170.4696 L 730.1421 170.4696 L 717.9406 115.56264 L 752.46875 115.56264 L 752.46875 102.16667 L 426.5 102.16667 L 426.5 115.56264 Z" fill="#f3f3f3"/>
+        <path d="M 461.0282 115.56264 L 448.8266 170.4696 L 484.54923 170.4696 L 472.3477 115.56264 L 522.4264 115.56264 L 510.22485 170.4696 L 545.94745 170.4696 L 533.7459 115.56264 L 583.8246 115.56264 L 571.6231 170.4696 L 607.3457 170.4696 L 595.1441 115.56264 L 645.22284 115.56264 L 633.0213 170.4696 L 668.7439 170.4696 L 656.54235 115.56264 L 706.6211 115.56264 L 694.4195 170.4696 L 730.1421 170.4696 L 717.9406 115.56264 L 752.46875 115.56264 L 752.46875 102.16667 L 426.5 102.16667 L 426.5 115.56264 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_13">
+        <line x1="427.5" y1="64.125" x2="420.75" y2="57.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_12">
+        <line x1="589.5" y1="64.125" x2="589.5" y2="55.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="751.5" y1="64.125" x2="758.25" y2="57.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="420.75" y1="394.875" x2="427.5" y2="388.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="758.25" y1="394.875" x2="751.5" y2="388.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="589.5" y1="397.125" x2="589.5" y2="388.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="427.5" y1="226.125" x2="418.5" y2="226.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="760.5" y1="226.125" x2="751.5" y2="226.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_5">
+        <rect x="426.5" y="63.125" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

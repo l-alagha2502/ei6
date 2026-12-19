@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Gyronny_of_3_Arrondi_(4)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Gyronny of 3 Arrondi (4)</title>
+    <g id="Fields_1_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Gyronny_of_3_Arrondi_(4)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 515)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Threefold field division. One tincture must have good contrast with its neighbors.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="25" xml:space="preserve">Similar to “per pall arrondi,” sometimes blazoned “tierced in gyrons </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="39" xml:space="preserve">arrondi,” or in German “</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" y="39" xml:space="preserve">Schneckendreipass</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" y="39" xml:space="preserve">” (snail-three-parted).</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="58" xml:space="preserve">Source: A System of Heraldry. Artist unknown. (Page 20.)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_26">
+        <path d="M 347.55033 368.3104 C 278.01943 402.95923 213.75143 365.19195 194.0326 325.62404 C 169.149 275.69245 220.32093 247.49346 220.32093 247.49346 L 220.47128 245.00473 C 219.93564 233.79424 214.74887 188.66936 166.01058 185.67948 C 123.72126 183.08522 62.405516 216.75334 53.18507 287.8148 C 81.01196 368.90024 147.52588 449.81805 220.32417 500.6979 C 268.5857 466.9443 314.1772 419.8443 347.55033 368.3104 Z" fill="#ccc"/>
+        <path d="M 347.55033 368.3104 C 278.01943 402.95923 213.75143 365.19195 194.0326 325.62404 C 169.149 275.69245 220.32093 247.49346 220.32093 247.49346 L 220.47128 245.00473 C 219.93564 233.79424 214.74887 188.66936 166.01058 185.67948 C 123.72126 183.08522 62.405516 216.75334 53.18507 287.8148 C 81.01196 368.90024 147.52588 449.81805 220.32417 500.6979 C 268.5857 466.9443 314.1772 419.8443 347.55033 368.3104 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+      <g id="Graphic_27">
+        <path d="M 242.6756 66.5 C 326.11294 106.50021 327.7834 191.2626 301.21714 231.38398 C 270.41692 277.8996 220.4099 247.68292 220.4099 247.68292 L 218.17942 248.79707 C 208.73868 254.8662 172.25277 281.9205 194.0326 325.62404 C 213.75143 365.19195 278.01943 402.95923 347.55033 368.3104 C 380.45287 317.50313 401.4792 262.3861 401.4792 211.5 C 401.4792 109 401.4167 66.5 401.4167 66.5 Z" fill="#e1e1e1"/>
+        <path d="M 242.6756 66.5 C 326.11294 106.50021 327.7834 191.2626 301.21714 231.38398 C 270.41692 277.8996 220.4099 247.68292 220.4099 247.68292 L 218.17942 248.79707 C 208.73868 254.8662 172.25277 281.9205 194.0326 325.62404 C 213.75143 365.19195 278.01943 402.95923 347.55033 368.3104 C 380.45287 317.50313 401.4792 262.3861 401.4792 211.5 C 401.4792 109 401.4167 66.5 401.4167 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

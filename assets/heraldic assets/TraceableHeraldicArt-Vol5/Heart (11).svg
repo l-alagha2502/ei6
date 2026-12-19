@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="36 81 292.5 315" width="292.5" height="315">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 81 L 328.5 81 L 328.5 347.53846 L 288 396 L 36 396 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Heart_(11)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Heart (11)</title>
+    <g id="Heart_(11)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_53">
+        <path d="M 182.25003 132.74824 C 157.08962 59.24076 38.79116 66.78228 38.255108 174.30696 C 37.719056 234.78922 79.48795 271.6562 111.70328 295.61573 C 142.84376 318.69862 173.67621 357.032 182.25003 393.3 C 191.79232 357.2769 223.80326 317.53176 252.7968 294.44887 C 284.47607 269.02927 326.781 233.03594 326.24496 174.30696 C 325.7089 65.90564 206.54654 58.266605 182.25003 132.74824 Z" fill="#f3f3f3"/>
+        <path d="M 182.25003 132.74824 C 157.08962 59.24076 38.79116 66.78228 38.255108 174.30696 C 37.719056 234.78922 79.48795 271.6562 111.70328 295.61573 C 142.84376 318.69862 173.67621 357.032 182.25003 393.3 C 191.79232 357.2769 223.80326 317.53176 252.7968 294.44887 C 284.47607 269.02927 326.781 233.03594 326.24496 174.30696 C 325.7089 65.90564 206.54654 58.266605 182.25003 132.74824 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Fess_Raguly" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Fess Raguly</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Fess_Raguly_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_3">
+        <path d="M 426.5 242.875 L 426.5 392.46875 L 752.46875 392.46875 L 752.46875 242.875 L 739.46875 242.875 L 726.1875 211 L 710.25 211 L 694.3125 211 L 707.59375 242.875 L 675.71875 242.875 L 662.4375 211 L 646.5 211 L 630.5625 211 L 643.84375 242.875 L 611.96875 242.875 L 598.6875 211 L 582.75 211 L 566.8125 211 L 580.09375 242.875 L 548.21875 242.875 L 534.9375 211 L 519 211 L 503.0625 211 L 516.34375 242.875 L 484.46875 242.875 L 471.1875 211 L 455.25 211 L 439.3125 211 L 452.59375 242.875 Z" fill="#e1e1e1"/>
+        <path d="M 426.5 242.875 L 426.5 392.46875 L 752.46875 392.46875 L 752.46875 242.875 L 739.46875 242.875 L 726.1875 211 L 710.25 211 L 694.3125 211 L 707.59375 242.875 L 675.71875 242.875 L 662.4375 211 L 646.5 211 L 630.5625 211 L 643.84375 242.875 L 611.96875 242.875 L 598.6875 211 L 582.75 211 L 566.8125 211 L 580.09375 242.875 L 548.21875 242.875 L 534.9375 211 L 519 211 L 503.0625 211 L 516.34375 242.875 L 484.46875 242.875 L 471.1875 211 L 455.25 211 L 439.3125 211 L 452.59375 242.875 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

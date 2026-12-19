@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="85.5 63 193.5 324" width="193.5" height="324">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 85.5 63 L 279 63 L 279 361.45673 L 279 387 L 85.5 387 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Phial_(2)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Phial (2)</title>
+    <g id="Phial_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_750">
+        <g id="Graphic_759">
+          <path d="M 187.10156 127.96877 L 177.39844 127.96877 L 138.58594 127.96877 C 138.58594 127.96877 153.14063 142.52345 153.14063 161.9297 C 153.14063 181.33595 90.07032 254.10938 90.07032 302.625 C 90.07032 351.14063 128.88282 380.25 182.25 380.25 C 235.61718 380.25 274.42968 351.14063 274.42968 302.625 C 274.42968 254.10938 211.35937 181.33595 211.35937 161.9297 C 211.35937 142.52345 225.91406 127.96877 225.91406 127.96877 Z" fill="#f3f3f3"/>
+          <path d="M 187.10156 127.96877 L 177.39844 127.96877 L 138.58594 127.96877 C 138.58594 127.96877 153.14063 142.52345 153.14063 161.9297 C 153.14063 181.33595 90.07032 254.10938 90.07032 302.625 C 90.07032 351.14063 128.88282 380.25 182.25 380.25 C 235.61718 380.25 274.42968 351.14063 274.42968 302.625 C 274.42968 254.10938 211.35937 181.33595 211.35937 161.9297 C 211.35937 142.52345 225.91406 127.96877 225.91406 127.96877 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_758">
+          <ellipse cx="182.25" cy="108.56252" rx="70.3477290880535" ry="38.8125595927824" fill="#f3f3f3"/>
+          <ellipse cx="182.25" cy="108.56252" rx="70.3477290880535" ry="38.8125595927824" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_757">
+          <ellipse cx="182.25" cy="103.71095" rx="67.9219792873692" ry="33.9609896436846" fill="#f3f3f3"/>
+          <ellipse cx="182.25" cy="103.71095" rx="67.9219792873692" ry="33.9609896436846" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_756">
+          <ellipse cx="182.25" cy="103.71095" rx="38.8125595927824" ry="14.5547098472934" fill="#e1e1e1"/>
+          <ellipse cx="182.25" cy="103.71095" rx="38.8125595927824" ry="14.5547098472934" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_755">
+          <line x1="162.90327" y1="91.0501" x2="177.39844" y2="118.4004" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_754">
+          <line x1="175.7912" y1="89.19544" x2="191.2793" y2="117.86134" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_753">
+          <line x1="191.01398" y1="90.25094" x2="204.48282" y2="115.42066" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_752">
+          <line x1="151.07252" y1="94.86361" x2="162.72892" y2="116.62463" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_751">
+          <line x1="206.18667" y1="92.71963" x2="215.78061" y2="110.60175" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

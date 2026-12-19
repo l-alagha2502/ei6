@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="67.5 63 90 351" width="90" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 67.5 63 L 157.5 63 L 157.5 414 L 67.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Coulter_(2)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Coulter (2)</title>
+    <g id="Coulter_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_766">
+        <path d="M 138.31081 65.25 L 155.47333 408.5003 C 155.47333 408.5003 127.58424 417.08155 95.40453 406.355 C 95.40453 408.5003 106.1311 344.14086 106.1311 344.14086 L 69.660754 339.85023 C 69.660754 339.85023 67.51544 234.72983 80.38733 183.24229 C 93.25921 131.75474 138.31081 65.25 138.31081 65.25 Z" fill="#f3f3f3"/>
+        <path d="M 138.31081 65.25 L 155.47333 408.5003 C 155.47333 408.5003 127.58424 417.08155 95.40453 406.355 C 95.40453 408.5003 106.1311 344.14086 106.1311 344.14086 L 69.660754 339.85023 C 69.660754 339.85023 67.51544 234.72983 80.38733 183.24229 C 93.25921 131.75474 138.31081 65.25 138.31081 65.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

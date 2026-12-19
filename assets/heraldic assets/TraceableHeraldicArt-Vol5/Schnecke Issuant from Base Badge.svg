@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 62 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 62 L 753.4375 62 L 753.4375 389.9375 L 425.5 389.9375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Schnecke_Issuant_from_Base" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Schnecke Issuant from Base</title>
+    <g id="Schnecke_Issuant_from_Base_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_4">
+        <path d="M 752.46875 388.6167 C 736.8004 384.0147 709.8667 374.8 716.875 353.45833 L 717.15135 352.6852 C 728.24465 311.9978 730.94335 264.16063 714.64425 219.84766 C 693.71035 162.93391 636.933 147.29084 603.5294 153.19528 C 588.0244 155.62184 576.0944 166.0535 566.0985 175.43816 C 553.0252 191.18204 547.6091 212.46622 555.7705 231.2762 C 568.55735 260.74657 597.1499 253.57928 601.9478 244.88317 C 604.2874 240.6426 605.80316 235.74755 602.0163 231.4489 C 597.6242 226.9731 593.769 226.90955 591.6079 226.63319 C 591.3993 226.1989 593.0364 229.94127 594.6178 232.055 C 598.2625 237.29815 588.9477 240.07662 583.45725 238.53704 C 577.3346 236.8202 560.345 209.86615 586.38745 199.5674 C 612.4299 189.26865 645.34376 210.17203 653.3867 242.09587 C 661.4296 274.0197 646.5105 328.34857 601.0519 357.3334 C 555.9755 386.0746 486.899 383.0282 428.9708 389.09375 L 752.46875 389.09375 Z" fill="#f3f3f3"/>
+        <path d="M 752.46875 388.6167 C 736.8004 384.0147 709.8667 374.8 716.875 353.45833 L 717.15135 352.6852 C 728.24465 311.9978 730.94335 264.16063 714.64425 219.84766 C 693.71035 162.93391 636.933 147.29084 603.5294 153.19528 C 588.0244 155.62184 576.0944 166.0535 566.0985 175.43816 C 553.0252 191.18204 547.6091 212.46622 555.7705 231.2762 C 568.55735 260.74657 597.1499 253.57928 601.9478 244.88317 C 604.2874 240.6426 605.80316 235.74755 602.0163 231.4489 C 597.6242 226.9731 593.769 226.90955 591.6079 226.63319 C 591.3993 226.1989 593.0364 229.94127 594.6178 232.055 C 598.2625 237.29815 588.9477 240.07662 583.45725 238.53704 C 577.3346 236.8202 560.345 209.86615 586.38745 199.5674 C 612.4299 189.26865 645.34376 210.17203 653.3867 242.09587 C 661.4296 274.0197 646.5105 328.34857 601.0519 357.3334 C 555.9755 386.0746 486.899 383.0282 428.9708 389.09375 L 752.46875 389.09375 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_13">
+        <line x1="427.5" y1="64.125" x2="420.75" y2="57.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_12">
+        <line x1="589.5" y1="64.125" x2="589.5" y2="55.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="751.5" y1="64.125" x2="758.25" y2="57.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="420.75" y1="394.875" x2="427.5" y2="388.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="758.25" y1="394.875" x2="751.5" y2="388.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="589.5" y1="397.125" x2="589.5" y2="388.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="427.5" y1="226.125" x2="418.5" y2="226.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="760.5" y1="226.125" x2="751.5" y2="226.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_5">
+        <rect x="426.5" y="63.125" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

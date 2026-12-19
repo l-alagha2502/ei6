@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="63 61.96348 292.5 238.5" width="292.5" height="238.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 61.96348 L 355.5 61.96348 L 355.5 300.46348 L 63 300.46348 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Linden_Leaf_Inverted" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Linden Leaf Inverted</title>
+    <g id="Linden_Leaf_Inverted_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_25">
+        <g id="Graphic_27">
+          <path d="M 210.1205 295.2419 C 191.91058 231.50723 68.219924 252.23106 65.3059 154.89165 C 62.391875 57.55224 174.22327 43.26139 209.847 103.6763 C 232.1428 49.8256 353.25 48.203534 353.25 149.20105 C 353.25 250.19858 237.43534 231.50723 210.1205 295.2419 Z" fill="#f3f3f3"/>
+          <path d="M 210.1205 295.2419 C 191.91058 231.50723 68.219924 252.23106 65.3059 154.89165 C 62.391875 57.55224 174.22327 43.26139 209.847 103.6763 C 232.1428 49.8256 353.25 48.203534 353.25 149.20105 C 353.25 250.19858 237.43534 231.50723 210.1205 295.2419 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_26">
+          <path d="M 209.9446 103.49062 C 209.9446 103.49062 222.14943 136.65653 209.9446 167.22528" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

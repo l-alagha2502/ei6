@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="36 369 144 144" width="144" height="144">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 369 L 180 369 L 180 513 L 36 513 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Octagram_(3)" stroke-dasharray="none" fill-opacity="1" stroke-opacity="1" fill="none" stroke="none">
+    <title>Octagram (3)</title>
+    <g id="Octagram_(3)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_157">
+        <rect x="36" y="369" width="144" height="144" fill="#f3f3f3"/>
+      </g>
+      <g id="Graphic_311">
+        <path d="M 108 369 L 86.84586 389.9294 L 57.08831 390.0883 L 56.92939 419.84586 L 36 441 L 56.92939 462.15414 L 57.08831 491.9117 L 86.84586 492.0706 L 108 513 L 129.15414 492.0706 L 158.91169 491.9117 L 159.07061 462.15414 L 180 441 L 159.07061 419.84586 L 158.91169 390.0883 L 129.15414 389.9294 Z M 108 405 L 118.57707 415.4647 L 133.45584 415.54416 L 133.5353 430.42293 L 144 441 L 133.5353 451.57707 L 133.45584 466.45584 L 118.57707 466.5353 L 108 477 L 97.42293 466.5353 L 82.54416 466.45584 L 82.46469 451.57707 L 72 441 L 82.46469 430.42293 L 82.54416 415.54416 L 97.42293 415.4647 Z" fill="#e1e1e1"/>
+        <path d="M 108 369 L 86.84586 389.9294 L 57.08831 390.0883 L 56.92939 419.84586 L 36 441 L 56.92939 462.15414 L 57.08831 491.9117 L 86.84586 492.0706 L 108 513 L 129.15414 492.0706 L 158.91169 491.9117 L 159.07061 462.15414 L 180 441 L 159.07061 419.84586 L 158.91169 390.0883 L 129.15414 389.9294 Z M 108 405 L 118.57707 415.4647 L 133.45584 415.54416 L 133.5353 430.42293 L 144 441 L 133.5353 451.57707 L 133.45584 466.45584 L 118.57707 466.5353 L 108 477 L 97.42293 466.5353 L 82.54416 466.45584 L 82.46469 451.57707 L 72 441 L 82.46469 430.42293 L 82.54416 415.54416 L 97.42293 415.4647 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_312">
+        <path d="M 108 429.0469 L 119.95312 441 L 108 452.9531 L 96.04687 441 Z" fill="#e1e1e1"/>
+        <path d="M 108 429.0469 L 119.95312 441 L 108 452.9531 L 96.04687 441 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_325">
+        <path d="M 36 380.9997 L 47.9997 369 L 36 369 Z" fill="black"/>
+      </g>
+      <g id="Graphic_324">
+        <path d="M 36 379.49974 L 46.49974 369 L 36 369 Z" fill="#e1e1e1"/>
+      </g>
+      <g id="Graphic_322">
+        <path d="M 180 380.9997 L 168.0003 369 L 180 369 Z" fill="black"/>
+      </g>
+      <g id="Graphic_321">
+        <path d="M 180 379.49974 L 169.50026 369 L 180 369 Z" fill="#e1e1e1"/>
+      </g>
+      <g id="Graphic_319">
+        <path d="M 36 501.0003 L 47.9997 513 L 36 513 Z" fill="black"/>
+      </g>
+      <g id="Graphic_318">
+        <path d="M 36 502.50026 L 46.49974 513 L 36 513 Z" fill="#e1e1e1"/>
+      </g>
+      <g id="Graphic_316">
+        <path d="M 180 501.0003 L 168.0003 513 L 180 513 Z" fill="black"/>
+      </g>
+      <g id="Graphic_315">
+        <path d="M 180 502.50026 L 169.50026 513 L 180 513 Z" fill="#e1e1e1"/>
+      </g>
+    </g>
+  </g>
+</svg>

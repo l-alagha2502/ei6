@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="36 222.75 540 139.5" width="540" height="139.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 222.75 L 576 222.75 L 576 362.25 L 36 362.25 Z"/>
+    </clipPath>
+    <clipPath id="inner_stroke_clip_path">
+      <path d="M 38.671875 225.73047 L 522.15985 251.97254 C 522.15985 251.97254 573.3281 250.79248 573.3281 292.5625 C 573.3281 334.3325 523.2041 332.99165 523.2041 332.99165 L 38.671875 359.39453 Z"/>
+    </clipPath>
+    <clipPath id="inner_stroke_clip_path_3">
+      <path d="M 38.171875 226.23047 L 521.65985 252.47254 C 521.65985 252.47254 572.8281 251.29248 572.8281 293.0625 C 572.8281 334.8325 522.7041 333.49165 522.7041 333.49165 L 38.171875 359.89453 Z"/>
+    </clipPath>
+    <clipPath id="inner_stroke_clip_path_4">
+      <path d="M 38.421875 225.10547 L 521.90985 251.34754 C 521.90985 251.34754 573.0781 250.16748 573.0781 291.9375 C 573.0781 333.7075 522.9541 332.36665 522.9541 332.36665 L 38.421875 358.76953 Z"/>
+    </clipPath>
+    <clipPath id="inner_stroke_clip_path_5">
+      <path d="M 39.171875 226.23047 L 522.65985 252.47254 C 522.65985 252.47254 573.8281 251.29248 573.8281 293.0625 C 573.8281 334.8325 523.7041 333.49165 523.7041 333.49165 L 39.171875 359.89453 Z"/>
+    </clipPath>
+    <clipPath id="inner_stroke_clip_path_6">
+      <path d="M 39.171875 225.73047 L 522.65985 251.97254 C 522.65985 251.97254 573.8281 250.79248 573.8281 292.5625 C 573.8281 334.3325 523.7041 332.99165 523.7041 332.99165 L 39.171875 359.39453 Z"/>
+    </clipPath>
+    <clipPath id="outer_stroke_clip_path">
+      <path d="M 36 222.75 L 576 222.75 L 576 362.25 L 36 362.25 Z M 38.671875 225.73047 L 38.671875 359.39453 L 523.2041 332.99165 C 523.2041 332.99165 573.3281 334.3325 573.3281 292.5625 C 573.3281 250.79248 522.15985 251.97254 522.15985 251.97254 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Standards" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Standards</title>
+    <g id="Standards_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Group_13">
+        <g id="Graphic_21">
+          <path d="M 38.671875 225.73047 L 522.15985 251.97254 C 522.15985 251.97254 573.3281 250.79248 573.3281 292.5625 C 573.3281 334.3325 523.2041 332.99165 523.2041 332.99165 L 38.671875 359.39453 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="14" clip-path="url(#inner_stroke_clip_path)"/>
+        </g>
+        <g id="Graphic_20">
+          <path d="M 38.671875 225.73047 L 522.15985 251.97254 C 522.15985 251.97254 573.3281 250.79248 573.3281 292.5625 C 573.3281 334.3325 523.2041 332.99165 523.2041 332.99165 L 38.671875 359.39453 Z" stroke="#f3f3f3" stroke-linecap="round" stroke-linejoin="round" stroke-width="12" clip-path="url(#inner_stroke_clip_path)"/>
+        </g>
+        <g id="Graphic_19">
+          <path d="M 38.171875 226.23047 L 521.65985 252.47254 C 521.65985 252.47254 572.8281 251.29248 572.8281 293.0625 C 572.8281 334.8325 522.7041 333.49165 522.7041 333.49165 L 38.171875 359.89453 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="24.0,24.0" stroke-width="12" clip-path="url(#inner_stroke_clip_path_3)"/>
+        </g>
+        <g id="Graphic_18">
+          <path d="M 38.421875 225.10547 L 521.90985 251.34754 C 521.90985 251.34754 573.0781 250.16748 573.0781 291.9375 C 573.0781 333.7075 522.9541 332.36665 522.9541 332.36665 L 38.421875 358.76953 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="24.0,24.0" stroke-width="12" clip-path="url(#inner_stroke_clip_path_4)"/>
+        </g>
+        <g id="Graphic_17">
+          <path d="M 39.171875 226.23047 L 522.65985 252.47254 C 522.65985 252.47254 573.8281 251.29248 573.8281 293.0625 C 573.8281 334.8325 523.7041 333.49165 523.7041 333.49165 L 39.171875 359.89453 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="24.0,24.0" stroke-width="12" clip-path="url(#inner_stroke_clip_path_5)"/>
+        </g>
+        <g id="Graphic_16">
+          <title>Bézier</title>
+          <path d="M 39.171875 225.73047 L 522.65985 251.97254 C 522.65985 251.97254 573.8281 250.79248 573.8281 292.5625 C 573.8281 334.3325 523.7041 332.99165 523.7041 332.99165 L 39.171875 359.39453 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="24.0,24.0" stroke-width="12" clip-path="url(#inner_stroke_clip_path_6)"/>
+        </g>
+        <g id="Graphic_15">
+          <title>Bézier</title>
+          <path d="M 38.671875 225.73047 L 522.15985 251.97254 C 522.15985 251.97254 573.3281 250.79248 573.3281 292.5625 C 573.3281 334.3325 523.2041 332.99165 523.2041 332.99165 L 38.671875 359.39453 Z" stroke="white" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="24.0,24.0" stroke-width="12" clip-path="url(#inner_stroke_clip_path)"/>
+        </g>
+        <g id="Graphic_14">
+          <path d="M 38.671875 225.73047 L 522.15985 251.97254 C 522.15985 251.97254 573.3281 250.79248 573.3281 292.5625 C 573.3281 334.3325 523.2041 332.99165 523.2041 332.99165 L 38.671875 359.39453 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" clip-path="url(#outer_stroke_clip_path)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

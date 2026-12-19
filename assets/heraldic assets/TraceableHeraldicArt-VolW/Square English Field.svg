@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="119.85714 188 372.2857 434" width="372.2857" height="434">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 119.85714 188 L 492.14286 188 L 492.14286 622 L 119.85714 622 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Square_English" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Square English</title>
+    <g id="Square_English_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_47">
+        <path d="M 120.85714 189 L 491.14286 189 C 491.14286 189 491.14286 470.14286 491.14286 525 C 491.14286 607.2857 349.2 518.14286 306 621 C 268.97143 518.14286 120.85714 607.2857 120.85714 525 C 120.85714 463.2857 120.85714 189 120.85714 189 Z" fill="white"/>
+        <path d="M 120.85714 189 L 491.14286 189 C 491.14286 189 491.14286 470.14286 491.14286 525 C 491.14286 607.2857 349.2 518.14286 306 621 C 268.97143 518.14286 120.85714 607.2857 120.85714 525 C 120.85714 463.2857 120.85714 189 120.85714 189 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

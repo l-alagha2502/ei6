@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Chevronelly_And_Per_Pale" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Chevronelly And Per Pale</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Chevronelly_And_Per_Pale_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_16">
+        <path d="M 752.46875 120.21875 L 752.46875 66.5 L 698.75 66.5 Z M 752.46875 187.71875 L 631.25 66.5 L 589.625 66.5 L 589.625 92.375 L 752.46875 255.21875 Z M 752.46875 322.71875 L 589.625 159.875 L 589.625 227.375 L 752.46875 390.21875 Z M 687.21875 392.46875 L 589.625 294.875 L 589.625 362.375 L 619.71875 392.46875 Z" fill="#e1e1e1"/>
+        <path d="M 752.46875 120.21875 L 752.46875 66.5 L 698.75 66.5 Z M 752.46875 187.71875 L 631.25 66.5 L 589.625 66.5 L 589.625 92.375 L 752.46875 255.21875 Z M 752.46875 322.71875 L 589.625 159.875 L 589.625 227.375 L 752.46875 390.21875 Z M 687.21875 392.46875 L 589.625 294.875 L 589.625 362.375 L 619.71875 392.46875 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_13">
+        <path d="M 426.5 120.25 L 426.5 187.75 L 547.75 66.5 L 480.25 66.5 Z M 426.5 255.25 L 426.5 322.75 L 589.5 159.75 L 589.625 159.875 L 589.625 92.375 L 589.5 92.25 Z M 426.5 390.25 L 426.5 392.46875 L 491.78125 392.46875 L 589.5 294.75 L 589.625 294.875 L 589.625 227.375 L 589.5 227.25 Z M 559.28125 392.46875 L 589.625 392.46875 L 589.625 362.375 L 589.5 362.25 Z" fill="#e1e1e1"/>
+        <path d="M 426.5 120.25 L 426.5 187.75 L 547.75 66.5 L 480.25 66.5 Z M 426.5 255.25 L 426.5 322.75 L 589.5 159.75 L 589.625 159.875 L 589.625 92.375 L 589.5 92.25 Z M 426.5 390.25 L 426.5 392.46875 L 491.78125 392.46875 L 589.5 294.75 L 589.625 294.875 L 589.625 227.375 L 589.5 227.25 Z M 559.28125 392.46875 L 589.625 392.46875 L 589.625 362.375 L 589.5 362.25 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

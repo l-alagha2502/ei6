@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="27 72 342 342" width="342" height="342">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 198 72 L 244.18552 196.81448 L 369 243 L 244.18552 289.18552 L 198 414 L 151.81448 289.18552 L 27 243 L 151.81448 196.81448 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mullet_of_4_Points" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Mullet of 4 Points</title>
+    <g id="Mullet_of_4_Points_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_17">
+        <path d="M 198 81 L 241.7547 199.2453 L 360 243 L 241.7547 286.7547 L 198 405 L 154.2453 286.7547 L 36 243 L 154.2453 199.2453 Z" fill="#f3f3f3"/>
+        <path d="M 198 81 L 241.7547 199.2453 L 360 243 L 241.7547 286.7547 L 198 405 L 154.2453 286.7547 L 36 243 L 154.2453 199.2453 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

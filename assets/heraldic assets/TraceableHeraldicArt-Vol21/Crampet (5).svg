@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="54 65.25 256.5 346.5" width="256.5" height="346.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 54 65.25 L 310.5 65.25 L 310.5 358.4423 L 274.9846 411.75 L 54 411.75 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Crampet_(5)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Crampet (5)</title>
+    <g id="Crampet_(5)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_57">
+        <g id="Graphic_59">
+          <ellipse cx="182.25" cy="377.53657" rx="29.6820112438487" ry="28.1198001257514" fill="#f3f3f3"/>
+          <ellipse cx="182.25" cy="377.53657" rx="29.6820112438487" ry="28.1198001257514" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_58">
+          <path d="M 182.24948 284.55622 C 100.5815 284.5543 69.59798 71.34368 69.59798 71.34368 C 69.59798 71.34368 13.89501 364.49896 182.01718 365.03815 C 182.01747 365.0384 182.01775 365.03865 182.01804 365.0389 C 182.0974 365.0389 182.40661 365.0389 182.48202 365.0389 C 350.60504 364.49896 294.90208 71.34368 294.90208 71.34368 C 294.90208 71.34368 263.91855 284.5543 182.25058 284.55622 Z" fill="#f3f3f3"/>
+          <path d="M 182.24948 284.55622 C 100.5815 284.5543 69.59798 71.34368 69.59798 71.34368 C 69.59798 71.34368 13.89501 364.49896 182.01718 365.03815 C 182.01747 365.0384 182.01775 365.03865 182.01804 365.0389 C 182.0974 365.0389 182.40661 365.0389 182.48202 365.0389 C 350.60504 364.49896 294.90208 71.34368 294.90208 71.34368 C 294.90208 71.34368 263.91855 284.5543 182.25058 284.55622 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

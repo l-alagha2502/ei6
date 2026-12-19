@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="36 369 144 144" width="144" height="144">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 369 L 180 369 L 180 513 L 36 513 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Lozenges_(3)" stroke-dasharray="none" fill-opacity="1" stroke-opacity="1" fill="none" stroke="none">
+    <title>Lozenges (3)</title>
+    <g id="Lozenges_(3)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_157">
+        <rect x="36" y="369" width="144" height="144" fill="#f3f3f3"/>
+      </g>
+      <g id="Graphic_156">
+        <path d="M 108 393.04688 L 155.95312 441 L 108 488.9531 L 60.046875 441 Z" fill="#e1e1e1"/>
+        <path d="M 108 393.04688 L 155.95312 441 L 108 488.9531 L 60.046875 441 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Group_304">
+        <g id="Graphic_293">
+          <path d="M 36 418.21875 L 85.21875 369 L 36 369 Z" fill="black"/>
+        </g>
+        <g id="Graphic_286">
+          <path d="M 36 417.09375 L 84.09375 369 L 36 369 Z" fill="#e1e1e1"/>
+        </g>
+      </g>
+      <g id="Group_299">
+        <g id="Graphic_297">
+          <path d="M 130.78125 369 L 180 418.21875 L 180 369 Z" fill="black"/>
+        </g>
+        <g id="Graphic_298">
+          <path d="M 131.90625 369 L 180 417.09375 L 180 369 Z" fill="#e1e1e1"/>
+        </g>
+      </g>
+      <g id="Group_305">
+        <g id="Graphic_307">
+          <path d="M 36 463.78125 L 85.21875 513 L 36 513 Z" fill="black"/>
+        </g>
+        <g id="Graphic_306">
+          <path d="M 36 464.90625 L 84.09375 513 L 36 513 Z" fill="#e1e1e1"/>
+        </g>
+      </g>
+      <g id="Group_308">
+        <g id="Graphic_310">
+          <path d="M 130.78125 513 L 180 463.78125 L 180 513 Z" fill="black"/>
+        </g>
+        <g id="Graphic_309">
+          <path d="M 131.90625 513 L 180 464.90625 L 180 513 Z" fill="#e1e1e1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

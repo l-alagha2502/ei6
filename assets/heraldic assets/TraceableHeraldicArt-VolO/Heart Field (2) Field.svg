@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="125.05 191.9632 362 401.25664" width="362" height="401.25664">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 125.05 191.9632 L 487.05 191.9632 L 487.05 593.21985 L 125.05 593.21985 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Heart_Field_(2)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Heart Field (2)</title>
+    <g id="Heart_Field_(2)_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_28">
+        <path d="M 306.46763 242.57527 C 303.25053 230.60524 282.75216 195.80033 219.19585 195.80033 C 155.63953 195.80033 126.05 249.21057 126.05 302.66765 C 126.05 409.7745 279.61478 569.99987 306.46763 590.0463 C 333.19617 569.99987 486.05 409.7745 486.05 302.66765 C 486.05 249.21057 456.59746 195.80033 393.3354 195.80033 C 330.0733 195.80033 309.66984 230.60524 306.46763 242.57527 Z" fill="white"/>
+        <path d="M 306.46763 242.57527 C 303.25053 230.60524 282.75216 195.80033 219.19585 195.80033 C 155.63953 195.80033 126.05 249.21057 126.05 302.66765 C 126.05 409.7745 279.61478 569.99987 306.46763 590.0463 C 333.19617 569.99987 486.05 409.7745 486.05 302.66765 C 486.05 249.21057 456.59746 195.80033 393.3354 195.80033 C 330.0733 195.80033 309.66984 230.60524 306.46763 242.57527 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

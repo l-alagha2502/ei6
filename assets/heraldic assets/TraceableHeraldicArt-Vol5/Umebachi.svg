@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="33.75 100.76567 297 288.26195" width="297" height="288.26195">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 33.75 100.76567 L 330.75 100.76567 L 330.75 389.0276 L 33.75 389.0276 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Umebachi" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Umebachi</title>
+    <g id="Umebachi_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_66">
+        <g id="Graphic_65">
+          <circle cx="182.25" cy="254.85312" r="30.2706715316106" fill="#f3f3f3"/>
+          <circle cx="182.25" cy="254.85312" r="30.2706715316106" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_64">
+          <circle cx="281.41236" cy="222.6333" r="47.0877112713943" fill="#f3f3f3"/>
+          <circle cx="281.41236" cy="222.6333" r="47.0877112713943" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_63">
+          <circle cx="243.5357" cy="339.20566" r="47.0877112713943" fill="#f3f3f3"/>
+          <circle cx="243.5357" cy="339.20566" r="47.0877112713943" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_62">
+          <circle cx="120.96429" cy="339.20566" r="47.0877112713943" fill="#f3f3f3"/>
+          <circle cx="120.96429" cy="339.20566" r="47.0877112713943" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_61">
+          <circle cx="83.08764" cy="222.6333" r="47.0877112713943" fill="#f3f3f3"/>
+          <circle cx="83.08764" cy="222.6333" r="47.0877112713943" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_60">
+          <circle cx="182.25" cy="150.58764" r="47.0877112713943" fill="#f3f3f3"/>
+          <circle cx="182.25" cy="150.58764" r="47.0877112713943" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="40.5 67.5 283.5 283.5" width="283.5" height="283.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 67.5 L 324 67.5 L 324 340.26136 L 307.89205 351 L 40.5 351 Z"/>
+    </clipPath>
+    <clipPath id="outer_stroke_clip_path">
+      <path d="M 40.5 67.5 L 324 67.5 L 324 351 L 40.5 351 Z M 182.25 76.63099 L 314.98265 142.9405 L 314.98265 275.5595 L 182.25 341.869 L 49.51735 275.5595 L 49.51735 142.9405 Z M 182.23925 121.15549 L 91.31573 166.54792 L 91.31573 257.33278 L 182.23925 302.7252 L 273.16277 257.33278 L 273.16277 166.54792 Z"/>
+    </clipPath>
+    <clipPath id="outer_stroke_clip_path_2">
+      <path d="M 40.5 67.5 L 324 67.5 L 324 351 L 40.5 351 Z M 182.9432 112.34875 L 282.48133 161.98986 L 282.48133 261.2721 L 182.9432 310.9132 L 83.40509 261.2721 L 83.40509 161.98986 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Tortoise-Shell_Plate_(1)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Tortoise-Shell Plate (1)</title>
+    <g id="Tortoise-Shell_Plate_(1)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_119">
+        <g id="Graphic_118">
+          <path d="M 182.25 76.63099 L 49.51735 142.9405 L 49.51735 275.5595 L 182.25 341.869 L 314.98265 275.5595 L 314.98265 142.9405 Z M 182.23925 121.15549 L 273.16277 166.54792 L 273.16277 257.33278 L 182.23925 302.7252 L 91.31573 257.33278 L 91.31573 166.54792 Z" fill="#f3f3f3"/>
+          <path d="M 182.25 76.63099 L 49.51735 142.9405 L 49.51735 275.5595 L 182.25 341.869 L 314.98265 275.5595 L 314.98265 142.9405 Z M 182.23925 121.15549 L 273.16277 166.54792 L 273.16277 257.33278 L 182.23925 302.7252 L 91.31573 257.33278 L 91.31573 166.54792 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" clip-path="url(#outer_stroke_clip_path)"/>
+        </g>
+        <g id="Graphic_117">
+          <path d="M 182.9432 112.34875 L 83.40509 161.98986 L 83.40509 261.2721 L 182.9432 310.9132 L 282.48133 261.2721 L 282.48133 161.98986 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" clip-path="url(#outer_stroke_clip_path_2)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

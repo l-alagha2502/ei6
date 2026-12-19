@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+    <font-face font-family="Cochin" font-size="12" panose-1="2 0 6 3 2 0 0 2 0 3" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="372" cap-height="658" ascent="897.0032" descent="-250" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Cochin"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-02-27 05:38:20 +0000</dc:date>
+  </metadata>
+  <g id="Chevron_Inverted_Cotised" stroke-opacity="1" fill="none" stroke="none" stroke-dasharray="none" fill-opacity="1">
+    <title>Chevron Inverted Cotised</title>
+    <g id="Chevron_Inverted_Cotised: Layer 3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_9">
+        <path d="M 45.990945 263.34408 L 220.50516 437.8582 L 394.9566 263.40674 C 397.36715 253.61667 399.1581 243.87428 400.27117 234.23427 L 220.50516 414 L 40.74127 234.2362 C 41.84078 243.86234 43.60971 253.5825 45.990904 263.34412 Z" fill="#f3f3f3"/>
+        <path d="M 45.990945 263.34408 L 220.50516 437.8582 L 394.9566 263.40674 C 397.36715 253.61667 399.1581 243.87428 400.27117 234.23427 L 220.50516 414 L 40.74127 234.2362 C 41.84078 243.86234 43.60971 253.5825 45.990904 263.34412 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_7">
+        <text transform="translate(36 562)" fill="black">
+          <tspan font-family="Cochin" font-size="12" font-weight="400" fill="black" x="0" y="11">Central ordinary. </tspan>
+        </text>
+      </g>
+      <g id="Graphic_6">
+        <path d="M 39.401406 124.42908 L 39.40663 124.42908 L 39.40663 124.42907 C 39.412584 143.75358 39.416667 167.17505 39.416667 195.07092 C 39.416667 199.80614 39.596316 204.57554 39.948416 209.37247 L 220.50516 389.9291 L 400.9309 209.50337 C 400.9309 209.50337 400.9309 209.50337 401.479 209.83345 C 401.479 209.914 401.479 209.99458 401.479 210.0752 C 401.47915 210.0265 401.47917 209.9778 401.47917 209.92911 C 401.47917 169.41591 401.4694 138.2761 401.4576 115.4291 L 401.34214 115.42911 L 220.50516 294.93828 L 40.995894 115.42911 L 39.397556 115.42908 C 39.398873 118.29693 39.40016 121.29615 39.401406 124.42905 Z" fill="#f3f3f3"/>
+        <path d="M 39.401406 124.42908 L 39.40663 124.42908 L 39.40663 124.42907 C 39.412584 143.75358 39.416667 167.17505 39.416667 195.07092 C 39.416667 199.80614 39.596316 204.57554 39.948416 209.37247 L 220.50516 389.9291 L 400.9309 209.50337 C 400.9309 209.50337 400.9309 209.50337 401.479 209.83345 C 401.479 209.914 401.479 209.99458 401.479 210.0752 C 401.47915 210.0265 401.47917 209.9778 401.47917 209.92911 C 401.47917 169.41591 401.4694 138.2761 401.4576 115.4291 L 401.34214 115.42911 L 220.50516 294.93828 L 40.995894 115.42911 L 39.397556 115.42908 C 39.398873 118.29693 39.40016 121.29615 39.401406 124.42905 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 39.416523 67.9257 C 39.41662 70.87243 39.416667 73.87228 39.416667 76.92574 C 39.416667 81.66097 39.596316 86.43037 39.948416 91.2273 L 220.50516 271.78394 L 400.9309 91.3582 C 401.29395 86.51493 401.47917 81.7017 401.47917 76.92574 C 401.47917 73.83962 401.4791 70.80789 401.479 67.83008 C 400.9309 67.5 400.9309 67.5 400.9309 67.5 L 220.50516 247.92574 L 40.50506 67.92574 Z" fill="#f3f3f3"/>
+        <path d="M 39.416523 67.9257 C 39.41662 70.87243 39.416667 73.87228 39.416667 76.92574 C 39.416667 81.66097 39.596316 86.43037 39.948416 91.2273 L 220.50516 271.78394 L 400.9309 91.3582 C 401.29395 86.51493 401.47917 81.7017 401.47917 76.92574 C 401.47917 73.83962 401.4791 70.80789 401.479 67.83008 C 400.9309 67.5 400.9309 67.5 400.9309 67.5 L 220.50516 247.92574 L 40.50506 67.92574 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge: Master layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_22">
+        <line x1="40.416667" y1="67.5" x2="33.666667" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_21">
+        <line x1="220.41667" y1="67.5" x2="220.41667" y2="58.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_20">
+        <line x1="400.41667" y1="67.5" x2="407.16667" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_19">
+        <line x1="89.35417" y1="378.5625" x2="96.10417" y2="371.8125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_18">
+        <line x1="351.486" y1="378.5625" x2="344.736" y2="371.8125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_17">
+        <line x1="220.41667" y1="508.5" x2="220.41667" y2="499.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_16">
+        <line x1="42.666667" y1="247.5" x2="33.666667" y2="247.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_15">
+        <line x1="407.16667" y1="247.5" x2="398.16667" y2="247.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

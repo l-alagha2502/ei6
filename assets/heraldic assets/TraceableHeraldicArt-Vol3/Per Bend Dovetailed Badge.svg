@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-12-10 21:19:48 +0000</dc:date>
+  </metadata>
+  <g id="Per_Bend_Dovetailed" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill-opacity="1" fill="none">
+    <title>Per Bend Dovetailed</title>
+    <g id="Fields: Master layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Bend_Dovetailed: Layer 3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_7">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <path d="M 426.5 95.33333 L 426.5 392.46875 L 723.6354 392.46875 L 699.35526 368.1886 L 743.036 353.80407 L 699.05635 309.82438 L 684.6718 353.50516 L 640.7157 309.549 L 684.39645 295.1645 L 640.4168 251.1848 L 626.03224 294.86558 L 582.0761 250.90942 L 625.7569 236.5249 L 581.7772 192.54521 L 567.39266 236.226 L 523.4365 192.26984 L 567.1173 177.88532 L 523.1376 133.90563 L 508.7531 177.5864 L 464.7969 133.63026 L 508.4777 119.24573 L 464.498 75.26605 L 450.1135 118.94683 Z" fill="#e1e1e1"/>
+        <path d="M 426.5 95.33333 L 426.5 392.46875 L 723.6354 392.46875 L 699.35526 368.1886 L 743.036 353.80407 L 699.05635 309.82438 L 684.6718 353.50516 L 640.7157 309.549 L 684.39645 295.1645 L 640.4168 251.1848 L 626.03224 294.86558 L 582.0761 250.90942 L 625.7569 236.5249 L 581.7772 192.54521 L 567.39266 236.226 L 523.4365 192.26984 L 567.1173 177.88532 L 523.1376 133.90563 L 508.7531 177.5864 L 464.7969 133.63026 L 508.4777 119.24573 L 464.498 75.26605 L 450.1135 118.94683 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

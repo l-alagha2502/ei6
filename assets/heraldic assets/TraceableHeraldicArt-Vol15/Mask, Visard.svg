@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="58.5 76.5 247.5 319.5" width="247.5" height="319.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 58.5 76.5 L 306 76.5 L 306 370.8115 L 306 396 L 58.5 396 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mask,_Visard" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Mask, Visard</title>
+    <g id="Mask,_Visard_Content" clip-path="url(#artboard_clip_path)">
+      <title>Content</title>
+      <g id="Group_848">
+        <g id="Graphic_846">
+          <path d="M 268.79783 209.38915 L 268.79783 209.38915 C 267.1421 211.66372 265.06244 213.80357 262.5588 215.7397 C 247.77408 227.17328 223.80335 227.17328 209.01864 215.7397 C 206.515 213.80357 204.43532 211.66372 202.7796 209.38915 C 204.43533 205.66358 206.515 202.15866 209.01864 198.9874 C 223.80335 180.26 247.77408 180.26 262.5588 198.9874 C 265.06243 202.15866 267.1421 205.66358 268.79782 209.38915 Z M 95.70217 209.38915 L 95.70218 209.38915 C 97.35789 205.66358 99.43757 202.15866 101.9412 198.9874 C 116.72592 180.26 140.69665 180.26 155.48136 198.9874 C 157.985 202.15866 160.06467 205.66358 161.7204 209.38915 C 160.06468 211.66372 157.985 213.80357 155.48136 215.7397 C 140.69665 227.17328 116.72592 227.17328 101.9412 215.7397 C 99.43756 213.80357 97.35788 211.66372 95.70217 209.38915 Z M 179.68868 393.75713 C 181.07733 363.9149 182.25 319.9994 182.25 256.78315 L 182.25 256.78315 C 182.25 320.06428 183.4157 363.95357 184.79892 393.7575 C 214.46246 392.92495 243.93566 377.55744 266.57235 347.65496 C 313.14255 286.13755 313.14255 186.39821 266.57235 124.8808 C 220.00238 63.363084 144.49762 63.363084 97.92765 124.8808 C 51.35745 186.39821 51.35745 286.13755 97.92765 347.65496 C 120.56119 377.55328 150.02933 392.92067 179.68868 393.75714 Z" fill="#f3f3f3"/>
+          <path d="M 268.79783 209.38915 L 268.79783 209.38915 C 267.1421 211.66372 265.06244 213.80357 262.5588 215.7397 C 247.77408 227.17328 223.80335 227.17328 209.01864 215.7397 C 206.515 213.80357 204.43532 211.66372 202.7796 209.38915 C 204.43533 205.66358 206.515 202.15866 209.01864 198.9874 C 223.80335 180.26 247.77408 180.26 262.5588 198.9874 C 265.06243 202.15866 267.1421 205.66358 268.79782 209.38915 Z M 95.70217 209.38915 L 95.70218 209.38915 C 97.35789 205.66358 99.43757 202.15866 101.9412 198.9874 C 116.72592 180.26 140.69665 180.26 155.48136 198.9874 C 157.985 202.15866 160.06467 205.66358 161.7204 209.38915 C 160.06468 211.66372 157.985 213.80357 155.48136 215.7397 C 140.69665 227.17328 116.72592 227.17328 101.9412 215.7397 C 99.43756 213.80357 97.35788 211.66372 95.70217 209.38915 Z M 179.68868 393.75713 C 181.07733 363.9149 182.25 319.9994 182.25 256.78315 L 182.25 256.78315 C 182.25 320.06428 183.4157 363.95357 184.79892 393.7575 C 214.46246 392.92495 243.93566 377.55744 266.57235 347.65496 C 313.14255 286.13755 313.14255 186.39821 266.57235 124.8808 C 220.00238 63.363084 144.49762 63.363084 97.92765 124.8808 C 51.35745 186.39821 51.35745 286.13755 97.92765 347.65496 C 120.56119 377.55328 150.02933 392.92067 179.68868 393.75714 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Group_843">
+          <g id="Line_845">
+            <line x1="174.89085" y1="264.67182" x2="189.60915" y2="276.57296" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_844">
+            <line x1="174.89085" y1="276.57296" x2="189.60915" y2="264.67182" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+        <g id="Group_840">
+          <g id="Line_842">
+            <line x1="174.89085" y1="280.80453" x2="189.60915" y2="292.70568" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_841">
+            <line x1="174.89085" y1="292.70568" x2="189.60915" y2="280.80453" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+        <g id="Group_837">
+          <g id="Line_839">
+            <line x1="174.83212" y1="296.6525" x2="189.55042" y2="308.55363" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_838">
+            <line x1="174.83212" y1="308.55363" x2="189.55042" y2="296.6525" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+        <g id="Group_834">
+          <g id="Line_836">
+            <line x1="174.5502" y1="311.64545" x2="189.2685" y2="323.5466" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_835">
+            <line x1="174.5502" y1="323.5466" x2="189.2685" y2="311.64545" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+        <g id="Group_831">
+          <g id="Line_833">
+            <line x1="174.89085" y1="329.92035" x2="189.60915" y2="341.8215" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_832">
+            <line x1="174.89085" y1="341.8215" x2="189.60915" y2="329.92035" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+        <g id="Group_828">
+          <g id="Line_830">
+            <line x1="174.89085" y1="349.2341" x2="189.60915" y2="361.13522" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_829">
+            <line x1="174.89085" y1="361.13522" x2="189.60915" y2="349.2341" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+        <g id="Group_825">
+          <g id="Line_827">
+            <line x1="174.89085" y1="364.03717" x2="189.60915" y2="375.9383" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_826">
+            <line x1="174.89085" y1="375.9383" x2="189.60915" y2="364.03717" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+        <g id="Group_822">
+          <g id="Line_824">
+            <line x1="174.89085" y1="376.83554" x2="189.60915" y2="388.7367" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_823">
+            <line x1="174.89085" y1="388.7367" x2="189.60915" y2="376.83554" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

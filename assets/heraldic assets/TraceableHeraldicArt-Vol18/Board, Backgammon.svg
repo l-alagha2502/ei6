@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="63 121.5 238.5 234" width="238.5" height="234">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 121.5 L 301.5 121.5 L 301.5 355.5 L 63 355.5 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2020-09-12 19:38:24 +0000</dc:date>
+  </metadata>
+  <g id="Board,_Backgammon" stroke-opacity="1" stroke-dasharray="none" fill="none" stroke="none" fill-opacity="1">
+    <title>Board, Backgammon</title>
+    <g id="Board,_Backgammon: Content" clip-path="url(#artboard_clip_path)">
+      <title>Content</title>
+      <g id="Group_75">
+        <g id="Graphic_74">
+          <rect x="69.75" y="126" width="225" height="225" fill="#e1e1e1"/>
+          <rect x="69.75" y="126" width="225" height="225" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_68">
+          <rect x="99.88393" y="156.13393" width="164.73214" height="164.73214" fill="#f3f3f3"/>
+          <rect x="99.88393" y="156.13393" width="164.73214" height="164.73214" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_67">
+          <path d="M 99.88393 320.86607 L 113.61161 263.20982 L 127.33929 320.86607 Z" fill="#ccc"/>
+          <path d="M 99.88393 320.86607 L 113.61161 263.20982 L 127.33929 320.86607 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_66">
+          <path d="M 127.33929 320.86607 L 141.06696 263.20982 L 154.79464 320.86607 Z" fill="#ccc"/>
+          <path d="M 127.33929 320.86607 L 141.06696 263.20982 L 154.79464 320.86607 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_65">
+          <path d="M 154.79464 320.86607 L 168.52232 263.20982 L 182.25 320.86607 Z" fill="#ccc"/>
+          <path d="M 154.79464 320.86607 L 168.52232 263.20982 L 182.25 320.86607 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_64">
+          <path d="M 182.25 320.86607 L 195.97768 263.20982 L 209.70536 320.86607 Z" fill="#ccc"/>
+          <path d="M 182.25 320.86607 L 195.97768 263.20982 L 209.70536 320.86607 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_63">
+          <path d="M 209.70536 320.86607 L 223.43304 263.20982 L 237.16071 320.86607 Z" fill="#ccc"/>
+          <path d="M 209.70536 320.86607 L 223.43304 263.20982 L 237.16071 320.86607 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_62">
+          <path d="M 237.16071 320.86607 L 250.8884 263.20982 L 264.61607 320.86607 Z" fill="#ccc"/>
+          <path d="M 237.16071 320.86607 L 250.8884 263.20982 L 264.61607 320.86607 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_60">
+          <path d="M 99.88393 156.13393 L 113.61161 213.79018 L 127.33929 156.13393 Z" fill="#ccc"/>
+          <path d="M 99.88393 156.13393 L 113.61161 213.79018 L 127.33929 156.13393 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_59">
+          <path d="M 127.33929 156.13393 L 141.06696 213.79018 L 154.79464 156.13393 Z" fill="#ccc"/>
+          <path d="M 127.33929 156.13393 L 141.06696 213.79018 L 154.79464 156.13393 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_58">
+          <path d="M 154.79464 156.13393 L 168.52232 213.79018 L 182.25 156.13393 Z" fill="#ccc"/>
+          <path d="M 154.79464 156.13393 L 168.52232 213.79018 L 182.25 156.13393 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_57">
+          <path d="M 182.25 156.13393 L 195.97768 213.79018 L 209.70536 156.13393 Z" fill="#ccc"/>
+          <path d="M 182.25 156.13393 L 195.97768 213.79018 L 209.70536 156.13393 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_56">
+          <path d="M 209.70536 156.13393 L 223.43304 213.79018 L 237.16071 156.13393 Z" fill="#ccc"/>
+          <path d="M 209.70536 156.13393 L 223.43304 213.79018 L 237.16071 156.13393 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_55">
+          <path d="M 237.16071 156.13393 L 250.8884 213.79018 L 264.61607 156.13393 Z" fill="#ccc"/>
+          <path d="M 237.16071 156.13393 L 250.8884 213.79018 L 264.61607 156.13393 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_53">
+          <line x1="69.75" y1="238.5" x2="294.75" y2="238.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

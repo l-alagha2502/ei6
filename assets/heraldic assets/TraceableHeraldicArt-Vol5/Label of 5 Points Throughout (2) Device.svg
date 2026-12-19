@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 62.01563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 62.01563 L 402.53773 62.01563 C 402.53773 62.01563 402.6006 104.74096 402.6006 207.7844 C 402.6006 310.82785 316.7932 431.129 220.39472 498.5156 C 123.9309 431.129 38.437823 311.3305 38.437823 207.7844 C 38.437823 104.2383 38.381847 62.01563 38.381847 62.01563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Label_of_5_Points_Throughout_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Label of 5 Points Throughout (2)</title>
+    <g id="Label_of_5_Points_Throughout_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 510)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">A strap with hanging points.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Default orientation: points to base. No proper coloration.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="49" xml:space="preserve">Source: Walters Ms. W.847. Artist unknown. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="63" xml:space="preserve">(Arms of Geffray Trushbutt, folio 9r.)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_10">
+        <path d="M 77.73227 121.55365 L 64.17266 182.57192 L 103.87129 182.57192 L 90.31167 121.55365 L 145.9643 121.55365 L 132.40468 182.57192 L 172.1033 182.57192 L 158.5437 121.55365 L 214.19631 121.55365 L 200.6367 182.57192 L 240.33533 182.57192 L 226.77571 121.55365 L 282.42833 121.55365 L 268.86872 182.57192 L 308.56735 182.57192 L 295.00773 121.55365 L 350.66035 121.55365 L 337.10074 182.57192 L 376.79937 182.57192 L 363.23976 121.55365 L 401.611 121.55365 L 401.611 106.66667 L 39.361014 106.66667 L 39.361014 121.55365 Z" fill="#f3f3f3"/>
+        <path d="M 77.73227 121.55365 L 64.17266 182.57192 L 103.87129 182.57192 L 90.31167 121.55365 L 145.9643 121.55365 L 132.40468 182.57192 L 172.1033 182.57192 L 158.5437 121.55365 L 214.19631 121.55365 L 200.6367 182.57192 L 240.33533 182.57192 L 226.77571 121.55365 L 282.42833 121.55365 L 268.86872 182.57192 L 308.56735 182.57192 L 295.00773 121.55365 L 350.66035 121.55365 L 337.10074 182.57192 L 376.79937 182.57192 L 363.23976 121.55365 L 401.611 121.55365 L 401.611 106.66667 L 39.361014 106.66667 L 39.361014 121.55365 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_22">
+        <line x1="40.416667" y1="64.125" x2="33.666667" y2="57.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_21">
+        <line x1="220.41667" y1="64.125" x2="220.41667" y2="55.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_20">
+        <line x1="400.41667" y1="64.125" x2="407.16667" y2="57.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_19">
+        <line x1="89.35417" y1="375.1875" x2="96.10417" y2="368.4375" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_18">
+        <line x1="351.486" y1="375.1875" x2="344.736" y2="368.4375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_17">
+        <line x1="220.41667" y1="505.125" x2="220.41667" y2="496.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_16">
+        <line x1="42.666667" y1="244.125" x2="33.666667" y2="244.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_15">
+        <line x1="407.16667" y1="244.125" x2="398.16667" y2="244.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_14">
+        <path d="M 39.361014 63 L 401.5485 63 C 401.5485 63 401.611 105.5 401.611 208 C 401.611 310.5 316.26745 430.16666 220.39004 497.1979 C 124.44764 430.16666 39.416687 311 39.416687 208 C 39.416687 105 39.361014 63 39.361014 63 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

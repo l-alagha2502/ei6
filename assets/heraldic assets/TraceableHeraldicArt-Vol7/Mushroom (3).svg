@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="36 81 292.5 315" width="292.5" height="315">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 81 L 328.5 81 L 328.5 347.53846 L 288 396 L 36 396 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mushroom_(3)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Mushroom (3)</title>
+    <g id="Mushroom_(3)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <title>layer1</title>
+        <g id="Group_54">
+          <title>g878</title>
+          <g id="Graphic_58">
+            <title>path828</title>
+            <path d="M 38.25 194.37274 C 42.659555 98.4646 66.9122 82.75551 177.15144 84.40909 C 304.294 81.83685 303.5591 101.58804 326.25 200.71149 C 282.06243 231.67033 100.07582 239.75456 38.25 194.37274 Z" fill="#e1e1e1"/>
+            <path d="M 38.25 194.37274 C 42.659555 98.4646 66.9122 82.75551 177.15144 84.40909 C 304.294 81.83685 303.5591 101.58804 326.25 200.71149 C 282.06243 231.67033 100.07582 239.75456 38.25 194.37274 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.3471765"/>
+          </g>
+          <g id="Group_55">
+            <title>g872</title>
+            <g id="Graphic_57">
+              <title>path830</title>
+              <path d="M 135.81174 392.80335 L 225.6567 392.52773 C 201.22033 313.4311 196.90262 230.20047 201.12846 164.33252 L 161.71796 164.33252 C 165.48447 229.18994 173.66054 315.8196 135.81174 392.80335 Z" fill="#f3f3f3"/>
+              <path d="M 135.81174 392.80335 L 225.6567 392.52773 C 201.22033 313.4311 196.90262 230.20047 201.12846 164.33252 L 161.71796 164.33252 C 165.48447 229.18994 173.66054 315.8196 135.81174 392.80335 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.3471765"/>
+            </g>
+            <g id="Graphic_56">
+              <title>path826</title>
+              <path d="M 38.25 194.37274 C 42.659555 98.4646 66.9122 82.75551 177.15144 84.40909 C 304.294 81.83685 303.5591 101.58804 326.25 200.71149 C 250.09305 153.95168 125.15525 162.5871 38.25 194.37274 Z" fill="#f3f3f3"/>
+              <path d="M 38.25 194.37274 C 42.659555 98.4646 66.9122 82.75551 177.15144 84.40909 C 304.294 81.83685 303.5591 101.58804 326.25 200.71149 C 250.09305 153.95168 125.15525 162.5871 38.25 194.37274 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.3471765"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

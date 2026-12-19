@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="36 69.75 292.5 337.5" width="292.5" height="337.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 69.75 L 328.5 69.75 L 328.5 355.32692 L 288 407.25 L 36 407.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Couped_(3)" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Cross Couped (3)</title>
+    <g id="Cross_Couped_(3)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_53">
+        <path d="M 166.3856 254.3644 L 166.3856 404.4661 L 198.1144 404.4661 L 198.1144 254.3644 L 326.25 254.3644 L 326.25 222.6356 L 198.1144 222.6356 L 198.1144 72.5339 L 166.3856 72.5339 L 166.3856 222.6356 L 38.25 222.6356 L 38.25 254.3644 Z" fill="#f3f3f3"/>
+        <path d="M 166.3856 254.3644 L 166.3856 404.4661 L 198.1144 404.4661 L 198.1144 254.3644 L 326.25 254.3644 L 326.25 222.6356 L 198.1144 222.6356 L 198.1144 72.5339 L 166.3856 72.5339 L 166.3856 222.6356 L 38.25 222.6356 L 38.25 254.3644 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

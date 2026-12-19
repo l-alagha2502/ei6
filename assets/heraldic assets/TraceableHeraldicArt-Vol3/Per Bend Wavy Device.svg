@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+    <font-face font-family="Cochin" font-size="12" panose-1="2 0 6 3 2 0 0 2 0 3" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="372" cap-height="658" ascent="897.0032" descent="-250" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Cochin"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-12-10 21:19:48 +0000</dc:date>
+  </metadata>
+  <g id="Per_Bend_Wavy" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill-opacity="1" fill="none">
+    <title>Per Bend Wavy</title>
+    <g id="Fields: Master layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Bend_Wavy: Layer 3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_4">
+        <path d="M 337.5138 383.1575 C 324.28985 365.6766 349.0747 352.4813 331.05277 334.45937 C 311.9609 315.3675 298.28577 344.3161 279.1939 325.22423 C 260.102 306.13235 289.05063 292.45723 269.95874 273.36535 C 250.86686 254.27346 237.19174 283.2221 218.09986 264.1302 C 199.00798 245.03832 227.9566 231.3632 208.86472 212.27132 C 189.77284 193.17944 176.09772 222.12806 157.00584 203.03618 C 137.91395 183.9443 166.86258 170.26918 147.7707 151.1773 C 128.67881 132.08541 115.00369 161.03403 95.91181 141.94215 C 76.81993 122.85027 105.76855 109.17515 86.67667 90.08327 C 69.13885 72.54545 56.17184 95.54553 39.378144 84.60721 C 39.394505 105.79706 39.416667 146.5032 39.416667 211.5 C 39.416667 314.5 124.41667 433.66667 220.32415 500.6979 C 263.90938 470.21487 305.31695 428.8465 337.5138 383.1575 Z" fill="#e1e1e1"/>
+        <path d="M 337.5138 383.1575 C 324.28985 365.6766 349.0747 352.4813 331.05277 334.45937 C 311.9609 315.3675 298.28577 344.3161 279.1939 325.22423 C 260.102 306.13235 289.05063 292.45723 269.95874 273.36535 C 250.86686 254.27346 237.19174 283.2221 218.09986 264.1302 C 199.00798 245.03832 227.9566 231.3632 208.86472 212.27132 C 189.77284 193.17944 176.09772 222.12806 157.00584 203.03618 C 137.91395 183.9443 166.86258 170.26918 147.7707 151.1773 C 128.67881 132.08541 115.00369 161.03403 95.91181 141.94215 C 76.81993 122.85027 105.76855 109.17515 86.67667 90.08327 C 69.13885 72.54545 56.17184 95.54553 39.378144 84.60721 C 39.394505 105.79706 39.416667 146.5032 39.416667 211.5 C 39.416667 314.5 124.41667 433.66667 220.32415 500.6979 C 263.90938 470.21487 305.31695 428.8465 337.5138 383.1575 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_3">
+        <text transform="translate(36 543)" fill="black">
+          <tspan font-family="Cochin" font-size="12" font-weight="400" fill="black" x="0" y="11">Equal field division. </tspan>
+          <tspan font-family="Cochin" font-size="12" font-weight="400" fill="black" x="0" y="30">May use any two tinctures, except sable and purpure or sable and azure.</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

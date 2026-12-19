@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="67.5 85.5 229.5 247.5" width="229.5" height="247.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 67.5 85.5 L 297 85.5 L 297 333 L 67.5 333 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Horns_of_Consecration" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Horns of Consecration</title>
+    <g id="Horns_of_Consecration_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_113">
+        <path d="M 182.25 276.3587 C 161.62154 276.3587 143.23424 275.81814 129.53348 258.98234 C 115.83271 242.14654 113.01087 157.12092 98.63043 123.56658 C 84.25 90.01223 72 89.41304 72 89.41304 L 72 329.08696 L 178.0557 329.08696 L 182.25 329.08696 L 292.5 329.08696 L 292.5 89.41304 C 292.5 89.41304 280.25 90.01223 265.86957 123.56658 C 251.48913 157.12092 249.75598 242.43073 234.17736 259.18405 C 218.59874 275.93738 202.87846 276.3587 182.25 276.3587 Z" fill="#f3f3f3"/>
+        <path d="M 182.25 276.3587 C 161.62154 276.3587 143.23424 275.81814 129.53348 258.98234 C 115.83271 242.14654 113.01087 157.12092 98.63043 123.56658 C 84.25 90.01223 72 89.41304 72 89.41304 L 72 329.08696 L 178.0557 329.08696 L 182.25 329.08696 L 292.5 329.08696 L 292.5 89.41304 C 292.5 89.41304 280.25 90.01223 265.86957 123.56658 C 251.48913 157.12092 249.75598 242.43073 234.17736 259.18405 C 218.59874 275.93738 202.87846 276.3587 182.25 276.3587 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="211.5 188 189 435.67075" width="189" height="435.67075">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 211.5 188 L 400.5 188 L 400.5 623.67075 L 211.5 623.67075 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Kite_Outline_(3)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Kite Outline (3)</title>
+    <g id="Kite_Outline_(3)_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_5">
+        <path d="M 306.06715 189 C 279.1343 189 216 198 216 297 C 216 369 279 549 306.06153 622.1979 C 333 549 396 369 396 297 C 396 198 333 189 306.06715 189 Z" fill="white"/>
+        <path d="M 306.06715 189 C 279.1343 189 216 198 216 297 C 216 369 279 549 306.06153 622.1979 C 333 549 396 369 396 297 C 396 198 333 189 306.06715 189 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_26">
+        <circle cx="306" cy="306" r="27.0000431433511" fill="#f3f3f3"/>
+        <circle cx="306" cy="306" r="27.0000431433511" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="67.5 60.75 229.5 355.5" width="229.5" height="355.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 67.5 60.75 L 297 60.75 L 297 416.25 L 67.5 416.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mascles,_Two,_Braced_In_Pale" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Mascles, Two, Braced In Pale</title>
+    <g id="Mascles,_Two,_Braced_In_Pale_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_38">
+        <g id="Graphic_36">
+          <path d="M 131.85891 238.5 L 146.6369 223.722 L 99.10953 175.94554 L 182.25 92.36933 L 265.39047 175.94554 L 182.25 259.52176 L 161.33784 238.5 L 146.6369 253.278 L 182.25 288.8911 L 295.19554 175.94554 L 182.25 63 L 69.304455 175.94554 Z" fill="#f3f3f3"/>
+          <path d="M 131.85891 238.5 L 146.6369 223.722 L 99.10953 175.94554 L 182.25 92.36933 L 265.39047 175.94554 L 182.25 259.52176 L 161.33784 238.5 L 146.6369 253.278 L 182.25 288.8911 L 295.19554 175.94554 L 182.25 63 L 69.304455 175.94554 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        </g>
+        <g id="Graphic_37">
+          <path d="M 232.6411 238.5 L 217.8631 253.278 L 265.39047 301.05446 L 182.25 384.63067 L 99.10953 301.05446 L 182.25 217.47824 L 203.16216 238.5 L 217.8631 223.722 L 182.25 188.1089 L 69.304455 301.05446 L 182.25 414 L 295.19554 301.05446 Z" fill="#f3f3f3"/>
+          <path d="M 232.6411 238.5 L 217.8631 253.278 L 265.39047 301.05446 L 182.25 384.63067 L 99.10953 301.05446 L 182.25 217.47824 L 203.16216 238.5 L 217.8631 223.722 L 182.25 188.1089 L 69.304455 301.05446 L 182.25 414 L 295.19554 301.05446 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        </g>
+      </g>
+      <g id="Graphic_10">
+        <rect x="293.90286" y="407.3976" width="76.752" height="92.1024" id="path"/>
+        <clipPath id="clip_path">
+          <use xl:href="#path"/>
+        </clipPath>
+        <g clip-path="url(#clip_path)">
+          <image xl:href="image278.pdf" width="230" height="355" transform="matrix(.26457143 0 0 .26339197 301.85315 406.69673)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="425.5 62 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 62 L 753.4375 62 L 753.4375 389.9375 L 425.5 389.9375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Wolves__Teeth_(1)" fill="none" stroke-dasharray="none" stroke-opacity="1" stroke="none" fill-opacity="1">
+    <title>Wolves&apos; Teeth (1)</title>
+    <g id="Wolves__Teeth_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_21">
+        <path d="M 426.53125 158.78586 L 426.53125 303.4886 C 439.8767 294.5101 490.39897 264.95377 567 272.98282 C 514.8881 244.06537 464.86436 245.7902 438.2656 249.8289 C 460.2583 237.92192 505.11997 219.8806 567 226.36666 C 514.8881 197.44922 464.86437 199.17404 438.26563 203.21274 L 438.26563 203.21274 C 460.25833 191.30576 505.12 173.26445 567 179.7505 C 505.7327 145.75262 447.35173 154.10974 426.53125 158.78586 Z" fill="#f3f3f3"/>
+        <path d="M 426.53125 158.78586 L 426.53125 303.4886 C 439.8767 294.5101 490.39897 264.95377 567 272.98282 C 514.8881 244.06537 464.86436 245.7902 438.2656 249.8289 C 460.2583 237.92192 505.11997 219.8806 567 226.36666 C 514.8881 197.44922 464.86437 199.17404 438.26563 203.21274 L 438.26563 203.21274 C 460.25833 191.30576 505.12 173.26445 567 179.7505 C 505.7327 145.75262 447.35173 154.10974 426.53125 158.78586 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_13">
+        <line x1="427.5" y1="64.125" x2="420.75" y2="57.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_12">
+        <line x1="589.5" y1="64.125" x2="589.5" y2="55.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="751.5" y1="64.125" x2="758.25" y2="57.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="420.75" y1="394.875" x2="427.5" y2="388.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="758.25" y1="394.875" x2="751.5" y2="388.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="589.5" y1="397.125" x2="589.5" y2="388.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="427.5" y1="226.125" x2="418.5" y2="226.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="760.5" y1="226.125" x2="751.5" y2="226.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_5">
+        <rect x="426.5" y="63.125" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

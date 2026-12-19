@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="76.5 72 270 126" width="270" height="126">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 76.5 72 L 346.5 72 L 346.5 198 L 76.5 198 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Tower_Battlements" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Tower Battlements</title>
+    <g id="Tower_Battlements_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_385">
+        <path d="M 101.25 193.5 L 132.75 193.5 L 186.75 193.5 L 236.25 193.5 L 290.25 193.5 L 321.75 193.5 L 339.75 193.5 L 339.75 76.5 L 290.25 76.5 L 290.25 144 L 236.25 144 L 236.25 76.5 L 186.75 76.5 L 186.75 144 L 132.75 144 L 132.75 76.5 L 83.25 76.5 L 83.25 193.5 Z" fill="#f3f3f3"/>
+        <path d="M 101.25 193.5 L 132.75 193.5 L 186.75 193.5 L 236.25 193.5 L 290.25 193.5 L 321.75 193.5 L 339.75 193.5 L 339.75 76.5 L 290.25 76.5 L 290.25 144 L 236.25 144 L 236.25 76.5 L 186.75 76.5 L 186.75 144 L 132.75 144 L 132.75 76.5 L 83.25 76.5 L 83.25 193.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

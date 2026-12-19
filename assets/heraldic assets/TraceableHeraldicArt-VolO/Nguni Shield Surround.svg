@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="171 134.4375 270 523.125" width="270" height="523.125">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 171 134.4375 L 441 134.4375 L 441 657.5625 L 171 657.5625 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Nguni_Shield" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Nguni Shield</title>
+    <g id="Nguni_Shield_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Line_96">
+        <line x1="306" y1="657" x2="306" y2="135" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_95">
+        <line x1="171" y1="396" x2="441" y2="396" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_97">
+        <line x1="217.07296" y1="230.625" x2="394.92704" y2="561.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_104">
+        <line x1="394.92704" y1="230.625" x2="217.07296" y2="561.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Nguni_Shield_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_110">
+        <path d="M 306 648 C 294.60337 639.3534 283.6595 629.8304 273.26014 619.431 C 149.86192 496.0334 149.86192 295.96657 273.26014 172.56898 C 283.6595 162.16957 294.60337 152.64658 306 144 C 317.39663 152.64658 328.3405 162.16957 338.73986 172.56898 C 462.1381 295.96657 462.1381 496.0334 338.73986 619.431 C 328.3405 629.8304 317.39663 639.3534 306 648 Z" fill="white"/>
+        <path d="M 306 648 C 294.60337 639.3534 283.6595 629.8304 273.26014 619.431 C 149.86192 496.0334 149.86192 295.96657 273.26014 172.56898 C 283.6595 162.16957 294.60337 152.64658 306 144 C 317.39663 152.64658 328.3405 162.16957 338.73986 172.56898 C 462.1381 295.96657 462.1381 496.0334 338.73986 619.431 C 328.3405 629.8304 317.39663 639.3534 306 648 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Group_138">
+        <g id="Group_125">
+          <g id="Graphic_116">
+            <rect x="263.25" y="231.75" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="263.25" y="231.75" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+          <g id="Graphic_117">
+            <rect x="319.35" y="231.65" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="319.35" y="231.65" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+        </g>
+        <g id="Group_124">
+          <g id="Graphic_119">
+            <rect x="263.15" y="256.97" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="263.15" y="256.97" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+          <g id="Graphic_120">
+            <rect x="319.25" y="256.87" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="319.25" y="256.87" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+        </g>
+        <g id="Group_123">
+          <g id="Graphic_121">
+            <rect x="263.15" y="282.19" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="263.15" y="282.19" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+          <g id="Graphic_122">
+            <rect x="319.25" y="282.09" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="319.25" y="282.09" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+        </g>
+        <g id="Group_126">
+          <g id="Graphic_128">
+            <rect x="263.05" y="307.41" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="263.05" y="307.41" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+          <g id="Graphic_127">
+            <rect x="319.15" y="307.31" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="319.15" y="307.31" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+        </g>
+        <g id="Group_129">
+          <g id="Graphic_131">
+            <rect x="263.05" y="332.63" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="263.05" y="332.63" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+          <g id="Graphic_130">
+            <rect x="319.15" y="332.53" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="319.15" y="332.53" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+        </g>
+        <g id="Group_132">
+          <g id="Graphic_134">
+            <rect x="263.05" y="357.85" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="263.05" y="357.85" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+          <g id="Graphic_133">
+            <rect x="319.15" y="357.75" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="319.15" y="357.75" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+        </g>
+      </g>
+      <g id="Group_139">
+        <g id="Group_155">
+          <g id="Graphic_157">
+            <rect x="263.15" y="550.225" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="263.15" y="550.225" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+          <g id="Graphic_156">
+            <rect x="319.25" y="550.325" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="319.25" y="550.325" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+        </g>
+        <g id="Group_152">
+          <g id="Graphic_154">
+            <rect x="263.05" y="525.005" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="263.05" y="525.005" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+          <g id="Graphic_153">
+            <rect x="319.15" y="525.105" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="319.15" y="525.105" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+        </g>
+        <g id="Group_149">
+          <g id="Graphic_151">
+            <rect x="263.05" y="499.785" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="263.05" y="499.785" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+          <g id="Graphic_150">
+            <rect x="319.15" y="499.885" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="319.15" y="499.885" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+        </g>
+        <g id="Group_146">
+          <g id="Graphic_148">
+            <rect x="262.95" y="474.565" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="262.95" y="474.565" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+          <g id="Graphic_147">
+            <rect x="319.05" y="474.665" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="319.05" y="474.665" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+        </g>
+        <g id="Group_143">
+          <g id="Graphic_145">
+            <rect x="262.95" y="449.345" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="262.95" y="449.345" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+          <g id="Graphic_144">
+            <rect x="319.05" y="449.445" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="319.05" y="449.445" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+        </g>
+        <g id="Group_140">
+          <g id="Graphic_142">
+            <rect x="262.95" y="424.125" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="262.95" y="424.125" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+          <g id="Graphic_141">
+            <rect x="319.05" y="424.225" width="29.25" height="10.125" fill="#f3f3f3"/>
+            <rect x="319.05" y="424.225" width="29.25" height="10.125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="72 99 274.5 164.42695" width="274.5" height="164.42695">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 72 99 L 346.5 99 L 346.5 263.42695 L 72 263.42695 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Pyramid,_Egyptian" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Pyramid, Egyptian</title>
+    <g id="Pyramid,_Egyptian_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_25">
+        <g id="Graphic_41">
+          <path d="M 319.29717 260.14997 L 76.5 256.19345 L 220.209 102.235 Z" fill="#f3f3f3"/>
+          <path d="M 319.29717 260.14997 L 76.5 256.19345 L 220.209 102.235 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"/>
+        </g>
+        <g id="Graphic_40">
+          <path d="M 319.29717 260.14997 L 220.209 102.235 L 341.95802 244.65758 Z" fill="#f3f3f3"/>
+          <path d="M 319.29717 260.14997 L 220.209 102.235 L 341.95802 244.65758 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"/>
+        </g>
+        <g id="Graphic_39">
+          <path d="M 235.50453 126.58599 L 193.43456 130.96346 L 220.25048 102.235 Z" fill="#e1e1e1"/>
+          <path d="M 235.50453 126.58599 L 193.43456 130.96346 L 220.25048 102.235 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"/>
+        </g>
+        <g id="Graphic_38">
+          <path d="M 235.4976 126.58599 L 220.25048 102.235 L 244.2967 130.3372 Z" fill="#e1e1e1"/>
+          <path d="M 235.4976 126.58599 L 220.25048 102.235 L 244.2967 130.3372 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"/>
+        </g>
+        <g id="Graphic_37">
+          <path d="M 319.33915 260.19195 L 76.541975 256.23542 L 220.25099 102.27698 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_36">
+          <path d="M 319.33915 260.19195 L 220.25099 102.27698 L 342 244.69955 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_35">
+          <line x1="117.42603" y1="220.10196" x2="268.0338" y2="215.19084" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_34">
+          <line x1="196.004" y1="243.02054" x2="297.50054" y2="243.02054" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_33">
+          <line x1="159.57983" y1="175.90185" x2="223.60435" y2="171.74598" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_32">
+          <line x1="196.004" y1="200.11148" x2="269.47313" y2="196.65748" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_31">
+          <line x1="197.3094" y1="141.56334" x2="239.77013" y2="138.8638" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_30">
+          <line x1="308.28927" y1="235.55476" x2="327.4288" y2="230.93955" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_29">
+          <line x1="290.13386" y1="207.4149" x2="299.1236" y2="208.39082" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_28">
+          <line x1="271.45666" y1="178.9713" x2="285.6461" y2="181.66648" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_27">
+          <line x1="251.4375" y1="148.81695" x2="259.10716" y2="150.59967" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_26">
+          <line x1="292.58942" y1="199.63895" x2="301.57915" y2="200.61488" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

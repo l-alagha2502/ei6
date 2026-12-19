@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="33.75 85.5 297 247.5" width="297" height="247.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 33.75 85.5 L 330.75 85.5 L 330.75 323.625 L 313.875 333 L 33.75 333 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Bowl_(4)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Bowl (4)</title>
+    <g id="Bowl_(4)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_113">
+        <g id="Graphic_117">
+          <path d="M 119.88819 299.2365 C 120.05856 306.4743 126.14616 313.68814 138.15101 319.2107 C 162.50622 330.41482 201.99378 330.41482 226.349 319.2107 C 238.35384 313.68814 244.44144 306.4743 244.6118 299.2365 L 244.61546 299.2365 L 244.61546 298.95268 C 244.6155 298.9335 244.6155 298.9143 244.61546 298.8951 L 244.61546 265.37415 L 119.88454 265.37415 L 119.88454 298.8951 C 119.8845 298.9143 119.8845 298.9335 119.88454 298.95268 L 119.88454 299.2365 Z" fill="#f3f3f3"/>
+          <path d="M 119.88819 299.2365 C 120.05856 306.4743 126.14616 313.68814 138.15101 319.2107 C 162.50622 330.41482 201.99378 330.41482 226.349 319.2107 C 238.35384 313.68814 244.44144 306.4743 244.6118 299.2365 L 244.61546 299.2365 L 244.61546 298.95268 C 244.6155 298.9335 244.6155 298.9143 244.61546 298.8951 L 244.61546 265.37415 L 119.88454 265.37415 L 119.88454 298.8951 C 119.8845 298.9143 119.8845 298.9335 119.88454 298.95268 L 119.88454 299.2365 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_116">
+          <path d="M 38.2689 140.80315 C 38.2689 194.04375 71.20742 303.4581 182.25 303.4581 C 293.29258 303.4581 326.2311 196.77532 326.2311 140.38323 C 326.2311 86.10752 38.2689 87.56255 38.2689 140.80315 Z" fill="#f3f3f3"/>
+          <path d="M 38.2689 140.80315 C 38.2689 194.04375 71.20742 303.4581 182.25 303.4581 C 293.29258 303.4581 326.2311 196.77532 326.2311 140.38323 C 326.2311 86.10752 38.2689 87.56255 38.2689 140.80315 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_115">
+          <ellipse cx="182.25" cy="140.44936" rx="144.000230097873" ry="49.5632303377532" fill="#f3f3f3"/>
+          <ellipse cx="182.25" cy="140.44936" rx="144.000230097873" ry="49.5632303377532" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+        <g id="Graphic_114">
+          <ellipse cx="182.25" cy="140.44936" rx="137.634233555296" ry="46.7161685594768" fill="#e1e1e1"/>
+          <ellipse cx="182.25" cy="140.44936" rx="137.634233555296" ry="46.7161685594768" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

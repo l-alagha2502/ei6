@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="49.75 60.79542 265 297" width="265" height="297">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 49.75 60.79542 L 314.75 60.79542 L 314.75 357.7954 L 49.75 357.7954 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross,_Tau_(2)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross, Tau (2)</title>
+    <g id="Cross,_Tau_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_15">
+        <path d="M 312.39617 63.09084 C 297.44295 93.59703 243.79214 114.99287 182.25 114.99287 C 120.70786 114.99287 67.05705 93.59703 52.10383 63.09084 L 52.10383 198.47692 C 64.37849 173.43471 103.14031 154.03884 152.39268 148.29379 L 152.39268 292.5 C 153 310.7466 125.29897 346.40915 106.24471 355.5 L 258.2456 355.5 C 239.19492 346.4049 211.5 310.5 212.10732 292.5 L 212.10732 148.29379 C 261.3597 154.03884 300.1215 173.43471 312.39617 198.47692 Z" fill="#f3f3f3"/>
+        <path d="M 312.39617 63.09084 C 297.44295 93.59703 243.79214 114.99287 182.25 114.99287 C 120.70786 114.99287 67.05705 93.59703 52.10383 63.09084 L 52.10383 198.47692 C 64.37849 173.43471 103.14031 154.03884 152.39268 148.29379 L 152.39268 292.5 C 153 310.7466 125.29897 346.40915 106.24471 355.5 L 258.2456 355.5 C 239.19492 346.4049 211.5 310.5 212.10732 292.5 L 212.10732 148.29379 C 261.3597 154.03884 300.1215 173.43471 312.39617 198.47692 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

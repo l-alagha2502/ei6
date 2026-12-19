@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="76.5 60.75 211.5 297" width="211.5" height="297">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 76.5 60.75 L 288 60.75 L 288 346.5 L 275.98295 357.75 L 76.5 357.75 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Weinleiter_(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Weinleiter (2)</title>
+    <g id="Weinleiter_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_119">
+        <g id="Graphic_117">
+          <rect x="108.71408" y="108.98283" width="147.07184" height="22.5" fill="#f3f3f3"/>
+          <rect x="108.71408" y="108.98283" width="147.07184" height="22.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_116">
+          <rect x="108.71408" y="287.01717" width="147.07184" height="22.5" fill="#f3f3f3"/>
+          <rect x="108.71408" y="287.01717" width="147.07184" height="22.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_115">
+          <path d="M 112.58439 67.98363 L 139.67657 67.98363 C 139.67657 67.98363 108.71408 118.29768 108.71408 211.18516 C 108.71408 304.07263 139.67657 350.51637 139.67657 350.51637 L 112.58439 350.51637 C 112.58439 350.51637 81.6219 304.07263 81.6219 211.18516 C 81.6219 118.29768 112.58439 67.98363 112.58439 67.98363 Z" fill="#f3f3f3"/>
+          <path d="M 112.58439 67.98363 L 139.67657 67.98363 C 139.67657 67.98363 108.71408 118.29768 108.71408 211.18516 C 108.71408 304.07263 139.67657 350.51637 139.67657 350.51637 L 112.58439 350.51637 C 112.58439 350.51637 81.6219 304.07263 81.6219 211.18516 C 81.6219 118.29768 112.58439 67.98363 112.58439 67.98363 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_114">
+          <path d="M 251.9156 67.98363 L 224.82343 67.98363 C 224.82343 67.98363 255.78592 118.29768 255.78592 211.18516 C 255.78592 304.07263 224.82343 350.51637 224.82343 350.51637 L 251.9156 350.51637 C 251.9156 350.51637 282.8781 304.07263 282.8781 211.18516 C 282.8781 118.29768 251.9156 67.98363 251.9156 67.98363 Z" fill="#f3f3f3"/>
+          <path d="M 251.9156 67.98363 L 224.82343 67.98363 C 224.82343 67.98363 255.78592 118.29768 255.78592 211.18516 C 255.78592 304.07263 224.82343 350.51637 224.82343 350.51637 L 251.9156 350.51637 C 251.9156 350.51637 282.8781 304.07263 282.8781 211.18516 C 282.8781 118.29768 251.9156 67.98363 251.9156 67.98363 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="36 75.15 292.5 256.5" width="292.5" height="256.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 75.15 L 328.5 75.15 L 328.5 292.18846 L 216 331.65 L 36 331.65 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Lozenges,_Three,_Conjoined_In_Pall" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Lozenges, Three, Conjoined In Pall</title>
+    <g id="Lozenges,_Three,_Conjoined_In_Pall_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <g id="Graphic_56">
+          <path d="M 182.25 161.83078 L 229.75768 244.96922 L 182.25 328.10766 L 134.74232 244.96922 Z" fill="#f3f3f3"/>
+          <path d="M 182.25 161.83078 L 229.75768 244.96922 L 182.25 328.10766 L 134.74232 244.96922 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_55">
+          <path d="M 182.25 161.83078 L 278.00384 161.40442 L 326.25 78.69234 L 230.49616 79.1187 Z" fill="#f3f3f3"/>
+          <path d="M 182.25 161.83078 L 278.00384 161.40442 L 326.25 78.69234 L 230.49616 79.1187 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_54">
+          <path d="M 182.25 161.83078 L 134.00384 79.1187 L 38.25 78.69234 L 86.49616 161.40442 Z" fill="#f3f3f3"/>
+          <path d="M 182.25 161.83078 L 134.00384 79.1187 L 38.25 78.69234 L 86.49616 161.40442 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="67.69278 63 229.30722 351" width="229.30722" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 67.69278 63 L 297 63 L 297 414 L 67.69278 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Musical_Note_(11)" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Musical Note (11)</title>
+    <g id="Musical_Note_(11)_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_2">
+        <path d="M 185.9794 411.75 L 292.5 227.61907 L 178.48958 65.25 L 72.19278 249.62606 Z M 198.05656 328.5264 L 123.8104 222.49189 L 166.47157 148.60056 L 240.71774 254.63507 Z" fill="#f3f3f3"/>
+        <path d="M 185.9794 411.75 L 292.5 227.61907 L 178.48958 65.25 L 72.19278 249.62606 Z M 198.05656 328.5264 L 123.8104 222.49189 L 166.47157 148.60056 L 240.71774 254.63507 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <g id="Graphic_11">
+        <rect x="297" y="407.3976" width="76.752" height="92.1024" id="path"/>
+        <clipPath id="clip_path">
+          <use xl:href="#path"/>
+        </clipPath>
+        <g clip-path="url(#clip_path)">
+          <image xl:href="image951.pdf" width="223" height="349" transform="matrix(.26 0 0 .2624 306.386 407.66)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

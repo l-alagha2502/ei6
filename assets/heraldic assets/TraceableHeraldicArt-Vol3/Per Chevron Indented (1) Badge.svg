@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Chevron_Indented_(1)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Chevron Indented (1)</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Chevron_Indented_(1)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_44">
+        <path d="M 469.0212 318.54502 L 426.50477 318.54502 L 426.50477 392.46875 L 752.464 392.46875 L 752.464 318.54502 L 709.9476 318.54502 L 709.9476 258.7071 L 667.43114 258.7071 L 667.43114 198.86917 L 624.92206 198.86917 L 624.92206 139.03125 L 554.0467 139.03125 L 554.0467 198.86917 L 511.5376 198.86917 L 511.5376 258.7071 L 469.0212 258.7071 Z" fill="#e1e1e1"/>
+        <path d="M 469.0212 318.54502 L 426.50477 318.54502 L 426.50477 392.46875 L 752.464 392.46875 L 752.464 318.54502 L 709.9476 318.54502 L 709.9476 258.7071 L 667.43114 258.7071 L 667.43114 198.86917 L 624.92206 198.86917 L 624.92206 139.03125 L 554.0467 139.03125 L 554.0467 198.86917 L 511.5376 198.86917 L 511.5376 258.7071 L 469.0212 258.7071 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

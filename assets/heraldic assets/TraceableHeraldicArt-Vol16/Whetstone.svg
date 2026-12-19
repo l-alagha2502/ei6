@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="54 99 315 72" width="315" height="72">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 54 99 L 369 99 L 369 171 L 54 171 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Whetstone" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Whetstone</title>
+    <g id="Whetstone_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_385">
+        <g id="Graphic_388">
+          <rect x="61.35786" y="143.20615" width="262.59677" height="21.883065" fill="#f3f3f3"/>
+          <rect x="61.35786" y="143.20615" width="262.59677" height="21.883065" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_387">
+          <path d="M 362.25 104.91079 L 323.34677 143.20615 L 323.34677 165.08921 L 362.25 126.79385 Z" fill="#f3f3f3"/>
+          <path d="M 362.25 104.91079 L 323.34677 143.20615 L 323.34677 165.08921 L 362.25 126.79385 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_386">
+          <path d="M 362.25 104.91079 L 323.34677 143.20615 L 60.75 143.20615 L 99.65323 104.91079 Z" fill="#f3f3f3"/>
+          <path d="M 362.25 104.91079 L 323.34677 143.20615 L 60.75 143.20615 L 99.65323 104.91079 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

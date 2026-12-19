@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="74.806185 179.79025 417.164 451.15395" width="417.164" height="451.15395">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 74.806185 179.79025 L 491.9702 179.79025 L 491.9702 630.9442 L 74.806185 630.9442 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Tilting_Shield_3" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Tilting Shield 3</title>
+    <g id="Tilting_Shield_3_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Line_38">
+        <line x1="154.25812" y1="567.4434" x2="491.7202" y2="181.43709" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_21">
+        <line x1="158.50521" y1="394.04635" x2="488.10907" y2="394.04635" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_40">
+        <line x1="444.74987" y1="552.59343" x2="142.71837" y2="207.4017" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_20">
+        <line x1="306" y1="630.6942" x2="306" y2="180.04025" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Tilting_Shield_3_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_30">
+        <path d="M 305.8419 621.1979 C 382.5 621.1979 439.6 556.2 459 508.5 C 478.4 460.8 478.47093 403.00535 479.98547 345.50268 C 481.5 288 468 234 486 189 C 450 198 405 198 297 189 C 175.23212 179.1313 135 234 112.5 225 C 125.1 245.7 103.5 270 94.5 288 C 85.5 306 58.5 346.5 94.5 369 C 110.4 338.4 130.4 335.2 144 342 C 157.6 348.8 172.8 381.6 166.5 409.5 C 160.2 437.4 126 459 126 459 C 126 459 125.2 504.4 153 549 C 180.8 593.6 229.18377 621.1979 305.8419 621.1979 Z" fill="white"/>
+        <path d="M 305.8419 621.1979 C 382.5 621.1979 439.6 556.2 459 508.5 C 478.4 460.8 478.47093 403.00535 479.98547 345.50268 C 481.5 288 468 234 486 189 C 450 198 405 198 297 189 C 175.23212 179.1313 135 234 112.5 225 C 125.1 245.7 103.5 270 94.5 288 C 85.5 306 58.5 346.5 94.5 369 C 110.4 338.4 130.4 335.2 144 342 C 157.6 348.8 172.8 381.6 166.5 409.5 C 160.2 437.4 126 459 126 459 C 126 459 125.2 504.4 153 549 C 180.8 593.6 229.18377 621.1979 305.8419 621.1979 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

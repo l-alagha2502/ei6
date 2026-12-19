@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="40.5 63 144 351" width="144" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 63 L 184.5 63 L 184.5 414 L 40.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-04-02 19:59:51 +0000</dc:date>
+  </metadata>
+  <g id="Flail" stroke-opacity="1" fill="none" stroke-dasharray="none" fill-opacity="1" stroke="none">
+    <title>Flail</title>
+    <g id="Flail: Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_770">
+          <path d="M 161.97536 86.3606 L 161.97536 86.3606 C 161.02452 86.3606 160.25372 87.1314 160.25372 88.08223 L 160.25372 410.02836 C 160.25372 410.9792 161.02452 411.75 161.97536 411.75 L 174.02682 411.75 C 174.97765 411.75 175.74845 410.9792 175.74845 410.02836 L 175.74845 88.08223 C 175.74845 87.1314 174.97765 86.3606 174.02682 86.3606 Z" fill="#f3f3f3"/>
+          <path d="M 161.97536 86.3606 L 161.97536 86.3606 C 161.02452 86.3606 160.25372 87.1314 160.25372 88.08223 L 160.25372 410.02836 C 160.25372 410.9792 161.02452 411.75 161.97536 411.75 L 174.02682 411.75 C 174.97765 411.75 175.74845 410.9792 175.74845 410.02836 L 175.74845 88.08223 C 175.74845 87.1314 174.97765 86.3606 174.02682 86.3606 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_769">
+          <path d="M 93.03697 194.42313 L 93.03697 194.42313 C 104.38278 183.07738 108.10208 146.48875 165.62334 88.96749 C 165.62334 88.96749 160.14512 83.48928 157.40602 80.75017 C 99.88475 138.27143 63.29613 141.99073 51.95038 153.33654 C 40.60457 164.68229 40.60457 183.07738 51.95038 194.42313 C 63.29613 205.76894 81.69122 205.76894 93.03697 194.42313 Z" fill="#f3f3f3"/>
+          <path d="M 93.03697 194.42313 L 93.03697 194.42313 C 104.38278 183.07738 108.10208 146.48875 165.62334 88.96749 C 165.62334 88.96749 160.14512 83.48928 157.40602 80.75017 C 99.88475 138.27143 63.29613 141.99073 51.95038 153.33654 C 40.60457 164.68229 40.60457 183.07738 51.95038 194.42313 C 63.29613 205.76894 81.69122 205.76894 93.03697 194.42313 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_768">
+          <circle cx="168.00109" cy="78.80789" r="13.5579134897528" fill="#f3f3f3"/>
+          <circle cx="168.00109" cy="78.80789" r="13.5579134897528" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_767">
+          <circle cx="168.00109" cy="78.80789" r="13.5579134897528" fill="#f3f3f3"/>
+          <circle cx="168.00109" cy="78.80789" r="13.5579134897528" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

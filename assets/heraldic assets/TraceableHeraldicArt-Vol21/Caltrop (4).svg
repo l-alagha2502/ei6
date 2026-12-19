@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="54 94.5 256.5 229.5" width="256.5" height="229.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 54 94.5 L 310.5 94.5 L 310.5 324 L 54 324 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Caltrop_(4)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Caltrop (4)</title>
+    <g id="Caltrop_(4)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_113">
+        <path d="M 159.2566 231.91354 L 180.72031 101.21082 C 180.82766 100.5571 181.34006 100.0447 181.99377 99.93735 C 182.83528 99.79916 183.62948 100.36931 183.76767 101.21082 L 205.2288 231.89787 L 307.68446 315.84265 C 308.3441 316.3831 308.4407 317.356 307.90025 318.01563 C 307.48043 318.52802 306.78057 318.71555 306.1608 318.4817 L 182.25098 271.73107 L 58.33922 318.4838 C 57.71944 318.71764 57.01956 318.5301 56.59974 318.0177 C 56.05928 317.35806 56.155904 316.38518 56.81555 315.84472 Z" fill="#f3f3f3"/>
+        <path d="M 159.2566 231.91354 L 180.72031 101.21082 C 180.82766 100.5571 181.34006 100.0447 181.99377 99.93735 C 182.83528 99.79916 183.62948 100.36931 183.76767 101.21082 L 205.2288 231.89787 L 307.68446 315.84265 C 308.3441 316.3831 308.4407 317.356 307.90025 318.01563 C 307.48043 318.52802 306.78057 318.71555 306.1608 318.4817 L 182.25098 271.73107 L 58.33922 318.4838 C 57.71944 318.71764 57.01956 318.5301 56.59974 318.0177 C 56.05928 317.35806 56.155904 316.38518 56.81555 315.84472 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

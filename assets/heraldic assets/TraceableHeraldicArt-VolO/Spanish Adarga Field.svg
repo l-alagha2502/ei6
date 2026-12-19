@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="149.48 179 313.04 434" width="313.04" height="434">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 149.48 179 L 462.52 179 L 462.52 613 L 149.48 613 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Spanish_Adarga" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Spanish Adarga</title>
+    <g id="Spanish_Adarga_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_101">
+        <path d="M 306 612 C 306 612 461.52 548.64 461.52 358.56 C 461.52 220.32 407.85143 180 361.77143 180 C 315.69143 180 306 220.32 306 220.32 C 306 220.32 296.30857 180 250.22857 180 C 204.14857 180 150.48 220.32 150.48 358.56 C 150.48 548.64 306 612 306 612 Z" fill="white"/>
+        <path d="M 306 612 C 306 612 461.52 548.64 461.52 358.56 C 461.52 220.32 407.85143 180 361.77143 180 C 315.69143 180 306 220.32 306 220.32 C 306 220.32 296.30857 180 250.22857 180 C 204.14857 180 150.48 220.32 150.48 358.56 C 150.48 548.64 306 612 306 612 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="58.5 67.5 301.5 227.42695" width="301.5" height="227.42695">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 58.5 67.5 L 360 67.5 L 360 294.92695 L 58.5 294.92695 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Matsukawabishi" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Matsukawabishi</title>
+    <g id="Matsukawabishi_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_25">
+        <path d="M 155.63961 133.86654 L 65.25 181.21348 L 155.63961 228.56042 L 124.67857 244.7781 L 209.25 289.07742 L 293.82143 244.7781 L 262.8604 228.56042 L 353.25 181.21348 L 262.8604 133.86654 L 293.82143 117.64885 L 209.25 73.34953 L 124.67857 117.64885 Z" fill="#f3f3f3"/>
+        <path d="M 155.63961 133.86654 L 65.25 181.21348 L 155.63961 228.56042 L 124.67857 244.7781 L 209.25 289.07742 L 293.82143 244.7781 L 262.8604 228.56042 L 353.25 181.21348 L 262.8604 133.86654 L 293.82143 117.64885 L 209.25 73.34953 L 124.67857 117.64885 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

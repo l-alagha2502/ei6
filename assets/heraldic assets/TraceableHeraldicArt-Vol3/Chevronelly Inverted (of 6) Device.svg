@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Chevronelly_Inverted_(of_6)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Chevronelly Inverted (of 6)</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Chevronelly_Inverted_(of_6)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <path d="M 257.913 66.5 L 220.48601 103.92698 L 183.05904 66.5 Z M 39.361014 66.5 L 101.20508 66.5 L 220.48601 185.78093 L 339.76695 66.5 L 401.5485 66.5 Z M 39.379616 86.52848 C 39.391757 102.79326 39.40654 129.47511 39.41317 168.41593 L 220.48601 349.48885 L 401.60704 168.3678 C 401.59954 129.55627 401.5829 102.85059 401.5693 86.55161 L 220.48601 267.6349 Z M 44.093195 254.95015 C 63.12782 346.44215 137.70697 442.93045 220.39004 500.6979 C 302.9734 442.961 377.74156 346.17324 396.88807 254.941 L 220.48601 431.3428 Z" fill="#e1e1e1"/>
+        <path d="M 257.913 66.5 L 220.48601 103.92698 L 183.05904 66.5 Z M 39.361014 66.5 L 101.20508 66.5 L 220.48601 185.78093 L 339.76695 66.5 L 401.5485 66.5 Z M 39.379616 86.52848 C 39.391757 102.79326 39.40654 129.47511 39.41317 168.41593 L 220.48601 349.48885 L 401.60704 168.3678 C 401.59954 129.55627 401.5829 102.85059 401.5693 86.55161 L 220.48601 267.6349 Z M 44.093195 254.95015 C 63.12782 346.44215 137.70697 442.93045 220.39004 500.6979 C 302.9734 442.961 377.74156 346.17324 396.88807 254.941 L 220.48601 431.3428 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <text transform="translate(36 562)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division. Must use two contrasting tinctures.</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

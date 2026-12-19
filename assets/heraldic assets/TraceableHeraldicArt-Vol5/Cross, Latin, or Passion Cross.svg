@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="66 62 232 331" width="232" height="331">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 66 62 L 298 62 L 298 393 L 66 393 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross,_Latin,_or_Passion_Cross" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross, Latin, or Passion Cross</title>
+    <g id="Cross,_Latin,_or_Passion_Cross_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_16">
+        <path d="M 153.94579 206.05421 L 153.94579 391.4101 L 210.55421 391.4101 L 210.55421 206.05421 L 297 206.05421 L 297 149.44579 L 210.55421 149.44579 L 210.55421 63 L 153.94579 63 L 153.94579 149.44579 L 67.5 149.44579 L 67.5 206.05421 Z" fill="#f3f3f3"/>
+        <path d="M 153.94579 206.05421 L 153.94579 391.4101 L 210.55421 391.4101 L 210.55421 206.05421 L 297 206.05421 L 297 149.44579 L 210.55421 149.44579 L 210.55421 63 L 153.94579 63 L 153.94579 149.44579 L 67.5 149.44579 L 67.5 206.05421 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

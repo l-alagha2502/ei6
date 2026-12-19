@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Staircase" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Staircase</title>
+    <g id="Staircase_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_1120">
+        <path d="M 137.09609 245.20963 L 192.91716 255.3589 L 253.81287 194.4632 L 197.9918 184.31392 Z" fill="#f3f3f3"/>
+        <path d="M 137.09609 245.20963 L 192.91716 255.3589 L 253.81287 194.4632 L 197.9918 184.31392 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1119">
+        <path d="M 137.09609 245.20963 L 132.02145 199.53785 L 192.91716 138.64214 L 197.9918 184.31392 Z" fill="#e1e1e1"/>
+        <path d="M 137.09609 245.20963 L 132.02145 199.53785 L 192.91716 138.64214 L 197.9918 184.31392 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1118">
+        <path d="M 197.9918 301.0307 L 253.81287 311.18 L 314.70858 250.28427 L 258.8875 240.135 Z" fill="#f3f3f3"/>
+        <path d="M 197.9918 301.0307 L 253.81287 311.18 L 314.70858 250.28427 L 258.8875 240.135 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1117">
+        <path d="M 197.9918 301.0307 L 192.91716 255.3589 L 253.81287 194.4632 L 258.8875 240.135 Z" fill="#e1e1e1"/>
+        <path d="M 197.9918 301.0307 L 192.91716 255.3589 L 253.81287 194.4632 L 258.8875 240.135 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1116">
+        <path d="M 258.8875 356.85177 L 314.70858 367.00105 L 375.6043 306.10534 L 319.78322 295.95606 Z" fill="#f3f3f3"/>
+        <path d="M 258.8875 356.85177 L 314.70858 367.00105 L 375.6043 306.10534 L 319.78322 295.95606 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1115">
+        <path d="M 258.8875 356.85177 L 253.81287 311.18 L 314.70858 250.28427 L 319.78322 295.95606 Z" fill="#e1e1e1"/>
+        <path d="M 258.8875 356.85177 L 253.81287 311.18 L 314.70858 250.28427 L 319.78322 295.95606 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1114">
+        <path d="M 76.20038 189.38856 L 132.02145 199.53785 L 192.91716 138.64214 L 137.09609 128.49285 Z" fill="#f3f3f3"/>
+        <path d="M 76.20038 189.38856 L 132.02145 199.53785 L 192.91716 138.64214 L 137.09609 128.49285 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1113">
+        <path d="M 76.20038 189.38856 L 71.12574 143.71678 L 132.02145 82.82107 L 137.09609 128.49285 Z" fill="#e1e1e1"/>
+        <path d="M 76.20038 189.38856 L 71.12574 143.71678 L 132.02145 82.82107 L 137.09609 128.49285 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1112">
+        <path d="M 76.20038 189.38856 L 132.02145 199.53785 L 137.09609 245.20963 Z" fill="#e1e1e1"/>
+        <path d="M 76.20038 189.38856 L 132.02145 199.53785 L 137.09609 245.20963 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1111">
+        <path d="M 137.09609 245.20963 L 192.91716 255.3589 L 197.9918 301.0307 Z" fill="#e1e1e1"/>
+        <path d="M 137.09609 245.20963 L 192.91716 255.3589 L 197.9918 301.0307 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1110">
+        <path d="M 197.9918 301.0307 L 253.81287 311.18 L 258.8875 356.85177 Z" fill="#e1e1e1"/>
+        <path d="M 197.9918 301.0307 L 253.81287 311.18 L 258.8875 356.85177 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1162">
+        <path d="M 319.21614 407.5691 C 342.47225 378.66194 362.2876 347.36526 376.654 315.55276 L 375.6043 306.10534 L 314.70858 367.00105 Z" fill="#e1e1e1"/>
+        <path d="M 319.21614 407.5691 C 342.47225 378.66194 362.2876 347.36526 376.654 315.55276 L 375.6043 306.10534 L 314.70858 367.00105 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1165">
+        <path d="M 317.08506 410.1995 C 317.79856 409.32495 318.50894 408.4481 319.21614 407.5691 L 314.70858 367.00105 L 258.8875 356.85177 Z" fill="#e1e1e1"/>
+        <path d="M 317.08506 410.1995 C 317.79856 409.32495 318.50894 408.4481 319.21614 407.5691 L 314.70858 367.00105 L 258.8875 356.85177 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1167">
+        <path d="M 39.393903 109.47826 C 39.398144 117.6863 39.402222 127.1533 39.405728 137.9495 L 71.12574 143.71678 L 132.02145 82.82107 L 76.20038 72.67178 Z" fill="#f3f3f3"/>
+        <path d="M 39.393903 109.47826 C 39.398144 117.6863 39.402222 127.1533 39.405728 137.9495 L 71.12574 143.71678 L 132.02145 82.82107 L 76.20038 72.67178 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1168">
+        <path d="M 39.405728 137.9495 C 39.40753 143.50003 39.40918 149.40189 39.410623 155.66462 L 76.20038 189.38856 L 71.12574 143.71678 Z" fill="#e1e1e1"/>
+        <path d="M 39.405728 137.9495 C 39.40753 143.50003 39.40918 149.40189 39.410623 155.66462 L 76.20038 189.38856 L 71.12574 143.71678 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1163">
+        <path d="M 39.410623 155.66462 C 39.41394 170.07002 39.416163 186.38475 39.416606 204.72498 L 293.22415 437.3819 C 301.4884 428.62193 309.46496 419.53974 317.08506 410.1995 Z" fill="#e1e1e1"/>
+        <path d="M 39.410623 155.66462 C 39.41394 170.07002 39.416163 186.38475 39.416606 204.72498 L 293.22415 437.3819 C 301.4884 428.62193 309.46496 419.53974 317.08506 410.1995 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Line_1104">
+        <line x1="40.08186" y1="192.16723" x2="300.61523" y2="427.33964" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_1103">
+        <line x1="39.165405" y1="175.19905" x2="308.50912" y2="418.31974" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_1166">
+        <path d="M 39.393903 109.47826 L 76.20038 72.67178 L 75.514625 66.5 L 39.361014 66.5 C 39.361014 66.5 39.378523 79.70906 39.393903 109.47826 Z" fill="#e1e1e1"/>
+        <path d="M 39.393903 109.47826 L 76.20038 72.67178 L 75.514625 66.5 L 39.361014 66.5 C 39.361014 66.5 39.378523 79.70906 39.393903 109.47826 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_1141">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_21">
+        <line x1="40.416667" y1="67.5" x2="33.666667" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_20">
+        <line x1="220.41667" y1="67.5" x2="220.41667" y2="58.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_19">
+        <line x1="400.41667" y1="67.5" x2="407.16667" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_18">
+        <line x1="89.35417" y1="378.5625" x2="96.10417" y2="371.8125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_17">
+        <line x1="351.486" y1="378.5625" x2="344.736" y2="371.8125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_16">
+        <line x1="220.41667" y1="508.5" x2="220.41667" y2="499.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_15">
+        <line x1="42.666667" y1="247.5" x2="33.666667" y2="247.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_14">
+        <line x1="407.16667" y1="247.5" x2="398.16667" y2="247.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

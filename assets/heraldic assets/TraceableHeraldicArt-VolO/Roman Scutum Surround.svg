@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="171.375 179.75 269.25 450.5" width="269.25" height="450.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 171.375 179.75 L 440.625 179.75 L 440.625 630.25 L 171.375 630.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Roman_Scutum" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Roman Scutum</title>
+    <g id="Roman_Scutum_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Line_19">
+        <line x1="306" y1="630" x2="306" y2="180" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_18">
+        <line x1="171.625" y1="405" x2="440.375" y2="405" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Group_31">
+        <g id="Line_17">
+          <line x1="424.125" y1="607.5" x2="187.875" y2="202.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_21">
+          <line x1="187.875" y1="607.5" x2="424.125" y2="202.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+      </g>
+    </g>
+    <g id="Roman_Scutum_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_30">
+        <path d="M 306 189 C 387 189 405 198 418.5 211.5 C 432 225 432 243 432 405 L 432 405 C 432 567 432 585 418.5 598.5 C 405 612 387 621 306 621 C 225 621 207 612 193.5 598.5 C 180 585 180 567 180 405 C 180 243 180 225 193.5 211.5 C 207 198 225 189 306 189 Z" fill="white"/>
+        <path d="M 306 189 C 387 189 405 198 418.5 211.5 C 432 225 432 243 432 405 L 432 405 C 432 567 432 585 418.5 598.5 C 405 612 387 621 306 621 C 225 621 207 612 193.5 598.5 C 180 585 180 567 180 405 C 180 243 180 225 193.5 211.5 C 207 198 225 189 306 189 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+      <g id="Graphic_33">
+        <path d="M 280.8 355.5 C 287.1 351 297 351 306 351 C 315 351 324.9 351 331.2 355.5 C 337.5 360 342 377.676 342 405 C 342 432.324 337.5 450 331.2 454.5 C 324.9 459 315 459 306 459 C 297 459 287.1 459 280.8 454.5 C 274.5 450 270 432.324 270 405 C 270 377.676 274.5 360 280.8 355.5 Z" fill="#f3f3f3" fill-opacity=".5"/>
+        <path d="M 280.8 355.5 C 287.1 351 297 351 306 351 C 315 351 324.9 351 331.2 355.5 C 337.5 360 342 377.676 342 405 C 342 432.324 337.5 450 331.2 454.5 C 324.9 459 315 459 306 459 C 297 459 287.1 459 280.8 454.5 C 274.5 450 270 432.324 270 405 C 270 377.676 274.5 360 280.8 355.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_34">
+        <circle cx="306" cy="405" r="27.0000431433512" fill="#f3f3f3" fill-opacity=".5"/>
+        <circle cx="306" cy="405" r="27.0000431433512" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="36 76.5 292.5 265.5" width="292.5" height="265.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 76.5 L 328.5 76.5 L 328.5 331.9432 L 311.8807 342 L 36 342 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Pick_(3)" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Pick (3)</title>
+    <g id="Pick_(3)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_113">
+        <g id="Graphic_116">
+          <path d="M 173.5 78.75 L 191 78.75 C 194.866 78.75 198 81.88401 198 85.75 L 198 332.75 C 198 336.616 194.866 339.75 191 339.75 L 173.5 339.75 C 169.634 339.75 166.5 336.616 166.5 332.75 L 166.5 85.75 C 166.5 81.88401 169.634 78.75 173.5 78.75 Z" fill="#f3f3f3"/>
+          <path d="M 173.5 78.75 L 191 78.75 C 194.866 78.75 198 81.88401 198 85.75 L 198 332.75 C 198 336.616 194.866 339.75 191 339.75 L 173.5 339.75 C 169.634 339.75 166.5 336.616 166.5 332.75 L 166.5 85.75 C 166.5 81.88401 169.634 78.75 173.5 78.75 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_115">
+          <path d="M 182.25 96.75 C 96.75 96.75 38.25 146.25 38.25 146.25 C 38.25 146.25 96.75 132.75 182.25 132.75 C 240.75 132.75 326.25 146.25 326.25 146.25 L 326.25 146.25 C 326.25 146.25 258.75 96.75 182.25 96.75 Z" fill="#e1e1e1"/>
+          <path d="M 182.25 96.75 C 96.75 96.75 38.25 146.25 38.25 146.25 C 38.25 146.25 96.75 132.75 182.25 132.75 C 240.75 132.75 326.25 146.25 326.25 146.25 L 326.25 146.25 C 326.25 146.25 258.75 96.75 182.25 96.75 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_114">
+          <path d="M 61.31933 137.25 C 61.31933 137.25 117 114.75 184.5 114.75 C 252 114.75 303.18067 137.25 303.18067 137.25" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

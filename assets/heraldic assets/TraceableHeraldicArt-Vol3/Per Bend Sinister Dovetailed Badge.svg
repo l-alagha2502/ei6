@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Bend_Sinister_Dovetailed" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Bend Sinister Dovetailed</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Bend_Sinister_Dovetailed_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_6">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+      <g id="Graphic_5">
+        <path d="M 752.46875 95.33333 L 752.46875 392.46875 L 455.33333 392.46875 L 479.6135 368.1886 L 435.9327 353.80407 L 479.9124 309.82438 L 494.2969 353.50516 L 538.2531 309.549 L 494.5723 295.1645 L 538.552 251.1848 L 552.9365 294.86558 L 596.89266 250.90942 L 553.2119 236.5249 L 597.1916 192.54521 L 611.5761 236.226 L 655.53224 192.26984 L 611.85146 177.88532 L 655.83115 133.90563 L 670.2157 177.5864 L 714.1718 133.63026 L 670.49105 119.24573 L 714.4707 75.26605 L 728.8553 118.94683 Z" fill="#e1e1e1"/>
+        <path d="M 752.46875 95.33333 L 752.46875 392.46875 L 455.33333 392.46875 L 479.6135 368.1886 L 435.9327 353.80407 L 479.9124 309.82438 L 494.2969 353.50516 L 538.2531 309.549 L 494.5723 295.1645 L 538.552 251.1848 L 552.9365 294.86558 L 596.89266 250.90942 L 553.2119 236.5249 L 597.1916 192.54521 L 611.5761 236.226 L 655.53224 192.26984 L 611.85146 177.88532 L 655.83115 133.90563 L 670.2157 177.5864 L 714.1718 133.63026 L 670.49105 119.24573 L 714.4707 75.26605 L 728.8553 118.94683 Z" stroke="black" stroke-linecap="round" stroke-linejoin="bevel" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

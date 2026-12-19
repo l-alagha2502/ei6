@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="63 117 292.5 126" width="292.5" height="126">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 117 L 355.5 117 L 355.5 243 L 63 243 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Winde" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Winde</title>
+    <g id="Winde_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_25">
+        <g id="Graphic_30">
+          <title>path826</title>
+          <path d="M 65.59948 138.84301 L 208.166 120.50111 L 207.75963 206.85206 L 247.12215 206.2308 L 247.12215 228.5951 L 184.56216 227.7542 L 188.67202 141.5033 Z" fill="#f3f3f3"/>
+          <path d="M 65.59948 138.84301 L 208.166 120.50111 L 207.75963 206.85206 L 247.12215 206.2308 L 247.12215 228.5951 L 184.56216 227.7542 L 188.67202 141.5033 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Group_26">
+          <g id="Graphic_29">
+            <title>path836</title>
+            <ellipse cx="299.0105" cy="217.97435" rx="47.8781508663116" ry="16.4728822325201" fill="#e1e1e1"/>
+            <ellipse cx="299.0105" cy="217.97435" rx="47.8781508663116" ry="16.4728822325201" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_28">
+            <title>path828</title>
+            <ellipse cx="253.97445" cy="217.97435" rx="8.85417914382678" ry="21.524565207306" fill="#e1e1e1"/>
+            <ellipse cx="253.97445" cy="217.97435" rx="8.85417914382678" ry="21.524565207306" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_27">
+            <title>ellipse834</title>
+            <ellipse cx="344.04635" cy="217.9743" rx="8.85417914382674" ry="21.524565207306" fill="#e1e1e1"/>
+            <ellipse cx="344.04635" cy="217.9743" rx="8.85417914382674" ry="21.524565207306" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Chevronelly_Issuant_From_Dexter" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Chevronelly Issuant From Dexter</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" fill="#f5f5f5"/>
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Chevronelly_Issuant_From_Dexter_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_4">
+        <text transform="translate(36 515)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">Equal field division. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="25" xml:space="preserve">Must use two contrasting tinctures.</tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="44" xml:space="preserve">Considered a Step From </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="58" xml:space="preserve">Core Practice (SFCP).</tspan>
+        </text>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 401.6107 138.59403 C 401.6044 158.25885 401.6 182.2953 401.59995 211.12173 L 256.97818 66.5 L 329.51664 66.5 Z M 381.26666 305.21158 C 350.4328 380.32924 288.2392 453.4596 220.6266 500.6979 C 213.90258 495.9969 207.23038 491.03705 200.63579 485.84237 Z M 162.04644 451.89325 C 149.86787 439.98645 138.1922 427.3553 127.21704 414.1842 L 293.40125 248 L 111.90125 66.5 L 184.43971 66.5 L 365.9397 248 Z M 96.20583 372.65693 C 86.24459 357.66335 77.30539 342.2692 69.62703 326.69727 L 148.32433 248 L 39.516634 139.1923 L 39.41753 139.29141 C 39.43466 91.37663 39.464603 69.02282 39.467854 66.702625 L 39.516634 66.65385 L 220.8628 248 Z M 49.10177 274.68407 C 42.87354 253.42592 39.443714 232.29374 39.405936 211.84145 L 39.516634 211.73077 L 75.785865 248 Z" fill="#e1e1e1"/>
+        <path d="M 401.6107 138.59403 C 401.6044 158.25885 401.6 182.2953 401.59995 211.12173 L 256.97818 66.5 L 329.51664 66.5 Z M 381.26666 305.21158 C 350.4328 380.32924 288.2392 453.4596 220.6266 500.6979 C 213.90258 495.9969 207.23038 491.03705 200.63579 485.84237 Z M 162.04644 451.89325 C 149.86787 439.98645 138.1922 427.3553 127.21704 414.1842 L 293.40125 248 L 111.90125 66.5 L 184.43971 66.5 L 365.9397 248 Z M 96.20583 372.65693 C 86.24459 357.66335 77.30539 342.2692 69.62703 326.69727 L 148.32433 248 L 39.516634 139.1923 L 39.41753 139.29141 C 39.43466 91.37663 39.464603 69.02282 39.467854 66.702625 L 39.516634 66.65385 L 220.8628 248 Z M 49.10177 274.68407 C 42.87354 253.42592 39.443714 232.29374 39.405936 211.84145 L 39.516634 211.73077 L 75.785865 248 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

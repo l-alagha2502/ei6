@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="36 60.74866 292.5 281.25134" width="292.5" height="281.25134">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 60.74866 L 328.5 60.74866 L 328.5 342 L 36 342 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mullet_Voided" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Mullet Voided</title>
+    <g id="Mullet_Voided_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_23">
+        <path d="M 182.25 64.42219 L 148.25621 169.04432 L 38.25 169.04432 L 127.2469 233.70434 L 93.25311 338.32647 L 182.25 273.66644 L 271.2469 338.32647 L 237.2531 233.70434 L 326.25 169.04432 L 216.2438 169.04432 Z M 182.25 144.33332 L 198.30262 193.73821 L 250.25 193.73821 L 208.2237 224.27211 L 224.2763 273.677 L 182.25 243.1431 L 140.22369 273.677 L 156.27631 224.27211 L 114.25 193.73821 L 166.19738 193.73821 Z" fill="#f3f3f3"/>
+        <path d="M 182.25 64.42219 L 148.25621 169.04432 L 38.25 169.04432 L 127.2469 233.70434 L 93.25311 338.32647 L 182.25 273.66644 L 271.2469 338.32647 L 237.2531 233.70434 L 326.25 169.04432 L 216.2438 169.04432 Z M 182.25 144.33332 L 198.30262 193.73821 L 250.25 193.73821 L 208.2237 224.27211 L 224.2763 273.677 L 182.25 243.1431 L 140.22369 273.677 L 156.27631 224.27211 L 114.25 193.73821 L 166.19738 193.73821 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

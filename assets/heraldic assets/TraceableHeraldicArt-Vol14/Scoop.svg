@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="72 63 220.5 351" width="220.5" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 72 63 L 292.5 63 L 292.5 360 L 207.6923 414 L 72 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Scoop" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Scoop</title>
+    <g id="Scoop_Content" clip-path="url(#artboard_clip_path)">
+      <title>Content</title>
+      <g id="Group_60">
+        <g id="Graphic_59">
+          <path d="M 78.59846 90.03294 C 78.59846 90.03294 101.1314 67.5 182.25 67.5 C 263.3686 67.5 285.90154 90.03294 285.90154 90.03294 C 285.90154 90.03294 254.35542 148.6186 236.32906 265.7899 L 128.17094 265.7899 C 110.14458 144.112 78.59846 90.03294 78.59846 90.03294 Z" fill="#f3f3f3"/>
+          <path d="M 78.59846 90.03294 C 78.59846 90.03294 101.1314 67.5 182.25 67.5 C 263.3686 67.5 285.90154 90.03294 285.90154 90.03294 C 285.90154 90.03294 254.35542 148.6186 236.32906 265.7899 L 128.17094 265.7899 C 110.14458 144.112 78.59846 90.03294 78.59846 90.03294 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_58">
+          <path d="M 161.97035 292.82943 L 202.52965 292.82943 L 204.76018 405.49414 C 204.76018 405.49414 182.27276 414.5073 159.73982 405.49414 Z" fill="#f3f3f3"/>
+          <path d="M 161.97035 292.82943 L 202.52965 292.82943 L 204.76018 405.49414 C 204.76018 405.49414 182.27276 414.5073 159.73982 405.49414 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_57">
+          <path d="M 78.59846 90.03294 C 139.43741 90.03294 92.11823 265.7899 182.25 265.7899 C 272.38177 265.7899 222.8093 94.53953 285.90154 90.03294 C 254.35542 148.6186 285.90154 297.336 182.25 297.336 C 78.59846 297.336 107.89129 139.58505 78.59846 90.03294 Z" fill="#f3f3f3"/>
+          <path d="M 78.59846 90.03294 C 139.43741 90.03294 92.11823 265.7899 182.25 265.7899 C 272.38177 265.7899 222.8093 94.53953 285.90154 90.03294 C 254.35542 148.6186 285.90154 297.336 182.25 297.336 C 78.59846 297.336 107.89129 139.58505 78.59846 90.03294 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

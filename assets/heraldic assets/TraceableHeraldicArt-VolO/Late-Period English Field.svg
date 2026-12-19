@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="116 186.73044 380 436.7" width="380" height="436.7">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 116 186.73044 L 496 186.73044 L 496 623.43044 L 116 623.43044 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Late-Period_English" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Late-Period English</title>
+    <g id="Late-Period_English_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_44">
+        <path d="M 154.8 546.83044 C 154.8 567.7068 171.72366 584.63044 192.6 584.63044 L 268.2 584.63044 C 289.07634 584.63044 306 601.5541 306 622.43044 C 306 601.5541 322.92366 584.63044 343.8 584.63044 L 419.4 584.63044 C 440.27634 584.63044 457.2 567.7068 457.2 546.83044 L 457.2 225.53044 C 457.2 204.65407 474.12366 187.73044 495 187.73044 L 457.2 187.73044 L 154.8 187.73044 L 117 187.73044 C 137.87634 187.73044 154.8 204.65407 154.8 225.53044 Z" fill="white"/>
+        <path d="M 154.8 546.83044 C 154.8 567.7068 171.72366 584.63044 192.6 584.63044 L 268.2 584.63044 C 289.07634 584.63044 306 601.5541 306 622.43044 C 306 601.5541 322.92366 584.63044 343.8 584.63044 L 419.4 584.63044 C 440.27634 584.63044 457.2 567.7068 457.2 546.83044 L 457.2 225.53044 C 457.2 204.65407 474.12366 187.73044 495 187.73044 L 457.2 187.73044 L 154.8 187.73044 L 117 187.73044 C 137.87634 187.73044 154.8 204.65407 154.8 225.53044 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

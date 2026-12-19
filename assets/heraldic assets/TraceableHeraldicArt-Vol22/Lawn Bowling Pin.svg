@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="99 81 166.5 315" width="166.5" height="315">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 99 81 L 265.5 81 L 265.5 396 L 99 396 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2020-12-11 00:02:31 +0000</dc:date>
+  </metadata>
+  <g id="Lawn_Bowling_Pin" stroke-dasharray="none" stroke-opacity="1" fill="none" fill-opacity="1" stroke="none">
+    <title>Lawn Bowling Pin</title>
+    <g id="Lawn_Bowling_Pin: Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <g id="Graphic_61">
+          <path d="M 104.60821 322.99254 C 182.25 268.18657 127.44403 85.5 182.25 85.5 C 237.05597 85.5 182.25 268.18657 259.8918 322.99254 L 255.32463 377.7985 C 255.32463 377.7985 255.32463 391.5 182.25 391.5 C 109.17537 391.5 109.17537 377.7985 109.17537 377.7985 Z" fill="#f3f3f3"/>
+          <path d="M 104.60821 322.99254 C 182.25 268.18657 127.44403 85.5 182.25 85.5 C 237.05597 85.5 182.25 268.18657 259.8918 322.99254 L 255.32463 377.7985 C 255.32463 377.7985 255.32463 391.5 182.25 391.5 C 109.17537 391.5 109.17537 377.7985 109.17537 377.7985 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_60">
+          <path d="M 104.60821 322.99254 C 104.60821 322.99254 104.60821 336.69403 182.25 336.69403 C 259.8918 336.69403 259.8918 322.99254 259.8918 322.99254" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_59">
+          <path d="M 145.14179 247.23134 C 145.14179 247.23134 145.14179 254.48507 182.25 254.48507 C 219.3582 254.48507 219.3582 247.23134 219.3582 247.23134" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_58">
+          <path d="M 152.56343 171.70896 C 152.56343 171.70896 152.56343 176.94776 182.25 176.94776 C 211.93657 176.94776 211.93657 171.70896 211.93657 171.70896" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_57">
+          <path d="M 152.56343 184.43177 C 152.56343 184.43177 152.56343 189.67058 182.25 189.67058 C 211.93657 189.67058 211.93657 184.43177 211.93657 184.43177" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_56">
+          <path d="M 142.28731 260.93284 C 142.28731 260.93284 142.28731 268.18657 182.25 268.18657 C 222.21269 268.18657 222.21269 260.93284 222.21269 260.93284" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_55">
+          <path d="M 237.05597 345.82836 C 237.05597 359.52985 233.7208 375.06495 232.4888 373.23134" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_54">
+          <path d="M 246.1903 345.82836 C 246.1903 359.52985 242.85512 379.78025 241.62313 377.94664" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

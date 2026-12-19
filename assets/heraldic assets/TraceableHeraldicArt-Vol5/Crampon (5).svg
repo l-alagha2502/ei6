@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="45 67.5 274.5 324" width="274.5" height="324">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 45 67.5 L 319.5 67.5 L 319.5 365.95673 L 319.5 391.5 L 45 391.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Crampon_(5)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Crampon (5)</title>
+    <g id="Crampon_(5)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_45">
+        <rect x="297" y="380.3976" width="76.752" height="92.1024" id="path"/>
+        <clipPath id="clip_path">
+          <use xl:href="#path"/>
+        </clipPath>
+        <g clip-path="url(#clip_path)">
+          <image xl:href="image249.pdf" width="265" height="313" transform="translate(304.901 390.4538) scale(.23)"/>
+        </g>
+      </g>
+      <g id="Graphic_644">
+        <path d="M 51.35294 171.66176 L 234 74.25 L 227.91176 293.42647 L 313.14706 287.33824 L 130.5 384.75 L 136.58824 165.57353 Z" fill="#f3f3f3"/>
+        <path d="M 51.35294 171.66176 L 234 74.25 L 227.91176 293.42647 L 313.14706 287.33824 L 130.5 384.75 L 136.58824 165.57353 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

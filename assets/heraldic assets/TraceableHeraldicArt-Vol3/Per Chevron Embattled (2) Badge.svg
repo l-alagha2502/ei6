@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Per_Chevron_Embattled_(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Per Chevron Embattled (2)</title>
+    <g id="Fields_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Chevron_Embattled_(2)_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_4">
+        <path d="M 752.46875 342.49946 L 728.7108 358.76787 L 710.4482 332.08664 L 736.687 314.1178 L 718.5021 287.45776 L 692.2139 305.46194 L 673.9514 278.7807 L 700.28195 260.7412 L 682.1183 234.10943 L 655.73826 252.1772 L 637.4757 225.49597 L 663.9052 207.39994 L 645.7345 180.7611 L 619.2555 198.89247 L 600.993 172.21124 L 627.5143 154.04454 L 589.44905 98.23017 L 551.3979 154.0304 L 577.94046 172.21124 L 559.6779 198.89247 L 533.17776 180.7399 L 515.00704 207.3858 L 541.4577 225.49597 L 523.1952 252.1772 L 496.7869 234.0953 L 478.6232 260.72707 L 504.98206 278.7807 L 486.7195 305.46194 L 460.4101 287.44363 L 442.22527 314.10366 L 468.4852 332.08664 L 450.22264 358.76787 L 426.5 342.5275 L 426.5 392.46875 L 752.46875 392.46875 Z" fill="#e1e1e1"/>
+        <path d="M 752.46875 342.49946 L 728.7108 358.76787 L 710.4482 332.08664 L 736.687 314.1178 L 718.5021 287.45776 L 692.2139 305.46194 L 673.9514 278.7807 L 700.28195 260.7412 L 682.1183 234.10943 L 655.73826 252.1772 L 637.4757 225.49597 L 663.9052 207.39994 L 645.7345 180.7611 L 619.2555 198.89247 L 600.993 172.21124 L 627.5143 154.04454 L 589.44905 98.23017 L 551.3979 154.0304 L 577.94046 172.21124 L 559.6779 198.89247 L 533.17776 180.7399 L 515.00704 207.3858 L 541.4577 225.49597 L 523.1952 252.1772 L 496.7869 234.0953 L 478.6232 260.72707 L 504.98206 278.7807 L 486.7195 305.46194 L 460.4101 287.44363 L 442.22527 314.10366 L 468.4852 332.08664 L 450.22264 358.76787 L 426.5 342.5275 L 426.5 392.46875 L 752.46875 392.46875 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="35.4375 69.75 293.625 279" width="293.625" height="279">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 35.4375 69.75 L 329.0625 69.75 L 329.0625 338.1818 L 312.37926 348.75 L 35.4375 348.75 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Target,_Archery_(4)" fill-opacity="1" stroke-dasharray="none" stroke="none" stroke-opacity="1" fill="none">
+    <title>Target, Archery (4)</title>
+    <g id="Target,_Archery_(4)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_113">
+        <title>layer1</title>
+        <g id="Group_114">
+          <title>g927</title>
+          <g id="Group_120">
+            <title>g864</title>
+            <g id="Graphic_125">
+              <title>path849</title>
+              <path d="M 233.39635 113.7882 L 253.19733 76.23883 L 284.699 104.03719 L 251.73036 129.10948 Z" fill="#f3f3f3"/>
+              <path d="M 233.39635 113.7882 L 253.19733 76.23883 L 284.699 104.03719 L 251.73036 129.10948 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+            <g id="Graphic_124">
+              <title>path851</title>
+              <path d="M 282.1952 221.9173 L 324 229.29164 L 307.1624 267.78314 L 273.2119 244.0573 Z" fill="#f3f3f3"/>
+              <path d="M 282.1952 221.9173 L 324 229.29164 L 307.1624 267.78314 L 273.2119 244.0573 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+            <g id="Graphic_123">
+              <title>path853</title>
+              <path d="M 115.3067 126.35221 L 83.48554 98.25538 L 117.9281 74.19705 L 134.51917 112.14815 Z" fill="#f3f3f3"/>
+              <path d="M 115.3067 126.35221 L 83.48554 98.25538 L 117.9281 74.19705 L 134.51917 112.14815 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+            <g id="Graphic_122">
+              <title>path855</title>
+              <path d="M 89.19256 242.7717 L 52.52281 264.15787 L 40.5 223.9017 L 81.74155 220.07014 Z" fill="#f3f3f3"/>
+              <path d="M 89.19256 242.7717 L 52.52281 264.15787 L 40.5 223.9017 L 81.74155 220.07014 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+            <g id="Graphic_121">
+              <title>path857</title>
+              <path d="M 194.2898 302.95613 L 203.9053 344.30295 L 161.89391 343.91392 L 170.40048 303.37757 Z" fill="#f3f3f3"/>
+              <path d="M 194.2898 302.95613 L 203.9053 344.30295 L 161.89391 343.91392 L 170.40048 303.37757 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+            </g>
+          </g>
+          <g id="Graphic_119">
+            <title>path841</title>
+            <circle cx="182.6576" cy="202.15063" r="109.108272459702" fill="#f3f3f3"/>
+            <circle cx="182.6576" cy="202.15063" r="109.108272459702" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+          <g id="Graphic_118">
+            <title>path839</title>
+            <circle cx="182.6576" cy="202.15063" r="84.5824847714085" fill="#f3f3f3"/>
+            <circle cx="182.6576" cy="202.15063" r="84.5824847714085" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+          <g id="Graphic_117">
+            <title>path835</title>
+            <circle cx="182.6576" cy="202.15063" r="62.8370339514102" fill="#f3f3f3"/>
+            <circle cx="182.6576" cy="202.15063" r="62.8370339514102" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+          <g id="Graphic_116">
+            <title>path833</title>
+            <circle cx="182.6576" cy="202.15063" r="38.6752635381253" fill="#f3f3f3"/>
+            <circle cx="182.6576" cy="202.15063" r="38.6752635381253" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+          <g id="Graphic_115">
+            <title>path21</title>
+            <circle cx="182.6576" cy="202.15063" r="18.1047855934932" fill="#f3f3f3"/>
+            <circle cx="182.6576" cy="202.15063" r="18.1047855934932" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

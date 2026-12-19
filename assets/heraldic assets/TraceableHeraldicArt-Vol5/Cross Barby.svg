@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="35.4375 60.75 293.625 297" width="293.625" height="297">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 35.4375 60.75 L 329.0625 60.75 L 329.0625 346.5 L 317.94034 355.5 L 35.4375 357.75 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Barby" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross Barby</title>
+    <g id="Cross_Barby_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_111">
+        <path d="M 169.61842 120.82895 L 169.61842 196.61842 L 93.82895 196.61842 L 93.82895 173.88158 L 38.25 209.25 L 93.82895 244.61842 L 93.82895 221.88158 L 169.61842 221.88158 L 169.61842 297.67105 L 146.88158 297.67105 L 182.25 353.25 L 217.61842 297.67105 L 194.88158 297.67105 L 194.88158 221.88158 L 270.67105 221.88158 L 270.67105 244.61842 L 326.25 209.25 L 270.67105 173.88158 L 270.67105 196.61842 L 194.88158 196.61842 L 194.88158 120.82895 L 217.61842 120.82895 L 182.25 65.25 L 146.88158 120.82895 Z" fill="#f3f3f3"/>
+        <path d="M 169.61842 120.82895 L 169.61842 196.61842 L 93.82895 196.61842 L 93.82895 173.88158 L 38.25 209.25 L 93.82895 244.61842 L 93.82895 221.88158 L 169.61842 221.88158 L 169.61842 297.67105 L 146.88158 297.67105 L 182.25 353.25 L 217.61842 297.67105 L 194.88158 297.67105 L 194.88158 221.88158 L 270.67105 221.88158 L 270.67105 244.61842 L 326.25 209.25 L 270.67105 173.88158 L 270.67105 196.61842 L 194.88158 196.61842 L 194.88158 120.82895 L 217.61842 120.82895 L 182.25 65.25 L 146.88158 120.82895 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

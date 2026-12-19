@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="88.5 178.5 435 442.75" width="435" height="442.75">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 88.5 178.5 L 523.5 178.5 L 523.5 621.25 L 88.5 621.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Renaissance_Shield" fill="none" stroke-opacity="1" fill-opacity="1" stroke="none" stroke-dasharray="none">
+    <title>Renaissance Shield</title>
+    <g id="Renaissance_Shield_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Line_10">
+        <line x1="98.95518" y1="185.78231" x2="480.7115" y2="502.551" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="513.0448" y1="185.11565" x2="131.28851" y2="502.551" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="306" y1="198" x2="306" y2="189" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="306" y1="621" x2="306" y2="612" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_5">
+        <line x1="486.95" y1="360" x2="495.95" y2="360" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_4">
+        <line x1="116.05" y1="360" x2="125.05" y2="360" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Renaissance_Shield_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_8">
+        <path d="M 306 198 C 306 198 270 180 243 180 C 216 180 171 198 153 198 C 135 198 117 180 117 180 L 90 207 C 90 207 90 207 117 234 C 144 261 126 261 126 387 C 126 513 162 540 234 567 C 286.06154 586.5231 300.47858 601.3406 304.471 608.05006 L 306 612 L 307.529 608.05006 C 311.52142 601.3406 325.93846 586.5231 378 567 C 450 540 486 513 486 387 C 486 261 468 261 495 234 C 522 207 522 207 522 207 L 495 180 C 495 180 477 198 459 198 C 441 198 396 180 369 180 C 342 180 306 198 306 198 Z" fill="white"/>
+        <path d="M 306 198 C 306 198 270 180 243 180 C 216 180 171 198 153 198 C 135 198 117 180 117 180 L 90 207 C 90 207 90 207 117 234 C 144 261 126 261 126 387 C 126 513 162 540 234 567 C 286.06154 586.5231 300.47858 601.3406 304.471 608.05006 L 306 612 L 307.529 608.05006 C 311.52142 601.3406 325.93846 586.5231 378 567 C 450 540 486 513 486 387 C 486 261 468 261 495 234 C 522 207 522 207 522 207 L 495 180 C 495 180 477 198 459 198 C 441 198 396 180 369 180 C 342 180 306 198 306 198 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

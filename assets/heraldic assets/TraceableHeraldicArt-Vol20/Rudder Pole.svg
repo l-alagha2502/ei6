@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" viewBox="54 94.5 315 81" width="315" height="81">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 54 94.5 L 369 94.5 L 369 175.5 L 54 175.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Rudder_Pole" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Rudder Pole</title>
+    <g id="Rudder_Pole_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_385">
+        <title>layer1</title>
+        <g id="Group_386">
+          <title>g885</title>
+          <g id="Graphic_388">
+            <title>path826</title>
+            <path d="M 60.75 103.73024 L 133.03237 103.74439 C 142.00721 158.51738 313.258 150.56389 334.2229 123.23141 C 318.4057 117.21533 328.0571 101.47113 335.89044 99.1091 C 348.62996 95.47554 364.96007 102.1761 361.86837 119.03768 C 355.49443 144.36748 308.1277 156.74753 285.90112 161.3867 C 176.41975 179.63547 119.54819 169.74054 61.05633 163.5674 Z" fill="#f3f3f3"/>
+            <path d="M 60.75 103.73024 L 133.03237 103.74439 C 142.00721 158.51738 313.258 150.56389 334.2229 123.23141 C 318.4057 117.21533 328.0571 101.47113 335.89044 99.1091 C 348.62996 95.47554 364.96007 102.1761 361.86837 119.03768 C 355.49443 144.36748 308.1277 156.74753 285.90112 161.3867 C 176.41975 179.63547 119.54819 169.74054 61.05633 163.5674 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.3305878"/>
+          </g>
+          <g id="Graphic_387">
+            <title>path828</title>
+            <path d="M 87.29268 126.9299 L 122.52024 127.335 L 121.86175 148.70064 L 87.40099 148.08553 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="3.3442807"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

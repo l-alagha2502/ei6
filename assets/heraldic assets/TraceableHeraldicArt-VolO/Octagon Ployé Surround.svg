@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="130.3 170.75 351.5 450.5" width="351.5" height="450.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 130.3 170.75 L 481.8 170.75 L 481.8 621.25 L 130.3 621.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Octagon_Ploy" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Octagon Ployé</title>
+    <g id="Octagon_Ploy_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Line_13">
+        <line x1="168.46667" y1="252.33333" x2="161.71667" y2="245.58333" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_12">
+        <line x1="305.96667" y1="180" x2="305.96667" y2="171" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="443.88333" y1="252.33333" x2="450.63333" y2="245.58333" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="161.71667" y1="546.41667" x2="168.46667" y2="539.66667" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="450.3" y1="546.41667" x2="443.55" y2="539.66667" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="305.96667" y1="621" x2="305.96667" y2="612" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="139.55" y1="395.83333" x2="130.55" y2="395.83333" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="481.55" y1="395.83333" x2="472.55" y2="395.83333" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Octagon_Ploy_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_14">
+        <path d="M 305.05457 612 L 307.04543 612 C 312.40615 596.0847 321.42662 581.1307 334.10682 568.4506 C 363.7417 538.8155 405.7966 529.1703 443.5161 539.5149 C 428.87694 494.78345 436.132 441.5446 465.28134 405.24563 C 467.62017 402.3331 470.04657 399.59613 472.55 397.03466 L 472.55 394.96535 C 470.0466 392.4039 467.62017 389.6669 465.28134 386.75437 C 436.132 350.4554 428.87693 297.21655 443.5161 252.48512 C 405.7966 262.8297 363.7417 253.18447 334.10682 223.54943 C 321.42662 210.8693 312.40616 195.9153 307.04543 180 L 305.05457 180 C 299.69385 195.9153 290.67338 210.86928 277.99317 223.54943 C 248.35828 253.18447 206.3034 262.8297 168.58391 252.48512 C 183.22306 297.21655 175.96798 350.4554 146.81866 386.75437 C 144.47983 389.6669 142.05343 392.40387 139.55 394.96534 L 139.55 397.03465 C 142.05342 399.5961 144.47983 402.3331 146.81866 405.24563 C 175.96798 441.5446 183.22307 494.78345 168.58391 539.5149 C 206.3034 529.1703 248.35828 538.8155 277.99317 568.4506 C 290.67338 581.1307 299.69384 596.0847 305.05457 612 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

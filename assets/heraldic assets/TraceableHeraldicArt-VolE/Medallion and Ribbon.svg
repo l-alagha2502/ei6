@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="40.5 67.5 144 342" width="144" height="342">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 40.5 67.5 L 184.5 67.5 L 184.5 409.5 L 40.5 409.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Medallion_and_Ribbon" stroke="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Medallion and Ribbon</title>
+    <g id="Medallion_and_Ribbon_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Group_771">
+          <g id="Graphic_774">
+            <circle cx="112.5" cy="334.91637" r="70.6462083207304" fill="#f3f3f3"/>
+            <circle cx="112.5" cy="334.91637" r="70.6462083207304" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_773">
+            <path d="M 162.45428 284.9621 C 134.86528 257.37295 90.13472 257.37295 62.54572 284.9621 C 34.956585 312.5511 34.956585 357.28165 62.54572 384.87065 C 90.13472 412.4598 134.86528 412.4598 162.45428 384.87065 C 190.04342 357.28165 190.04342 312.5511 162.45428 284.9621 M 160.17887 287.2375 C 186.51132 313.56982 186.51132 356.2629 160.17887 382.59524 C 133.84655 408.9277 91.15345 408.9277 64.82113 382.59524 C 38.488676 356.2629 38.488676 313.56982 64.82113 287.2375 C 91.15345 260.90505 133.84655 260.90505 160.17887 287.2375" fill="#e1e1e1"/>
+            <path d="M 162.45428 284.9621 C 134.86528 257.37295 90.13472 257.37295 62.54572 284.9621 C 34.956585 312.5511 34.956585 357.28165 62.54572 384.87065 C 90.13472 412.4598 134.86528 412.4598 162.45428 384.87065 C 190.04342 357.28165 190.04342 312.5511 162.45428 284.9621 M 160.17887 287.2375 C 186.51132 313.56982 186.51132 356.2629 160.17887 382.59524 C 133.84655 408.9277 91.15345 408.9277 64.82113 382.59524 C 38.488676 356.2629 38.488676 313.56982 64.82113 287.2375 C 91.15345 260.90505 133.84655 260.90505 160.17887 287.2375" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Graphic_772">
+            <circle cx="112.5" cy="334.91637" r="67.4282839752729" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+        <g id="Group_767">
+          <g id="Graphic_770">
+            <path d="M 153.8213 71.4375 L 71.1787 71.4375 L 71.1787 224.91662 L 106.59696 260.33488 L 118.40304 260.33488 L 153.8213 224.91662 Z" fill="#f3f3f3"/>
+            <path d="M 153.8213 71.4375 L 71.1787 71.4375 L 71.1787 224.91662 L 106.59696 260.33488 L 118.40304 260.33488 L 153.8213 224.91662 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+          </g>
+          <g id="Graphic_769">
+            <rect x="104.62928" y="260.33488" width="15.741448" height="3.935362" fill="#ccc"/>
+            <rect x="104.62928" y="260.33488" width="15.741448" height="3.935362" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+          </g>
+          <g id="Graphic_768">
+            <path d="M 86.92015 71.4375 L 71.1787 71.4375 L 71.1787 224.91662 L 86.92015 240.65807 Z M 138.07985 240.65807 L 153.8213 224.91662 L 153.8213 71.4375 L 138.07985 71.4375 Z" fill="#e1e1e1"/>
+            <path d="M 86.92015 71.4375 L 71.1787 71.4375 L 71.1787 224.91662 L 86.92015 240.65807 Z M 138.07985 240.65807 L 153.8213 224.91662 L 153.8213 71.4375 L 138.07985 71.4375 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

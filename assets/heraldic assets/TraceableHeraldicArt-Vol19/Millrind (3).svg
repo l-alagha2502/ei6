@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="54 63 256.5 252" width="256.5" height="252">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 54 63 L 310.5 63 L 310.5 315 L 54 315 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Millrind_(3)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Millrind (3)</title>
+    <g id="Millrind_(3)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_3">
+        <g id="Graphic_8">
+          <path d="M 305.8633 291.89143 L 212.48137 198.5095 L 191.6228 219.36807 L 285.00474 312.75 Z" fill="#f3f3f3"/>
+          <path d="M 305.8633 291.89143 L 212.48137 198.5095 L 191.6228 219.36807 L 285.00474 312.75 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_7">
+          <path d="M 172.8772 158.63193 L 79.49526 65.25 L 58.63669 86.10857 L 152.01863 179.4905 Z" fill="#f3f3f3"/>
+          <path d="M 172.8772 158.63193 L 79.49526 65.25 L 58.63669 86.10857 L 152.01863 179.4905 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_6">
+          <path d="M 58.63669 291.89143 L 152.01863 198.5095 L 172.8772 219.36807 L 79.49526 312.75 Z" fill="#f3f3f3"/>
+          <path d="M 58.63669 291.89143 L 152.01863 198.5095 L 172.8772 219.36807 L 79.49526 312.75 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_5">
+          <path d="M 191.6228 158.63193 L 285.00474 65.25 L 305.8633 86.10857 L 212.48137 179.4905 Z" fill="#f3f3f3"/>
+          <path d="M 191.6228 158.63193 L 285.00474 65.25 L 305.8633 86.10857 L 212.48137 179.4905 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_4">
+          <path d="M 182.25 136.55827 L 129.80827 189 L 182.25 241.44173 L 234.69173 189 Z M 181.32327 167.69555 L 202.62772 189 L 181.32327 210.30445 L 160.01881 189 Z" fill="#f3f3f3"/>
+          <path d="M 182.25 136.55827 L 129.80827 189 L 182.25 241.44173 L 234.69173 189 Z M 181.32327 167.69555 L 202.62772 189 L 181.32327 210.30445 L 160.01881 189 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

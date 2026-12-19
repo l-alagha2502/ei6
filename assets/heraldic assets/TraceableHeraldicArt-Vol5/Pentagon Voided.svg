@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="36 99 292.5 276.74866" width="292.5" height="276.74866">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 99 L 328.5 99 L 328.5 375.74866 L 36 375.74866 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Pentagon_Voided" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Pentagon Voided</title>
+    <g id="Pentagon_Voided_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_23">
+        <path d="M 182.25 104.62433 L 45.297936 204.12603 L 97.60882 365.12263 L 266.89118 365.12263 L 319.20206 204.12603 Z M 182.25 147.37433 L 278.54442 217.33646 L 241.76333 330.5372 L 122.73667 330.5372 L 85.95558 217.33646 Z" fill="#f3f3f3"/>
+        <path d="M 182.25 104.62433 L 45.297936 204.12603 L 97.60882 365.12263 L 266.89118 365.12263 L 319.20206 204.12603 Z M 182.25 147.37433 L 278.54442 217.33646 L 241.76333 330.5372 L 122.73667 330.5372 L 85.95558 217.33646 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

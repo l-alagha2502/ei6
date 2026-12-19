@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="130.5 171 350.4855 450" width="350.4855" height="450">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 130.5 171 L 480.9855 171 L 480.9855 621 L 130.5 621 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Spanish_Renaissance_(2)" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Spanish Renaissance (2)</title>
+    <g id="Spanish_Renaissance_(2)_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Line_20">
+        <line x1="306" y1="617.625" x2="306" y2="174.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_19">
+        <line x1="138.75672" y1="392.88336" x2="473.2433" y2="392.88336" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_17">
+        <line x1="448.4011" y1="568.78704" x2="134.25672" y2="181.6574" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Spanish_Renaissance_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Line_34">
+        <line x1="163.59891" y1="568.78704" x2="477.7433" y2="181.6574" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_28">
+        <path d="M 306 612 C 319.0909 576 472.9091 631.6364 472.9091 477.8182 C 472.9091 350.1818 443.45455 369.8182 472.9091 186.54545 C 358.36364 252 306 180 306 180 C 306 180 253.63636 252 139.09091 186.54545 C 168.54545 369.8182 139.09091 350.1818 139.09091 477.8182 C 139.09091 631.6364 292.9091 576 306 612 Z" fill="white"/>
+        <path d="M 306 612 C 319.0909 576 472.9091 631.6364 472.9091 477.8182 C 472.9091 350.1818 443.45455 369.8182 472.9091 186.54545 C 358.36364 252 306 180 306 180 C 306 180 253.63636 252 139.09091 186.54545 C 168.54545 369.8182 139.09091 350.1818 139.09091 477.8182 C 139.09091 631.6364 292.9091 576 306 612 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

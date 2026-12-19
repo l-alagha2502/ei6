@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="94.5 63 175.5 351" width="175.5" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 94.5 63 L 270 63 L 270 360 L 216 414 L 94.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mitten_(3)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Mitten (3)</title>
+    <g id="Mitten_(3)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <g id="Graphic_61">
+          <path d="M 212.03994 412.28685 L 212.17886 339.8902 C 212.17886 339.8902 268.7911 303.17667 264.77634 188.2094 C 260.00316 51.52357 173.27226 64.44098 170.58458 65.49343 C 167.8969 66.545886 154.17804 78.22542 158.6095 93.15598 C 163.8005 112.49984 184.92877 144.6823 192.56302 168.25454 C 200.19728 191.82677 206.36947 251.54885 182.02194 256.48574 C 157.6744 261.42263 152.60841 192.20207 154.98135 164.79916 C 155.43569 150.17842 141.68312 142.3813 139.86402 141.48824 C 138.04492 140.59518 96.33438 135.78052 99.71457 220.53675 C 101.68631 276.99996 150.13087 337.9703 150.13087 337.9703 L 148.93653 412.28685 Z" fill="#f3f3f3"/>
+          <path d="M 212.03994 412.28685 L 212.17886 339.8902 C 212.17886 339.8902 268.7911 303.17667 264.77634 188.2094 C 260.00316 51.52357 173.27226 64.44098 170.58458 65.49343 C 167.8969 66.545886 154.17804 78.22542 158.6095 93.15598 C 163.8005 112.49984 184.92877 144.6823 192.56302 168.25454 C 200.19728 191.82677 206.36947 251.54885 182.02194 256.48574 C 157.6744 261.42263 152.60841 192.20207 154.98135 164.79916 C 155.43569 150.17842 141.68312 142.3813 139.86402 141.48824 C 138.04492 140.59518 96.33438 135.78052 99.71457 220.53675 C 101.68631 276.99996 150.13087 337.9703 150.13087 337.9703 L 148.93653 412.28685 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_60">
+          <path d="M 139.2075 142.19227 C 127.44422 185.31113 129.00683 230.05842 149.35652 258.00484 C 169.7062 285.95125 205.5565 283.8921 214.90652 239.57097 C 224.25654 195.24984 213.60418 123.80763 170.69416 65.74187" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_59">
+          <path d="M 133.39597 209.82504 C 133.39597 209.82504 157.19654 214.73446 157.19654 214.73446" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_58">
+          <path d="M 140.65877 242.26466 C 140.65877 242.26466 164.9434 241.84705 164.27414 241.87042" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_57">
+          <path d="M 197.07448 238.93236 C 197.07448 238.93236 214.71131 238.58608 214.72303 238.9215" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_56">
+          <path d="M 200.3247 214.98004 C 200.3247 214.98004 218.38428 212.29975 218.38428 212.29975" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_55">
+          <path d="M 182.3062 412.28685 C 182.3062 412.28685 182.3062 311.40473 182.3062 311.40473" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Line_54">
+          <path d="M 199.55389 309.7813 C 199.55389 309.7813 164.28772 340.5198 164.28772 340.5198 C 164.28772 340.5198 200.3247 361.72283 200.3247 361.72283 C 200.3247 361.72283 164.28772 389.64876 164.28772 389.64876 C 164.28772 389.64876 199.95495 412.28685 199.95495 412.28685" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

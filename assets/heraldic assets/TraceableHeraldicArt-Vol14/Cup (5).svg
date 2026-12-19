@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="58.5 76.5 247.5 324" width="247.5" height="324">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 58.5 76.5 L 306 76.5 L 306 400.5 L 58.5 400.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cup_(5)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Cup (5)</title>
+    <g id="Cup_(5)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_63">
+        <g id="Graphic_73">
+          <path d="M 301.0918 112.66581 C 301.3644 111.85288 301.49895 111.03769 301.49543 110.22253 C 301.46307 102.7474 289.82088 95.27478 266.56884 89.57148 C 220.0002 78.14893 144.4976 78.14893 97.92897 89.57148 C 74.67693 95.27478 63.034735 102.7474 63.00238 110.22248 C 62.998856 111.03769 63.1334 111.85288 63.406 112.66581 L 105.75109 368.99597 C 105.75109 375.9059 113.21968 382.8156 128.15687 388.0875 C 158.03108 398.6314 206.46672 398.6314 236.34094 388.0875 C 251.27812 382.8156 258.74672 375.9059 258.74672 368.9962 Z" fill="#f3f3f3"/>
+          <path d="M 301.0918 112.66581 C 301.3644 111.85288 301.49895 111.03769 301.49543 110.22253 C 301.46307 102.7474 289.82088 95.27478 266.56884 89.57148 C 220.0002 78.14893 144.4976 78.14893 97.92897 89.57148 C 74.67693 95.27478 63.034735 102.7474 63.00238 110.22248 C 62.998856 111.03769 63.1334 111.85288 63.406 112.66581 L 105.75109 368.99597 C 105.75109 375.9059 113.21968 382.8156 128.15687 388.0875 C 158.03108 398.6314 206.46672 398.6314 236.34094 388.0875 C 251.27812 382.8156 258.74672 375.9059 258.74672 368.9962 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Line_72">
+          <path d="M 232.37485 358.2225 C 204.81796 358.2225 204.55617 319.12266 182.7478 318.98564 C 160.93943 318.84863 160.10772 358.2273 132.12296 358.2273" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_71">
+          <path d="M 182.25116 110.25598 L 78.98063 124.88056 C 46.05161 110.8909 65.59315 93.0024 122.62789 84.92548 C 179.66263 76.84855 252.59266 81.64175 285.52168 95.63141 C 306.82302 104.68113 306.82302 115.83084 285.52168 124.88056 L 182.25116 110.25598 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+        <g id="Graphic_70">
+          <ellipse cx="182.2489" cy="110.25373" rx="101.247217689817" ry="20.2494435379635" fill="#e1e1e1" fill-opacity=".525804"/>
+          <ellipse cx="182.2489" cy="110.25373" rx="101.247217689817" ry="20.2494435379635" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Group_64">
+          <g id="Line_69">
+            <line x1="93.37649" y1="100.12902" x2="119.25074" y2="126.00327" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_68">
+            <line x1="86.0642" y1="104.06641" x2="105.93862" y2="123.81584" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_67">
+            <line x1="102.25123" y1="97.75409" x2="128.74755" y2="124.28385" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_66">
+            <line x1="111.37596" y1="95.62916" x2="138.92168" y2="123.19376" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+          <g id="Line_65">
+            <line x1="121.50067" y1="94.50419" x2="149.31381" y2="122.17635" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

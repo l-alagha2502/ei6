@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="76.5 76.5 211.5 324" width="211.5" height="324">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 76.5 76.5 L 288 76.5 L 288 400.5 L 76.5 400.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Tenterhook_(1)" stroke-opacity="1" stroke="none" fill="none" fill-opacity="1" stroke-dasharray="none">
+    <title>Tenterhook (1)</title>
+    <g id="Tenterhook_(1)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_53">
+        <path d="M 202.61638 81 L 281.36638 81 L 256.92672 396 C 256.92672 396 237.9181 222.2069 227.05603 195.05172 C 216.19397 167.89655 194.46983 132.59483 153.73707 132.59483 C 113.00431 132.59483 107.57328 162.46552 107.57328 178.75862 C 107.57328 195.05172 83.13362 197.76724 83.13362 176.0431 C 83.13362 154.31897 88.56466 105.43966 148.30603 105.43966 C 208.04741 105.43966 213.47845 132.59483 213.47845 132.59483 Z" fill="#f3f3f3"/>
+        <path d="M 202.61638 81 L 281.36638 81 L 256.92672 396 C 256.92672 396 237.9181 222.2069 227.05603 195.05172 C 216.19397 167.89655 194.46983 132.59483 153.73707 132.59483 C 113.00431 132.59483 107.57328 162.46552 107.57328 178.75862 C 107.57328 195.05172 83.13362 197.76724 83.13362 176.0431 C 83.13362 154.31897 88.56466 105.43966 148.30603 105.43966 C 208.04741 105.43966 213.47845 132.59483 213.47845 132.59483 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

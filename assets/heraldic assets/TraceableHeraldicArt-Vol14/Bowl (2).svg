@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="63 103.5 292.5 155.42695" width="292.5" height="155.42695">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 103.5 L 355.5 103.5 L 355.5 258.92695 L 63 258.92695 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Bowl_(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Bowl (2)</title>
+    <g id="Bowl_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_25">
+        <g id="Graphic_27">
+          <title>path4567</title>
+          <path d="M 353.25 108.56276 C 353.25 160.00906 325.8037 207.54739 281.24986 233.27048 C 236.69603 258.9936 181.80347 258.99352 137.24971 233.27028 C 92.69599 207.54704 65.249846 160.00864 65.25 108.56236 L 209.25 108.56276 Z" fill="#f3f3f3"/>
+          <path d="M 353.25 108.56276 C 353.25 160.00906 325.8037 207.54739 281.24986 233.27048 C 236.69603 258.9936 181.80347 258.99352 137.24971 233.27028 C 92.69599 207.54704 65.249846 160.00864 65.25 108.56236 L 209.25 108.56276 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_26">
+          <title>rect4569</title>
+          <rect x="147.74217" y="239.39225" width="124.46227" height="14.472348" fill="#f3f3f3"/>
+          <rect x="147.74217" y="239.39225" width="124.46227" height="14.472348" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

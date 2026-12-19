@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="54 60.74866 256.5 353.25134" width="256.5" height="353.25134">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 54 60.74866 L 310.5 60.74866 L 310.5 414 L 54 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Formy_Fitchy_(1)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross Formy Fitchy (1)</title>
+    <g id="Cross_Formy_Fitchy_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_12">
+        <rect x="296.53704" y="407.3976" width="76.752" height="92.1024" id="path"/>
+        <clipPath id="clip_path">
+          <use xl:href="#path"/>
+        </clipPath>
+        <g clip-path="url(#clip_path)">
+          <image xl:href="image53.pdf" width="247" height="349" transform="translate(302.80304 408.0788) scale(.26)"/>
+        </g>
+      </g>
+      <g id="Group_3">
+        <g id="Group_4">
+          <title>shape18-1</title>
+          <g id="Graphic_5">
+            <path d="M 182.25682 410.62433 L 206.29524 207.89601 C 245.04022 209.82734 280.95303 228.8015 304.41346 259.73578 L 304.41346 113.75117 C 279.54153 145.85146 241.74142 165.26575 201.19287 166.7657 C 202.76371 126.21655 222.46707 88.52546 254.84957 64.12433 L 182.55696 64.12433 L 181.94304 64.12433 L 109.65043 64.12433 C 142.03293 88.52546 161.73629 126.21655 163.30713 166.7657 C 122.75858 165.26575 84.95847 145.85146 60.08654 113.75117 L 60.08654 259.73578 C 83.54999 228.79796 119.46856 209.82338 158.2184 207.89601 Z" fill="#f3f3f3"/>
+            <path d="M 182.25682 410.62433 L 206.29524 207.89601 C 245.04022 209.82734 280.95303 228.8015 304.41346 259.73578 L 304.41346 113.75117 C 279.54153 145.85146 241.74142 165.26575 201.19287 166.7657 C 202.76371 126.21655 222.46707 88.52546 254.84957 64.12433 L 182.55696 64.12433 L 181.94304 64.12433 L 109.65043 64.12433 C 142.03293 88.52546 161.73629 126.21655 163.30713 166.7657 C 122.75858 165.26575 84.95847 145.85146 60.08654 113.75117 L 60.08654 259.73578 C 83.54999 228.79796 119.46856 209.82338 158.2184 207.89601 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

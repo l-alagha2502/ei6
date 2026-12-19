@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="35 62 295 295" width="295" height="295">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 35 62 L 330 62 L 330 357 L 35 357 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Wheel_(1)" stroke-opacity="1" fill="none" fill-opacity="1" stroke-dasharray="none" stroke="none">
+    <title>Wheel (1)</title>
+    <g id="Wheel_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_80">
+        <g id="Graphic_86">
+          <rect x="173.25" y="85.50007" width="18" height="247.5" fill="#f3f3f3"/>
+          <rect x="173.25" y="85.50007" width="18" height="247.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_85">
+          <rect x="58.5" y="200.25007" width="247.5" height="18" fill="#f3f3f3"/>
+          <rect x="58.5" y="200.25007" width="247.5" height="18" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_84">
+          <path d="M 263.3905 115.38165 L 276.11843 128.10957 L 101.1095 303.1185 L 88.38157 290.39058 Z" fill="#f3f3f3"/>
+          <path d="M 263.3905 115.38165 L 276.11843 128.10957 L 101.1095 303.1185 L 88.38157 290.39058 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_83">
+          <path d="M 88.38157 128.10957 L 101.1095 115.38165 L 276.11843 290.39058 L 263.3905 303.1185 Z" fill="#f3f3f3"/>
+          <path d="M 88.38157 128.10957 L 101.1095 115.38165 L 276.11843 290.39058 L 263.3905 303.1185 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_82">
+          <circle cx="182.25" cy="209.25007" r="33.750053929189" fill="#f3f3f3"/>
+          <circle cx="182.25" cy="209.25007" r="33.750053929189" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_81">
+          <path d="M 285.66425 105.83582 C 228.55012 48.721393 135.94988 48.721393 78.83575 105.83582 C 21.72132 162.94996 21.72132 255.5502 78.83575 312.66433 C 135.94988 369.77875 228.55012 369.77875 285.66425 312.66433 C 342.7787 255.5502 342.7787 162.94996 285.66425 105.83582 M 266.5724 124.92768 C 313.1426 171.49767 313.1426 247.00248 266.5724 293.57246 C 220.0024 340.1427 144.4976 340.1427 97.92761 293.57246 C 51.357384 247.00248 51.357384 171.49767 97.92761 124.92768 C 144.4976 78.35746 220.0024 78.35746 266.5724 124.92768" fill="#f3f3f3"/>
+          <path d="M 285.66425 105.83582 C 228.55012 48.721393 135.94988 48.721393 78.83575 105.83582 C 21.72132 162.94996 21.72132 255.5502 78.83575 312.66433 C 135.94988 369.77875 228.55012 369.77875 285.66425 312.66433 C 342.7787 255.5502 342.7787 162.94996 285.66425 105.83582 M 266.5724 124.92768 C 313.1426 171.49767 313.1426 247.00248 266.5724 293.57246 C 220.0024 340.1427 144.4976 340.1427 97.92761 293.57246 C 51.357384 247.00248 51.357384 171.49767 97.92761 124.92768 C 144.4976 78.35746 220.0024 78.35746 266.5724 124.92768" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="102.70195 173.15 410.4314 448.1" width="410.4314" height="448.1">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 102.70195 173.15 L 513.13333 173.15 L 513.13333 621.25 L 102.70195 621.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Tilting_Shield_2" fill="none" stroke-opacity="1" stroke-dasharray="none" stroke="none" fill-opacity="1">
+    <title>Tilting Shield 2</title>
+    <g id="Tilting_Shield_2_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Line_22">
+        <line x1="453.93333" y1="534.6" x2="141.26667" y2="210.33333" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_21">
+        <line x1="128.73333" y1="380.55" x2="497.68333" y2="380.55" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_20">
+        <line x1="306" y1="621" x2="306" y2="173.4" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_19">
+        <line x1="154.26667" y1="532.66667" x2="512.88333" y2="174.05" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+    </g>
+    <g id="Tilting_Shield_2_Layer_3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_18">
+        <path d="M 305.8419 612.1979 C 325.75694 561.50505 409.4907 588.2093 460.6362 506.28604 C 511.78166 424.36274 478.6276 337.34753 479.98547 269.00268 C 481.3433 200.65783 512.2343 184.02423 507.2555 180.4033 C 502.27675 176.7824 476.9303 198.73421 428.0479 198.73421 C 379.1655 198.73421 358.3452 182.66638 258.76993 182.44008 C 146.52144 182.44008 104.20195 273.0762 104.20195 273.0762 L 116.42255 276.13136 C 116.42255 276.13136 124.56962 255.31108 147.99244 271.03944 C 171.41526 286.7678 100.12841 425.7206 150.0292 506.28604 C 199.93 586.8515 284.569 560.5998 305.8419 612.1979 Z" fill="white"/>
+        <path d="M 305.8419 612.1979 C 325.75694 561.50505 409.4907 588.2093 460.6362 506.28604 C 511.78166 424.36274 478.6276 337.34753 479.98547 269.00268 C 481.3433 200.65783 512.2343 184.02423 507.2555 180.4033 C 502.27675 176.7824 476.9303 198.73421 428.0479 198.73421 C 379.1655 198.73421 358.3452 182.66638 258.76993 182.44008 C 146.52144 182.44008 104.20195 273.0762 104.20195 273.0762 L 116.42255 276.13136 C 116.42255 276.13136 124.56962 255.31108 147.99244 271.03944 C 171.41526 286.7678 100.12841 425.7206 150.0292 506.28604 C 199.93 586.8515 284.569 560.5998 305.8419 612.1979 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

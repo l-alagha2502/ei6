@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="425.5 65.5 327.9375 327.9375" width="327.9375" height="327.9375">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 425.5 65.5 L 753.4375 65.5 L 753.4375 393.4375 L 425.5 393.4375 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2020-11-12 07:00:11 +0000</dc:date>
+  </metadata>
+  <g id="Per_Chevron_Dovetailed" fill-opacity="1" stroke-dasharray="none" stroke="none" stroke-opacity="1" fill="none">
+    <title>Per Chevron Dovetailed</title>
+    <g id="Fields: Master layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Graphic_4">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" fill="#f5f5f5"/>
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Per_Chevron_Dovetailed: Layer 3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_5">
+        <path d="M 426.5 295.40882 L 426.5 392.46875 L 751.7865 392.46875 L 752.46875 295.40882 L 736.7703 279.7104 L 727.12266 308.65347 L 712.6511 294.18194 L 698.1796 279.7104 L 727.0631 270.00317 L 698.1796 241.11966 L 688.5319 270.06272 L 674.0604 255.59118 L 659.5888 241.11964 L 688.47234 231.4124 L 659.5888 202.5289 L 649.94115 231.47195 L 635.4696 217.00041 L 620.9981 202.5289 L 649.8816 192.82164 L 620.9981 163.93814 L 611.3504 192.8812 L 596.8789 178.40968 L 609.4822 149.54592 L 568.63475 149.50682 L 582.0899 178.40968 L 567.61836 192.8812 L 557.9707 163.93814 L 529.0872 192.82164 L 557.9707 202.5289 L 543.49914 217.00041 L 529.0276 231.47195 L 519.3799 202.5289 L 490.4964 231.4124 L 519.3799 241.11964 L 504.90836 255.59118 L 490.43685 270.06272 L 480.78916 241.11966 L 451.90565 270.00317 L 480.78916 279.7104 L 466.3176 294.18194 L 451.8461 308.65347 L 442.1984 279.7104 Z" fill="#e1e1e1"/>
+        <path d="M 426.5 295.40882 L 426.5 392.46875 L 751.7865 392.46875 L 752.46875 295.40882 L 736.7703 279.7104 L 727.12266 308.65347 L 712.6511 294.18194 L 698.1796 279.7104 L 727.0631 270.00317 L 698.1796 241.11966 L 688.5319 270.06272 L 674.0604 255.59118 L 659.5888 241.11964 L 688.47234 231.4124 L 659.5888 202.5289 L 649.94115 231.47195 L 635.4696 217.00041 L 620.9981 202.5289 L 649.8816 192.82164 L 620.9981 163.93814 L 611.3504 192.8812 L 596.8789 178.40968 L 609.4822 149.54592 L 568.63475 149.50682 L 582.0899 178.40968 L 567.61836 192.8812 L 557.9707 163.93814 L 529.0872 192.82164 L 557.9707 202.5289 L 543.49914 217.00041 L 529.0276 231.47195 L 519.3799 202.5289 L 490.4964 231.4124 L 519.3799 241.11964 L 504.90836 255.59118 L 490.43685 270.06272 L 480.78916 241.11966 L 451.90565 270.00317 L 480.78916 279.7104 L 466.3176 294.18194 L 451.8461 308.65347 L 442.1984 279.7104 Z" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge: Master layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_13">
+        <line x1="427.5" y1="67.5" x2="420.75" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_12">
+        <line x1="589.5" y1="67.5" x2="589.5" y2="58.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_11">
+        <line x1="751.5" y1="67.5" x2="758.25" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_10">
+        <line x1="420.75" y1="398.25" x2="427.5" y2="391.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_9">
+        <line x1="758.25" y1="398.25" x2="751.5" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_8">
+        <line x1="589.5" y1="400.5" x2="589.5" y2="391.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_7">
+        <line x1="427.5" y1="229.5" x2="418.5" y2="229.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_6">
+        <line x1="760.5" y1="229.5" x2="751.5" y2="229.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_5">
+        <rect x="426.5" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <rect x="426.375" y="66.5" width="325.96875" height="325.96875" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

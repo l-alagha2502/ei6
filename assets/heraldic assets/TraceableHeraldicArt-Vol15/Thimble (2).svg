@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="63 90 238.5 297" width="238.5" height="297">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 63 90 L 301.5 90 L 301.5 387 L 63 387 Z"/>
+    </clipPath>
+    <linearGradient x1="0" x2="1" id="Gradient" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ccc"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <linearGradient id="Obj_Gradient" xl:href="#Gradient" gradientTransform="translate(169.40199 323.57813) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_2" xl:href="#Gradient" gradientTransform="translate(145.46378 321.32813) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_3" xl:href="#Gradient" gradientTransform="translate(124.68963 319.07812) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_4" xl:href="#Gradient" gradientTransform="translate(106.72798 316.82812) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_5" xl:href="#Gradient" gradientTransform="translate(91.22727 314.57813) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_6" xl:href="#Gradient" gradientTransform="translate(77.83594 312.32812) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_7" xl:href="#Gradient" gradientTransform="translate(195.098 323.57813) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_8" xl:href="#Gradient" gradientTransform="translate(219.03622 321.32813) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_9" xl:href="#Gradient" gradientTransform="translate(239.81037 319.07812) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_10" xl:href="#Gradient" gradientTransform="translate(257.77202 316.82812) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_11" xl:href="#Gradient" gradientTransform="translate(273.27273 314.57813) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_12" xl:href="#Gradient" gradientTransform="translate(286.66406 312.32812) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_13" xl:href="#Gradient" gradientTransform="translate(182.25 291.70312) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_14" xl:href="#Gradient" gradientTransform="translate(157.81581 290.15365) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_15" xl:href="#Gradient" gradientTransform="translate(136.54569 288.60417) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_16" xl:href="#Gradient" gradientTransform="translate(118.08807 287.0547) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_17" xl:href="#Gradient" gradientTransform="translate(102.09138 285.5052) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_18" xl:href="#Gradient" gradientTransform="translate(88.20407 283.95573) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_19" xl:href="#Gradient" gradientTransform="translate(76.41016 282.40625) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_20" xl:href="#Gradient" gradientTransform="translate(206.68419 290.15365) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_21" xl:href="#Gradient" gradientTransform="translate(227.9543 288.60417) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_22" xl:href="#Gradient" gradientTransform="translate(246.41193 287.0547) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_23" xl:href="#Gradient" gradientTransform="translate(262.40862 285.5052) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_24" xl:href="#Gradient" gradientTransform="translate(276.29593 283.95573) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_25" xl:href="#Gradient" gradientTransform="translate(288.08984 282.40625) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_26" xl:href="#Gradient" gradientTransform="translate(169.56777 257.09375) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_27" xl:href="#Gradient" gradientTransform="translate(145.93844 256.53125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_28" xl:href="#Gradient" gradientTransform="translate(125.43235 255.96875) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_29" xl:href="#Gradient" gradientTransform="translate(107.70246 255.40625) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_30" xl:href="#Gradient" gradientTransform="translate(92.40176 254.84375) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_31" xl:href="#Gradient" gradientTransform="translate(79.18322 254.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_32" xl:href="#Gradient" gradientTransform="translate(194.93223 257.09375) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_33" xl:href="#Gradient" gradientTransform="translate(218.56156 256.53125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_34" xl:href="#Gradient" gradientTransform="translate(239.06765 255.96875) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_35" xl:href="#Gradient" gradientTransform="translate(256.79754 255.40625) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_36" xl:href="#Gradient" gradientTransform="translate(272.09824 254.84375) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_37" xl:href="#Gradient" gradientTransform="translate(285.3168 254.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_38" xl:href="#Gradient" gradientTransform="translate(181.93395 224.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_39" xl:href="#Gradient" gradientTransform="translate(156.07203 224.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_40" xl:href="#Gradient" gradientTransform="translate(133.55906 224.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_41" xl:href="#Gradient" gradientTransform="translate(114.02293 224.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_42" xl:href="#Gradient" gradientTransform="translate(97.09153 224.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_43" xl:href="#Gradient" gradientTransform="translate(82.39276 224.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_44" xl:href="#Gradient" gradientTransform="translate(207.79586 224.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_45" xl:href="#Gradient" gradientTransform="translate(230.30884 224.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_46" xl:href="#Gradient" gradientTransform="translate(249.84497 224.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_47" xl:href="#Gradient" gradientTransform="translate(266.77637 224.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_48" xl:href="#Gradient" gradientTransform="translate(281.47514 224.28125) rotate(90) scale(22.5)"/>
+    <linearGradient id="Obj_Gradient_49" xl:href="#Gradient" gradientTransform="translate(170.03868 191.42605) rotate(90) scale(22.024424)"/>
+    <linearGradient id="Obj_Gradient_50" xl:href="#Gradient" gradientTransform="translate(147.28673 191.97666) rotate(90) scale(22.024424)"/>
+    <linearGradient id="Obj_Gradient_51" xl:href="#Gradient" gradientTransform="translate(127.54205 192.52727) rotate(90) scale(22.024424)"/>
+    <linearGradient id="Obj_Gradient_52" xl:href="#Gradient" gradientTransform="translate(110.4705 193.07788) rotate(90) scale(22.024424)"/>
+    <linearGradient id="Obj_Gradient_53" xl:href="#Gradient" gradientTransform="translate(95.73793 193.6285) rotate(90) scale(22.024424)"/>
+    <linearGradient id="Obj_Gradient_54" xl:href="#Gradient" gradientTransform="translate(83.58654 194.1942) rotate(93) scale(22.024424)"/>
+    <linearGradient id="Obj_Gradient_55" xl:href="#Gradient" gradientTransform="translate(194.46132 191.42605) rotate(90) scale(22.024424)"/>
+    <linearGradient id="Obj_Gradient_56" xl:href="#Gradient" gradientTransform="translate(217.21327 191.97666) rotate(90) scale(22.024424)"/>
+    <linearGradient id="Obj_Gradient_57" xl:href="#Gradient" gradientTransform="translate(236.95795 192.52727) rotate(90) scale(22.024424)"/>
+    <linearGradient id="Obj_Gradient_58" xl:href="#Gradient" gradientTransform="translate(254.0295 193.07788) rotate(90) scale(22.024424)"/>
+    <linearGradient id="Obj_Gradient_59" xl:href="#Gradient" gradientTransform="translate(268.76207 193.6285) rotate(90) scale(22.024424)"/>
+    <linearGradient id="Obj_Gradient_60" xl:href="#Gradient" gradientTransform="translate(280.91346 194.1942) rotate(87) scale(22.024424)"/>
+    <linearGradient id="Obj_Gradient_61" xl:href="#Gradient" gradientTransform="translate(182.42874 161.15625) rotate(90) scale(20.143805)"/>
+    <linearGradient id="Obj_Gradient_62" xl:href="#Gradient" gradientTransform="translate(158.69073 162.25207) rotate(90) scale(20.143805)"/>
+    <linearGradient id="Obj_Gradient_63" xl:href="#Gradient" gradientTransform="translate(138.02664 163.3479) rotate(90) scale(20.143805)"/>
+    <linearGradient id="Obj_Gradient_64" xl:href="#Gradient" gradientTransform="translate(120.09491 164.44372) rotate(90) scale(20.143805)"/>
+    <linearGradient id="Obj_Gradient_65" xl:href="#Gradient" gradientTransform="translate(104.554 165.53955) rotate(90) scale(20.143805)"/>
+    <linearGradient id="Obj_Gradient_66" xl:href="#Gradient" gradientTransform="translate(92.28983 166.71044) rotate(97) scale(20.143805)"/>
+    <linearGradient id="Obj_Gradient_67" xl:href="#Gradient" gradientTransform="translate(206.16675 162.25207) rotate(90) scale(20.143805)"/>
+    <linearGradient id="Obj_Gradient_68" xl:href="#Gradient" gradientTransform="translate(226.83084 163.3479) rotate(90) scale(20.143805)"/>
+    <linearGradient id="Obj_Gradient_69" xl:href="#Gradient" gradientTransform="translate(244.76257 164.44372) rotate(90) scale(20.143805)"/>
+    <linearGradient id="Obj_Gradient_70" xl:href="#Gradient" gradientTransform="translate(260.30348 165.53955) rotate(90) scale(20.143805)"/>
+    <linearGradient id="Obj_Gradient_71" xl:href="#Gradient" gradientTransform="translate(272.56765 166.71044) rotate(83) scale(20.143805)"/>
+    <linearGradient id="Obj_Gradient_72" xl:href="#Gradient" gradientTransform="translate(169.34405 137.41843) rotate(90) scale(16.875)"/>
+    <linearGradient id="Obj_Gradient_73" xl:href="#Gradient" gradientTransform="translate(145.44317 138.82349) rotate(90) scale(16.875)"/>
+    <linearGradient id="Obj_Gradient_74" xl:href="#Gradient" gradientTransform="translate(124.61935 140.22855) rotate(90) scale(16.875)"/>
+    <linearGradient id="Obj_Gradient_75" xl:href="#Gradient" gradientTransform="translate(106.62467 141.79562) rotate(100) scale(16.806288)"/>
+    <linearGradient id="Obj_Gradient_76" xl:href="#Gradient" gradientTransform="translate(194.95441 137.41843) rotate(90) scale(16.875)"/>
+    <linearGradient id="Obj_Gradient_77" xl:href="#Gradient" gradientTransform="translate(218.8553 138.82349) rotate(90) scale(16.875)"/>
+    <linearGradient id="Obj_Gradient_78" xl:href="#Gradient" gradientTransform="translate(239.67911 140.22855) rotate(90) scale(16.875)"/>
+    <linearGradient id="Obj_Gradient_79" xl:href="#Gradient" gradientTransform="translate(257.6738 141.79562) rotate(80) scale(16.806288)"/>
+    <linearGradient id="Obj_Gradient_80" xl:href="#Gradient" gradientTransform="translate(182.42874 115.04928) rotate(90) scale(16.281027)"/>
+    <linearGradient id="Obj_Gradient_81" xl:href="#Gradient" gradientTransform="translate(160.06217 115.93497) rotate(90) scale(16.281027)"/>
+    <linearGradient id="Obj_Gradient_82" xl:href="#Gradient" gradientTransform="translate(141.584 116.88134) rotate(97) scale(16.281027)"/>
+    <linearGradient id="Obj_Gradient_83" xl:href="#Gradient" gradientTransform="translate(125.88644 118.21145) rotate(106.00577) scale(15.886688)"/>
+    <linearGradient id="Obj_Gradient_84" xl:href="#Gradient" gradientTransform="translate(204.7953 115.93497) rotate(90) scale(16.281027)"/>
+    <linearGradient id="Obj_Gradient_85" xl:href="#Gradient" gradientTransform="translate(223.27347 116.88134) rotate(83) scale(16.281027)"/>
+    <linearGradient id="Obj_Gradient_86" xl:href="#Gradient" gradientTransform="translate(238.97104 118.21145) rotate(73.99423) scale(15.886688)"/>
+  </defs>
+  <g id="Thimble_(2)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Thimble (2)</title>
+    <g id="Thimble_(2)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_53">
+        <g id="Graphic_140">
+          <path d="M 69.75 356.625 C 69.75 362.25 120.375 379.125 182.25 379.125 C 244.125 379.125 294.75 362.25 294.75 356.625 C 294.75 351 294.75 261 289.125 210.375 C 283.5 159.75 255.375 97.875 182.25 97.875 C 109.125 97.875 81 159.75 75.375 210.375 C 69.75 261 69.75 351 69.75 356.625 Z" fill="#f3f3f3"/>
+          <path d="M 69.75 356.625 C 69.75 362.25 120.375 379.125 182.25 379.125 C 244.125 379.125 294.75 362.25 294.75 356.625 C 294.75 351 294.75 261 289.125 210.375 C 283.5 159.75 255.375 97.875 182.25 97.875 C 109.125 97.875 81 159.75 75.375 210.375 C 69.75 261 69.75 351 69.75 356.625 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+        <g id="Graphic_139">
+          <circle cx="169.40199" cy="334.82813" r="11.2500179763963" fill="url(#Obj_Gradient)"/>
+          <path d="M 177.35693 326.8732 C 181.3929 331.50017 182.04896 338.48642 177.35693 342.78307 C 173.50426 347.55587 165.90524 347.52516 161.44705 342.78307 C 157.32743 337.87884 156.76003 331.73938 161.44705 326.8732 C 165.6383 321.869 173.28181 322.04216 177.35693 326.8732 M 177.35693 326.8732 C 181.4554 331.43767 182.11146 338.42392 177.41943 342.72057 C 173.56676 347.49337 165.96774 347.46266 161.50955 342.72057 C 157.38993 337.81634 156.82253 331.67688 161.50955 326.8107 C 165.7008 321.8065 173.34431 321.97966 177.41943 326.8107" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_138">
+          <ellipse cx="145.46378" cy="332.57813" rx="9.49220266758443" ry="11.2500179763963" fill="url(#Obj_Gradient_2)"/>
+          <path d="M 152.17576 324.6232 C 155.70054 329.5723 155.31001 335.694 152.17576 340.53307 C 148.98269 345.0292 141.94914 344.53436 138.7518 340.53307 C 135.44004 336.10258 134.88225 329.2015 138.7518 324.6232 C 142.96147 319.8901 148.12344 320.5414 152.17576 324.6232 M 152.17576 324.6232 C 155.76304 329.5098 155.37251 335.6315 152.23826 340.47057 C 149.04519 344.9667 142.01164 344.47186 138.8143 340.47057 C 135.50254 336.04008 134.94475 329.139 138.8143 324.5607 C 143.02397 319.8276 148.18594 320.4789 152.23826 324.5607" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_137">
+          <ellipse cx="124.68963" cy="330.32812" rx="8.08595042053487" ry="11.2500179763964" fill="url(#Obj_Gradient_3)"/>
+          <path d="M 130.40725 322.3732 C 133.53336 326.5272 133.309 334.04854 130.40725 338.28307 C 127.74593 342.53946 122.19616 342.7168 118.97202 338.28307 C 116.31975 334.26468 115.76382 326.703 118.97202 322.3732 C 122.17009 317.87222 127.40424 317.8654 130.40725 322.3732 M 130.40725 322.3732 C 133.59586 326.4647 133.3715 333.98604 130.46975 338.22057 C 127.80843 342.47696 122.25866 342.6543 119.03452 338.22057 C 116.38225 334.20218 115.82632 326.6405 119.03452 322.3107 C 122.23259 317.80972 127.46674 317.8029 130.46975 322.3107" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_136">
+          <ellipse cx="106.72798" cy="328.07813" rx="6.67969817348532" ry="11.2500179763963" fill="url(#Obj_Gradient_4)"/>
+          <path d="M 111.45123 320.1232 C 114.16195 324.5924 114.08534 331.314 111.45123 336.03307 C 109.32354 340.0764 104.16977 340.85117 102.00474 336.03307 C 98.97774 331.35904 99.44544 324.2321 102.00474 320.1232 C 104.2426 315.82855 108.42004 315.23673 111.45123 320.1232 M 111.45123 320.1232 C 114.22445 324.5299 114.14784 331.2515 111.51373 335.97057 C 109.38604 340.0139 104.23227 340.78867 102.06724 335.97057 C 99.04024 331.29654 99.50794 324.1696 102.06724 320.0607 C 104.3051 315.76605 108.48254 315.17423 111.51373 320.0607" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_135">
+          <ellipse cx="91.22727" cy="325.82813" rx="5.62500898819817" ry="11.2500179763963" fill="url(#Obj_Gradient_5)"/>
+          <path d="M 95.20474 317.8732 C 97.62656 322.6297 97.68293 329.60165 95.20474 333.78307 C 93.48195 338.61015 89.51582 337.97403 87.2498 333.78307 C 84.7721 329.49204 85.19365 321.77735 87.2498 317.8732 C 89.67951 313.76734 93.03741 313.61805 95.20474 317.8732 M 95.20474 317.8732 C 97.68906 322.5672 97.74543 329.53915 95.26724 333.72057 C 93.54445 338.54765 89.57832 337.91153 87.3123 333.72057 C 84.8346 329.42954 85.25615 321.71485 87.3123 317.8107 C 89.74201 313.70484 93.09991 313.55555 95.26724 317.8107" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_134">
+          <ellipse cx="77.83594" cy="323.57812" rx="4.570319802911" ry="11.2500179763963" fill="url(#Obj_Gradient_6)"/>
+          <path d="M 81.06763 315.6232 C 83.19231 319.69888 82.42385 326.9028 81.06763 331.53307 C 79.75154 336.14032 75.98614 336.08985 74.60424 331.53307 C 72.66518 327.59778 73.04506 320.2844 74.60424 315.6232 C 76.23461 311.69334 79.73173 311.00593 81.06763 315.6232 M 81.06763 315.6232 C 83.25481 319.63638 82.48635 326.8403 81.13013 331.47057 C 79.81404 336.07782 76.04864 336.02735 74.66674 331.47057 C 72.72768 327.53528 73.10756 320.2219 74.66674 315.5607 C 76.29711 311.63084 79.79423 310.94343 81.13013 315.5607" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_133">
+          <circle cx="195.098" cy="334.82813" r="11.2500179763963" fill="url(#Obj_Gradient_7)"/>
+          <path d="M 187.14307 326.8732 C 183.35548 331.2174 182.5131 338.7435 187.14307 342.78307 C 190.92263 347.1883 198.7587 346.61802 203.05295 342.78307 C 207.39764 338.218 207.85986 331.3446 203.05295 326.8732 C 199.20274 322.08813 191.43304 322.96094 187.14307 326.8732 M 187.14307 326.8732 C 183.41798 331.1549 182.5756 338.681 187.20557 342.72057 C 190.98513 347.1258 198.8212 346.55552 203.11545 342.72057 C 207.46014 338.1555 207.92236 331.2821 203.11545 326.8107 C 199.26524 322.02563 191.49554 322.89844 187.20557 326.8107" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_132">
+          <ellipse cx="219.03622" cy="332.57813" rx="9.49220266758442" ry="11.2500179763963" fill="url(#Obj_Gradient_8)"/>
+          <path d="M 212.32424 324.6232 C 208.17666 329.3107 208.69913 335.93183 212.32424 340.53307 C 215.47684 344.6891 221.56345 344.84476 225.7482 340.53307 C 229.55194 336.41635 229.94673 328.83626 225.7482 324.6232 C 222.08391 320.09283 216.44529 320.24178 212.32424 324.6232 M 212.32424 324.6232 C 208.23916 329.2482 208.76163 335.86933 212.38674 340.47057 C 215.53934 344.6266 221.62595 344.78226 225.8107 340.47057 C 229.61444 336.35385 230.00923 328.77376 225.8107 324.5607 C 222.14641 320.03033 216.50779 320.17928 212.38674 324.5607" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_131">
+          <ellipse cx="239.81037" cy="330.32812" rx="8.08595042053486" ry="11.2500179763964" fill="url(#Obj_Gradient_9)"/>
+          <path d="M 234.09275 322.3732 C 230.66006 326.281 231.29504 334.2724 234.09275 338.28307 C 236.74155 342.21936 242.46652 343.00896 245.52798 338.28307 C 248.9104 333.4779 248.16897 326.3592 245.52798 322.3732 C 241.97749 318.06303 237.03803 317.58337 234.09275 322.3732 M 234.09275 322.3732 C 230.72256 326.2185 231.35754 334.2099 234.15525 338.22057 C 236.80405 342.15686 242.52902 342.94646 245.59048 338.22057 C 248.9729 333.4154 248.23147 326.2967 245.59048 322.3107 C 242.03999 318.00053 237.10053 317.52087 234.15525 322.3107" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_130">
+          <ellipse cx="257.77202" cy="328.07813" rx="6.67969817348535" ry="11.2500179763963" fill="url(#Obj_Gradient_10)"/>
+          <path d="M 253.04877 320.1232 C 250.31257 324.3599 250.0256 331.5254 253.04877 336.03307 C 255.18878 340.796 259.47138 340.1052 262.49526 336.03307 C 265.4421 331.63794 264.71274 324.92935 262.49526 320.1232 C 260.1289 316.00875 255.90985 315.9923 253.04877 320.1232 M 253.04877 320.1232 C 250.37507 324.2974 250.0881 331.4629 253.11127 335.97057 C 255.25128 340.7335 259.53388 340.0427 262.55776 335.97057 C 265.5046 331.57544 264.77524 324.86685 262.55776 320.0607 C 260.1914 315.94625 255.97235 315.9298 253.11127 320.0607" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_129">
+          <ellipse cx="273.27273" cy="325.82813" rx="5.62500898819813" ry="11.2500179763963" fill="url(#Obj_Gradient_11)"/>
+          <path d="M 269.29526 317.8732 C 267.1028 322.40615 266.95693 329.80488 269.29526 333.78307 C 271.0531 338.31955 275.14997 338.23927 277.2502 333.78307 C 279.8933 329.76016 279.16407 322.44764 277.2502 317.8732 C 274.89335 313.94057 271.18793 313.362 269.29526 317.8732 M 269.29526 317.8732 C 267.1653 322.34365 267.01943 329.74238 269.35776 333.72057 C 271.1156 338.25705 275.21247 338.17677 277.3127 333.72057 C 279.9558 329.69766 279.22657 322.38514 277.3127 317.8107 C 274.95585 313.87807 271.25043 313.2995 269.35776 317.8107" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_128">
+          <ellipse cx="286.66406" cy="323.57812" rx="4.57031980291099" ry="11.2500179763963" fill="url(#Obj_Gradient_12)"/>
+          <path d="M 283.43237 315.6232 C 281.77418 320.4315 281.7589 327.099 283.43237 331.53307 C 284.8047 335.85977 287.73423 336.34592 289.89576 331.53307 C 291.28018 326.9082 291.49748 319.9831 289.89576 315.6232 C 288.52535 310.91215 285.34424 310.75875 283.43237 315.6232 M 283.43237 315.6232 C 281.83668 320.369 281.8214 327.0365 283.49487 331.47057 C 284.8672 335.79727 287.79673 336.28342 289.95826 331.47057 C 291.34268 326.8457 291.55998 319.9206 289.95826 315.5607 C 288.58785 310.84965 285.40674 310.69625 283.49487 315.5607" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_127">
+          <circle cx="182.25" cy="302.95312" r="11.2500179763963" fill="url(#Obj_Gradient_13)"/>
+          <path d="M 190.20494 294.9982 C 194.92483 299.05966 195.06927 307.12556 190.20494 310.90807 C 185.2858 314.9457 178.82192 315.07853 174.29506 310.90807 C 169.53037 306.68214 169.77958 299.0748 174.29506 294.9982 C 178.73432 290.43225 185.28642 290.7621 190.20494 294.9982 M 190.20494 294.9982 C 194.98733 298.99716 195.13177 307.06306 190.26744 310.84557 C 185.3483 314.8832 178.88442 315.01603 174.35756 310.84557 C 169.59287 306.61964 169.84208 299.0123 174.35756 294.9357 C 178.79682 290.36975 185.34892 290.6996 190.26744 294.9357" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_126">
+          <ellipse cx="157.81581" cy="301.40365" rx="9.49220266758444" ry="11.2500179763963" fill="url(#Obj_Gradient_14)"/>
+          <path d="M 164.5278 293.4487 C 168.68532 297.87463 167.82145 304.9952 164.5278 309.3586 C 160.34804 314.32422 154.3647 313.9807 151.10383 309.3586 C 147.19527 304.406 147.39299 297.29653 151.10383 293.4487 C 154.39329 289.12108 160.84484 288.76767 164.5278 293.4487 M 164.5278 293.4487 C 168.74782 297.81213 167.88395 304.9327 164.5903 309.2961 C 160.41054 314.26172 154.4272 313.9182 151.16633 309.2961 C 147.25777 304.3435 147.45549 297.23403 151.16633 293.3862 C 154.45579 289.05858 160.90734 288.70517 164.5903 293.3862" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_125">
+          <ellipse cx="136.54569" cy="299.85417" rx="8.08595042053486" ry="11.2500179763963" fill="url(#Obj_Gradient_15)"/>
+          <path d="M 142.2633 291.89922 C 144.90288 296.6429 145.3151 302.9402 142.2633 307.8091 C 138.6733 312.5074 134.11202 311.74506 130.82808 307.8091 C 127.61408 303.2993 127.76926 296.62357 130.82808 291.89922 C 134.24212 287.77988 139.60796 287.9095 142.2633 291.89922 M 142.2633 291.89922 C 144.96538 296.5804 145.3776 302.8777 142.3258 307.7466 C 138.7358 312.4449 134.17452 311.68256 130.89058 307.7466 C 127.67658 303.2368 127.83176 296.56107 130.89058 291.83672 C 134.30462 287.71738 139.67046 287.847 142.3258 291.83672" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_124">
+          <ellipse cx="118.08807" cy="298.3047" rx="6.67969817348532" ry="11.2500179763963" fill="url(#Obj_Gradient_16)"/>
+          <path d="M 122.81132 290.34975 C 125.06257 294.35392 125.58711 301.96336 122.81132 306.25963 C 119.8066 310.72028 115.58632 310.60765 113.36482 306.25963 C 110.82924 302.1434 110.94659 294.83125 113.36482 290.34975 C 115.80664 286.4155 120.10845 285.95254 122.81132 290.34975 M 122.81132 290.34975 C 125.12507 294.29142 125.64961 301.90086 122.87382 306.19713 C 119.8691 310.65778 115.64882 310.54515 113.42732 306.19713 C 110.89174 302.0809 111.00909 294.76875 113.42732 290.28725 C 115.86914 286.353 120.17095 285.89004 122.87382 290.28725" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_123">
+          <ellipse cx="102.09138" cy="296.7552" rx="5.62500898819817" ry="11.2500179763964" fill="url(#Obj_Gradient_17)"/>
+          <path d="M 106.06885 288.80027 C 108.04896 293.1097 108.68325 299.9528 106.06885 304.71015 C 103.50294 308.95603 100.43422 309.4316 98.11391 304.71015 C 96.10862 299.97297 96.19337 293.0626 98.11391 288.80027 C 100.7397 284.05848 104.21714 284.03306 106.06885 288.80027 M 106.06885 288.80027 C 108.11146 293.0472 108.74575 299.8903 106.13135 304.64765 C 103.56544 308.89353 100.49672 309.3691 98.17641 304.64765 C 96.17112 299.91047 96.25587 293.0001 98.17641 288.73777 C 100.8022 283.99598 104.27964 283.97056 106.13135 288.73777" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_122">
+          <ellipse cx="88.20407" cy="295.20573" rx="4.570319802911" ry="11.2500179763963" fill="url(#Obj_Gradient_18)"/>
+          <path d="M 91.43577 287.2508 C 93.13401 291.8433 92.92348 298.92282 91.43577 303.16067 C 89.30571 307.20683 86.40668 307.28117 84.97238 303.16067 C 83.48939 298.79466 83.54411 291.30938 84.97238 287.2508 C 86.79204 282.707 89.45615 283.0876 91.43577 287.2508 M 91.43577 287.2508 C 93.19651 291.7808 92.98598 298.86032 91.49827 303.09817 C 89.36821 307.14433 86.46918 307.21867 85.03488 303.09817 C 83.55189 298.73216 83.60661 291.24688 85.03488 287.1883 C 86.85454 282.6445 89.51865 283.0251 91.49827 287.1883" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_121">
+          <ellipse cx="76.41016" cy="293.65625" rx="3.53161075679483" ry="11.2500179763964" fill="url(#Obj_Gradient_19)"/>
+          <path d="M 73.91294 285.7013 C 72.568665 289.63915 72.48613 296.9401 73.91294 301.6112 C 74.96775 306.38947 77.65256 306.08802 78.90738 301.6112 C 80.69331 297.59327 80.72014 290.4883 78.90738 285.7013 C 77.19362 281.34243 75.51135 281.18446 73.91294 285.7013 M 73.91294 285.7013 C 72.631165 289.57665 72.54863 296.8776 73.97544 301.5487 C 75.03025 306.32697 77.71506 306.02552 78.96988 301.5487 C 80.75581 297.53077 80.78264 290.4258 78.96988 285.6388 C 77.25612 281.27993 75.57385 281.12196 73.97544 285.6388" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_120">
+          <ellipse cx="206.68419" cy="301.40365" rx="9.49220266758443" ry="11.2500179763963" fill="url(#Obj_Gradient_20)"/>
+          <path d="M 199.9722 293.4487 C 196.45737 297.61304 196.5065 305.23302 199.9722 309.3586 C 203.2878 313.98414 209.27494 314.2911 213.39617 309.3586 C 216.6031 304.71976 216.60373 298.08095 213.39617 293.4487 C 209.96133 289.3238 203.31295 289.6177 199.9722 293.4487 M 199.9722 293.4487 C 196.51987 297.55054 196.569 305.17052 200.0347 309.2961 C 203.3503 313.92164 209.33744 314.2286 213.45867 309.2961 C 216.6656 304.65726 216.66623 298.01845 213.45867 293.3862 C 210.02383 289.2613 203.37545 289.5552 200.0347 293.3862" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_119">
+          <ellipse cx="227.9543" cy="299.85417" rx="8.08595042053488" ry="11.2500179763963" fill="url(#Obj_Gradient_21)"/>
+          <path d="M 222.2367 291.89922 C 219.39955 296.39668 219.58902 303.16406 222.2367 307.8091 C 225.0389 312.18732 230.67026 312.03722 233.67192 307.8091 C 236.4926 303.59463 236.46228 296.2798 233.67192 291.89922 C 230.3374 287.9707 225.52963 287.62748 222.2367 291.89922 M 222.2367 291.89922 C 219.46205 296.33418 219.65152 303.10156 222.2992 307.7466 C 225.1014 312.12482 230.73276 311.97472 233.73442 307.7466 C 236.5551 303.53213 236.52478 296.2173 233.73442 291.83672 C 230.3999 287.9082 225.59213 287.56498 222.2992 291.83672" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_118">
+          <ellipse cx="246.41193" cy="298.3047" rx="6.67969817348532" ry="11.2500179763963" fill="url(#Obj_Gradient_22)"/>
+          <path d="M 241.68868 290.34975 C 239.5149 295.1433 238.8072 302.17477 241.68868 306.25963 C 243.97357 310.418 248.16776 310.88355 251.13518 306.25963 C 253.55154 301.4004 253.49372 294.5066 251.13518 290.34975 C 248.97276 285.5738 243.85618 285.6862 241.68868 290.34975 M 241.68868 290.34975 C 239.5774 295.0808 238.8697 302.11227 241.75118 306.19713 C 244.03607 310.3555 248.23026 310.82105 251.19768 306.19713 C 253.61404 301.3379 253.55622 294.4441 251.19768 290.28725 C 249.03526 285.5113 243.91868 285.6237 241.75118 290.28725" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_117">
+          <ellipse cx="262.40862" cy="296.7552" rx="5.62500898819813" ry="11.2500179763963" fill="url(#Obj_Gradient_23)"/>
+          <path d="M 258.43115 288.80027 C 255.79698 292.88616 256.22904 300.15604 258.43115 304.71015 C 260.32827 308.66543 264.34014 308.71444 266.3861 304.71015 C 268.51923 300.2411 268.43557 292.7505 266.3861 288.80027 C 264.2253 284.2317 260.63944 284.75943 258.43115 288.80027 M 258.43115 288.80027 C 255.85948 292.82366 256.29154 300.09354 258.49365 304.64765 C 260.39077 308.60293 264.40264 308.65194 266.4486 304.64765 C 268.58173 300.1786 268.49807 292.688 266.4486 288.73777 C 264.2878 284.1692 260.70194 284.69693 258.49365 288.73777" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_116">
+          <ellipse cx="276.29593" cy="295.20573" rx="4.57031980291097" ry="11.2500179763963" fill="url(#Obj_Gradient_24)"/>
+          <path d="M 273.06423 287.2508 C 270.9796 291.6275 271.52226 299.11903 273.06423 303.16067 C 274.57104 307.8747 277.4185 307.53724 279.52762 303.16067 C 281.36812 299.0535 281.26026 291.9565 279.52762 287.2508 C 277.3981 282.87423 275.28082 282.84042 273.06423 287.2508 M 273.06423 287.2508 C 271.0421 291.565 271.58476 299.05653 273.12673 303.09817 C 274.63354 307.8122 277.481 307.47474 279.59012 303.09817 C 281.43062 298.991 281.32276 291.894 279.59012 287.1883 C 277.4606 282.81173 275.34332 282.77792 273.12673 287.1883" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_115">
+          <ellipse cx="288.08984" cy="293.65625" rx="3.53161075679486" ry="11.2500179763964" fill="url(#Obj_Gradient_25)"/>
+          <path d="M 290.58706 285.7013 C 291.7941 290.35055 291.522 297.13064 290.58706 301.6112 C 288.9488 306.11704 287.1216 306.33668 285.59262 301.6112 C 284.38115 296.92367 284.2501 290.1957 285.59262 285.7013 C 287.1896 281.50483 289.1146 280.94444 290.58706 285.7013 M 290.58706 285.7013 C 291.8566 290.28805 291.5845 297.06814 290.64956 301.5487 C 289.0113 306.05454 287.1841 306.27418 285.65512 301.5487 C 284.44365 296.86117 284.3126 290.1332 285.65512 285.6388 C 287.2521 281.44233 289.1771 280.88194 290.64956 285.6388" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_114">
+          <ellipse cx="169.56777" cy="268.34375" rx="11.1048564541202" ry="11.2500179763963" fill="url(#Obj_Gradient_26)"/>
+          <path d="M 177.42007 260.3888 C 181.68555 264.25527 181.48414 272.44834 177.42007 276.2987 C 172.75062 280.5762 165.64137 280.36974 161.71547 276.2987 C 157.75594 271.9787 157.54499 264.64646 161.71547 260.3888 C 165.85027 256.50146 173.50577 256.27762 177.42007 260.3888 M 177.42007 260.3888 C 181.74805 264.19277 181.54664 272.38584 177.48257 276.2362 C 172.81312 280.5137 165.70387 280.30724 161.77797 276.2362 C 157.81844 271.9162 157.60749 264.58396 161.77797 260.3263 C 165.91277 256.43896 173.56827 256.21512 177.48257 260.3263" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_113">
+          <ellipse cx="145.93844" cy="267.78125" rx="9.36972263316395" ry="11.2500179763963" fill="url(#Obj_Gradient_27)"/>
+          <path d="M 152.56382 259.8263 C 156.30468 264.06947 156.2695 271.31343 152.56382 275.7362 C 148.61005 279.77528 143.1687 280.26366 139.31306 275.7362 C 136.14443 271.84397 135.91637 263.84284 139.31306 259.8263 C 143.47123 254.98228 148.65951 255.26344 152.56382 259.8263 M 152.56382 259.8263 C 156.36718 264.00697 156.332 271.25093 152.62632 275.6737 C 148.67255 279.71278 143.2312 280.20116 139.37556 275.6737 C 136.20693 271.78147 135.97887 263.78034 139.37556 259.7638 C 143.53373 254.91978 148.72201 255.20094 152.62632 259.7638" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_112">
+          <ellipse cx="125.43235" cy="267.21875" rx="7.98161557639895" ry="11.2500179763963" fill="url(#Obj_Gradient_28)"/>
+          <path d="M 131.07618 259.2638 C 134.40942 263.83393 134.51887 270.2511 131.07618 275.1737 C 127.69428 280.07797 122.55696 280.101 119.7885 275.1737 C 116.18918 270.58324 117.0209 264.1429 119.7885 259.2638 C 122.94472 254.65708 128.2059 255.3822 131.07618 259.2638 M 131.07618 259.2638 C 134.47192 263.77143 134.58137 270.1886 131.13868 275.1112 C 127.75678 280.01547 122.61946 280.0385 119.851 275.1112 C 116.25168 270.52074 117.0834 264.0804 119.851 259.2013 C 123.00722 254.59458 128.2684 255.3197 131.13868 259.2013" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_111">
+          <ellipse cx="107.70246" cy="266.65625" rx="6.5935085196339" ry="11.2500179763963" fill="url(#Obj_Gradient_29)"/>
+          <path d="M 112.36476 258.7013 C 115.27567 263.56263 114.49547 270.26187 112.36476 274.6112 C 109.55146 279.2676 105.7995 278.87617 103.04016 274.6112 C 100.13497 270.41733 100.89213 263.33018 103.04016 258.7013 C 105.24472 254.3059 109.45624 254.40798 112.36476 258.7013 M 112.36476 258.7013 C 115.33817 263.50013 114.55797 270.19937 112.42726 274.5487 C 109.61396 279.2051 105.862 278.81367 103.10266 274.5487 C 100.19747 270.35483 100.95463 263.26768 103.10266 258.6388 C 105.30722 254.2434 109.51874 254.34548 112.42726 258.6388" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_110">
+          <ellipse cx="92.40176" cy="266.09375" rx="5.55242822706012" ry="11.2500179763963" fill="url(#Obj_Gradient_30)"/>
+          <path d="M 96.32791 258.1388 C 98.94611 262.292 98.32517 269.24155 96.32791 274.0487 C 93.94178 278.4835 90.33597 278.68926 88.47561 274.0487 C 86.11043 269.2386 85.83103 262.54356 88.47561 258.1388 C 90.87553 253.9356 94.27311 253.4725 96.32791 258.1388 M 96.32791 258.1388 C 99.00861 262.2295 98.38767 269.17905 96.39041 273.9862 C 94.00428 278.421 90.39847 278.62676 88.53811 273.9862 C 86.17293 269.1761 85.89353 262.48106 88.53811 258.0763 C 90.93803 253.8731 94.33561 253.41 96.39041 258.0763" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_109">
+          <ellipse cx="79.18322" cy="265.53125" rx="4.51134793448635" ry="11.2500179763963" fill="url(#Obj_Gradient_31)"/>
+          <path d="M 82.37321 257.5763 C 83.74523 262.0173 84.21731 269.19905 82.37321 273.4862 C 80.41221 277.71514 77.93515 277.52986 75.99322 273.4862 C 74.1581 269.04883 73.86111 261.77276 75.99322 257.5763 C 77.60002 253.55226 80.19424 253.50925 82.37321 257.5763 M 82.37321 257.5763 C 83.80773 261.9548 84.27981 269.13655 82.43571 273.4237 C 80.47471 277.65264 77.99765 277.46736 76.05572 273.4237 C 74.2206 268.98633 73.92361 261.71026 76.05572 257.5138 C 77.66252 253.48976 80.25674 253.44675 82.43571 257.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_108">
+          <ellipse cx="194.93223" cy="268.34375" rx="11.1048564541202" ry="11.2500179763963" fill="url(#Obj_Gradient_32)"/>
+          <path d="M 187.07993 260.3888 C 182.39439 265.209 183.17347 271.4691 187.07993 276.2987 C 191.17141 280.21097 198.07112 280.7031 202.78453 276.2987 C 207.178 272.31567 206.7554 264.2542 202.78453 260.3888 C 198.98645 255.48452 191.42006 255.95584 187.07993 260.3888 M 187.07993 260.3888 C 182.45689 265.1465 183.23597 271.4066 187.14243 276.2362 C 191.23391 280.14847 198.13362 280.6406 202.84703 276.2362 C 207.2405 272.25317 206.8179 264.1917 202.84703 260.3263 C 199.04895 255.42202 191.48256 255.89334 187.14243 260.3263" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_107">
+          <ellipse cx="218.56156" cy="267.78125" rx="9.36972263316395" ry="11.2500179763963" fill="url(#Obj_Gradient_33)"/>
+          <path d="M 211.93618 259.8263 C 208.10174 263.80927 207.83115 271.55 211.93618 275.7362 C 215.38166 280.58054 221.75597 280.5724 225.18694 275.7362 C 229.03972 271.01255 228.61564 264.62306 225.18694 259.8263 C 221.56926 255.18392 216.10553 254.9654 211.93618 259.8263 M 211.93618 259.8263 C 208.16424 263.74677 207.89365 271.4875 211.99868 275.6737 C 215.44416 280.51804 221.81847 280.5099 225.24944 275.6737 C 229.10222 270.95005 228.67814 264.56056 225.24944 259.7638 C 221.63176 255.12142 216.16803 254.9029 211.99868 259.7638" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_106">
+          <ellipse cx="239.06765" cy="267.21875" rx="7.98161557639895" ry="11.2500179763963" fill="url(#Obj_Gradient_34)"/>
+          <path d="M 233.42382 259.2638 C 230.2808 263.58878 230.16846 270.47397 233.42382 275.1737 C 236.3523 279.75928 241.2757 279.31453 244.7115 275.1737 C 248.14393 270.87728 247.7136 263.80062 244.7115 259.2638 C 241.20253 254.84705 236.42194 255.1014 233.42382 259.2638 M 233.42382 259.2638 C 230.3433 263.52628 230.23096 270.41147 233.48632 275.1112 C 236.4148 279.69678 241.3382 279.25203 244.774 275.1112 C 248.20643 270.81478 247.7761 263.73812 244.774 259.2013 C 241.26503 254.78455 236.48444 255.0389 233.48632 259.2013" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_105">
+          <ellipse cx="256.79754" cy="266.65625" rx="6.5935085196339" ry="11.2500179763963" fill="url(#Obj_Gradient_35)"/>
+          <path d="M 252.13524 258.7013 C 249.66732 263.3309 249.69592 270.47257 252.13524 274.6112 C 254.54396 278.96632 259.0975 279.15115 261.45984 274.6112 C 264.45864 270.6953 264.02274 263.0066 261.45984 258.7013 C 259.12544 254.4855 255.0494 254.14255 252.13524 258.7013 M 252.13524 258.7013 C 249.72982 263.2684 249.75842 270.41007 252.19774 274.5487 C 254.60646 278.90382 259.16 279.08865 261.52234 274.5487 C 264.52114 270.6328 264.08524 262.9441 261.52234 258.6388 C 259.18794 254.423 255.1119 254.08005 252.19774 258.6388" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_104">
+          <ellipse cx="272.09824" cy="266.09375" rx="5.55242822706011" ry="11.2500179763963" fill="url(#Obj_Gradient_36)"/>
+          <path d="M 268.1721 258.1388 C 266.23328 262.06903 266.3905 269.44426 268.1721 274.0487 C 270.19213 278.19365 273.57512 277.97394 276.0244 274.0487 C 277.7416 269.50603 278.2741 262.23225 276.0244 258.1388 C 273.69545 254.10838 270.12147 254.197 268.1721 258.1388 M 268.1721 258.1388 C 266.29578 262.00653 266.453 269.38176 268.2346 273.9862 C 270.25463 278.13115 273.63762 277.91144 276.0869 273.9862 C 277.8041 269.44353 278.3366 262.16975 276.0869 258.0763 C 273.75795 254.04588 270.18397 254.1345 268.2346 258.0763" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_103">
+          <ellipse cx="285.3168" cy="265.53125" rx="4.51134793448639" ry="11.2500179763963" fill="url(#Obj_Gradient_37)"/>
+          <path d="M 282.1268 257.5763 C 280.7091 261.80187 280.03958 269.3949 282.1268 273.4862 C 283.75646 277.4351 286.9513 277.78546 288.50678 273.4862 C 289.94953 269.3072 290.43695 262.4187 288.50678 257.5763 C 287.15783 252.7725 284.09682 253.26252 282.1268 257.5763 M 282.1268 257.5763 C 280.7716 261.73937 280.10208 269.3324 282.1893 273.4237 C 283.81896 277.3726 287.0138 277.72296 288.56928 273.4237 C 290.01203 269.2447 290.49945 262.3562 288.56928 257.5138 C 287.22033 252.71 284.15932 253.20002 282.1893 257.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_102">
+          <ellipse cx="181.93395" cy="235.53125" rx="11.907375198241" ry="11.2500179763964" fill="url(#Obj_Gradient_38)"/>
+          <path d="M 190.35371 227.5763 C 195.6342 232.12084 194.8987 238.90547 190.35371 243.4862 C 185.54017 248.282 177.80927 248.23643 173.51419 243.4862 C 168.59076 238.5878 169.21295 232.29552 173.51419 227.5763 C 178.21042 222.8791 185.27295 222.80845 190.35371 227.5763 M 190.35371 227.5763 C 195.6967 232.05834 194.9612 238.84297 190.41621 243.4237 C 185.60267 248.2195 177.87177 248.17393 173.57669 243.4237 C 168.65326 238.5253 169.27545 232.23302 173.57669 227.5138 C 178.27292 222.8166 185.33545 222.74595 190.41621 227.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_101">
+          <ellipse cx="156.07203" cy="235.53125" rx="10.0468478235158" ry="11.2500179763964" fill="url(#Obj_Gradient_39)"/>
+          <path d="M 163.1762 227.5763 C 166.65428 232.45688 167.31107 239.54997 163.1762 243.4862 C 159.11612 247.9957 153.15896 247.4758 148.96786 243.4862 C 144.93805 239.0741 145.47728 232.01098 148.96786 227.5763 C 152.46259 223.13413 159.37856 223.57233 163.1762 227.5763 M 163.1762 227.5763 C 166.71678 232.39438 167.37357 239.48747 163.2387 243.4237 C 159.17862 247.9332 153.22146 247.4133 149.03036 243.4237 C 145.00055 239.0116 145.53978 231.94848 149.03036 227.5138 C 152.52509 223.07163 159.44106 223.50983 163.2387 227.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_100">
+          <ellipse cx="133.55906" cy="235.53125" rx="8.55842592373569" ry="11.2500179763964" fill="url(#Obj_Gradient_40)"/>
+          <path d="M 139.61077 227.5763 C 142.6782 231.64837 143.43985 239.00728 139.61077 243.4862 C 136.15356 247.74996 130.55344 247.91886 127.50736 243.4862 C 124.20174 239.4935 124.67554 231.76592 127.50736 227.5763 C 131.11015 223.35365 135.772 223.1319 139.61077 227.5763 M 139.61077 227.5763 C 142.7407 231.58587 143.50235 238.94478 139.67327 243.4237 C 136.21606 247.68746 130.61594 247.85636 127.56986 243.4237 C 124.26424 239.431 124.73804 231.70342 127.56986 227.5138 C 131.17265 223.29115 135.8345 223.0694 139.67327 227.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_99">
+          <ellipse cx="114.02293" cy="235.53125" rx="7.07000402395557" ry="11.2500179763964" fill="url(#Obj_Gradient_41)"/>
+          <path d="M 119.02216 227.5763 C 121.65891 231.97423 121.47442 239.5671 119.02216 243.4862 C 116.16538 247.5336 112.02996 248.30913 109.0237 243.4862 C 106.42521 238.8248 105.80315 231.55023 109.0237 227.5763 C 111.61444 223.54687 116.25465 222.74394 119.02216 227.5763 M 119.02216 227.5763 C 121.72141 231.91173 121.53692 239.5046 119.08466 243.4237 C 116.22788 247.4711 112.09246 248.24663 109.0862 243.4237 C 106.48771 238.7623 105.86565 231.48773 109.0862 227.5138 C 111.67694 223.48437 116.31715 222.68144 119.08466 227.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_98">
+          <ellipse cx="97.09153" cy="235.53125" rx="5.95368759912047" ry="11.2500179763964" fill="url(#Obj_Gradient_42)"/>
+          <path d="M 101.30141 227.5763 C 103.63588 232.2677 103.59073 239.08435 101.30141 243.4862 C 98.89635 248.3276 94.94916 247.67304 92.88165 243.4862 C 90.83497 239.21268 90.21066 232.34368 92.88165 227.5763 C 95.64006 222.73233 99.41097 223.38198 101.30141 227.5763 M 101.30141 227.5763 C 103.69838 232.2052 103.65323 239.02185 101.36391 243.4237 C 98.95885 248.2651 95.01166 247.61054 92.94415 243.4237 C 90.89747 239.15018 90.27316 232.28118 92.94415 227.5138 C 95.70256 222.66983 99.47347 223.31948 101.36391 227.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_97">
+          <ellipse cx="82.39276" cy="235.53125" rx="4.83737117428539" ry="11.2500179763964" fill="url(#Obj_Gradient_43)"/>
+          <path d="M 85.81329 227.5763 C 87.83502 231.5825 87.91818 238.63942 85.81329 243.4862 C 83.85851 248.10406 81.09619 248.04273 78.97223 243.4862 C 77.46898 239.57047 76.84101 232.11945 78.97223 227.5763 C 80.89565 222.93692 83.80999 223.01407 85.81329 227.5763 M 85.81329 227.5763 C 87.89752 231.52 87.98068 238.57692 85.87579 243.4237 C 83.92101 248.04156 81.15869 247.98023 79.03473 243.4237 C 77.53148 239.50797 76.90351 232.05695 79.03473 227.5138 C 80.95815 222.87442 83.87249 222.95157 85.87579 227.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_96">
+          <ellipse cx="207.79586" cy="235.53125" rx="10.0468478235158" ry="11.2500179763964" fill="url(#Obj_Gradient_44)"/>
+          <path d="M 200.6917 227.5763 C 197.08369 231.8408 197.34203 239.16403 200.6917 243.4862 C 204.54824 247.90163 210.68217 247.34815 214.90004 243.4862 C 218.26617 238.94935 218.63711 231.89543 214.90004 227.5763 C 210.5475 223.1109 204.99697 223.70916 200.6917 227.5763 M 200.6917 227.5763 C 197.14619 231.7783 197.40453 239.10153 200.7542 243.4237 C 204.61074 247.83913 210.74467 247.28565 214.96254 243.4237 C 218.32867 238.88685 218.69961 231.83293 214.96254 227.5138 C 210.61 223.0484 205.05947 223.64666 200.7542 227.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_95">
+          <ellipse cx="230.30884" cy="235.53125" rx="8.55842592373568" ry="11.2500179763964" fill="url(#Obj_Gradient_45)"/>
+          <path d="M 224.25713 227.5763 C 221.3532 232.17505 220.6374 238.6456 224.25713 243.4862 C 227.54967 247.6618 233.29953 247.79924 236.36054 243.4862 C 239.31668 239.3766 239.63277 231.65763 236.36054 227.5763 C 233.27862 223.33188 227.3427 223.26012 224.25713 227.5763 M 224.25713 227.5763 C 221.4157 232.11255 220.6999 238.5831 224.31963 243.4237 C 227.61217 247.5993 233.36203 247.73674 236.42304 243.4237 C 239.37918 239.3141 239.69527 231.59513 236.42304 227.5138 C 233.34112 223.26938 227.4052 223.19762 224.31963 227.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_94">
+          <ellipse cx="249.84497" cy="235.53125" rx="7.07000402395556" ry="11.2500179763964" fill="url(#Obj_Gradient_46)"/>
+          <path d="M 244.84573 227.5763 C 241.59306 232.4693 242.09536 239.2271 244.84573 243.4862 C 247.57226 247.45075 251.83347 248.1967 254.8442 243.4862 C 257.37032 238.71492 257.6378 232.48623 254.8442 227.5763 C 251.91277 223.5264 247.82564 222.86448 244.84573 227.5763 M 244.84573 227.5763 C 241.65556 232.4068 242.15786 239.1646 244.90823 243.4237 C 247.63476 247.38825 251.89597 248.1342 254.9067 243.4237 C 257.43282 238.65242 257.7003 232.42373 254.9067 227.5138 C 251.97527 223.4639 247.88814 222.80198 244.90823 227.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_93">
+          <ellipse cx="266.77637" cy="235.53125" rx="5.95368759912047" ry="11.2500179763964" fill="url(#Obj_Gradient_47)"/>
+          <path d="M 262.5665 227.5763 C 259.89888 231.74783 260.51164 238.75867 262.5665 243.4862 C 264.87026 248.24823 268.9236 247.56533 270.98625 243.4862 C 273.20898 239.1074 273.4368 232.24617 270.98625 227.5763 C 269.09438 222.71272 264.54793 223.49745 262.5665 227.5763 M 262.5665 227.5763 C 259.96138 231.68533 260.57414 238.69617 262.629 243.4237 C 264.93276 248.18573 268.9861 247.50283 271.04875 243.4237 C 273.27148 239.0449 273.4993 232.18367 271.04875 227.5138 C 269.15688 222.65022 264.61043 223.43495 262.629 227.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_92">
+          <ellipse cx="281.47514" cy="235.53125" rx="4.83737117428537" ry="11.2500179763964" fill="url(#Obj_Gradient_48)"/>
+          <path d="M 278.0546 227.5763 C 275.9595 232.03878 275.71917 239.28254 278.0546 243.4862 C 279.93454 248.0277 282.7852 247.9391 284.89567 243.4862 C 286.80436 239.4692 286.99622 232.02564 284.89567 227.5763 C 283.0407 222.91806 280.03727 223.12516 278.0546 227.5763 M 278.0546 227.5763 C 276.022 231.97628 275.78167 239.22004 278.1171 243.4237 C 279.99704 247.9652 282.8477 247.8766 284.95817 243.4237 C 286.86686 239.4067 287.05872 231.96314 284.95817 227.5138 C 283.1032 222.85556 280.09977 223.06266 278.1171 227.5138" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_91">
+          <ellipse cx="170.03868" cy="202.43827" rx="10.6925198498943" ry="11.0122297457383" fill="url(#Obj_Gradient_49)"/>
+          <path d="M 177.5994 210.22507 C 181.67181 206.36527 181.52925 198.63173 177.5994 194.65146 C 173.4264 190.2776 166.98111 190.87905 162.47794 194.65146 C 158.47472 198.67907 158.68095 205.73136 162.47794 210.22507 C 166.21684 214.42872 172.87376 214.00157 177.5994 210.22507 M 177.5994 210.22507 C 181.73431 206.30277 181.59175 198.56923 177.6619 194.58896 C 173.4889 190.2151 167.04361 190.81655 162.54044 194.58896 C 158.53722 198.61657 158.74345 205.66886 162.54044 210.16257 C 166.27934 214.36622 172.93626 213.93907 177.6619 210.16257" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_90">
+          <ellipse cx="147.28673" cy="202.98888" rx="9.02181362334836" ry="11.0122297457384" fill="url(#Obj_Gradient_50)"/>
+          <path d="M 153.6661 210.77568 C 157.2372 206.10048 157.25214 199.79986 153.6661 195.20207 C 150.15847 190.5934 144.1835 190.70012 140.90736 195.20207 C 137.6813 199.67069 137.8408 206.0518 140.90736 210.77568 C 144.6926 215.20435 150.12585 215.28316 153.6661 210.77568 M 153.6661 210.77568 C 157.2997 206.03798 157.31464 199.73736 153.7286 195.13957 C 150.22097 190.5309 144.246 190.63762 140.96986 195.13957 C 137.7438 199.60819 137.9033 205.9893 140.96986 210.71318 C 144.7551 215.14185 150.18835 215.22066 153.7286 210.71318" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_89">
+          <ellipse cx="127.54205" cy="203.53949" rx="7.68524864211155" ry="11.0122297457384" fill="url(#Obj_Gradient_51)"/>
+          <path d="M 132.97633 211.3263 C 136.15826 206.98218 136.31118 199.84535 132.97633 195.75268 C 130.00217 190.93496 125.40522 191.65897 122.10778 195.75268 C 119.51626 199.56024 118.5879 207.4449 122.10778 211.3263 C 124.93661 215.95333 130.4241 215.42686 132.97633 211.3263 M 132.97633 211.3263 C 136.22076 206.91968 136.37368 199.78285 133.03883 195.69018 C 130.06467 190.87246 125.46772 191.59647 122.17028 195.69018 C 119.57876 199.49774 118.6504 207.3824 122.17028 211.2638 C 124.99911 215.89083 130.4866 215.36436 133.03883 211.2638" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_88">
+          <ellipse cx="110.4705" cy="204.0901" rx="6.34868366087475" ry="11.0122297457384" fill="url(#Obj_Gradient_52)"/>
+          <path d="M 114.95969 211.8769 C 117.73827 207.8284 117.02161 200.9377 114.95969 196.3033 C 112.51777 192.2916 108.24914 191.58133 105.98131 196.3033 C 103.01958 200.5133 103.10527 207.75509 105.98131 211.8769 C 108.89306 215.68833 112.35287 216.6069 114.95969 211.8769 M 114.95969 211.8769 C 117.80077 207.7659 117.08411 200.8752 115.02219 196.2408 C 112.58027 192.2291 108.31164 191.51883 106.04381 196.2408 C 103.08208 200.4508 103.16777 207.69259 106.04381 211.8144 C 108.95556 215.62583 112.41537 216.5444 115.02219 211.8144" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_87">
+          <ellipse cx="95.73793" cy="204.6407" rx="5.34625992494716" ry="11.0122297457383" fill="url(#Obj_Gradient_53)"/>
+          <path d="M 99.5183 212.4275 C 102.01788 207.69603 101.45426 201.03089 99.5183 196.8539 C 97.47776 192.62505 94.3242 192.50924 91.95757 196.8539 C 89.52313 201.42944 89.57833 208.0891 91.95757 212.4275 C 94.07938 216.44447 97.73164 216.7814 99.5183 212.4275 M 99.5183 212.4275 C 102.08038 207.63353 101.51676 200.96839 99.5808 196.7914 C 97.54026 192.56255 94.3867 192.44674 92.02007 196.7914 C 89.58563 201.36694 89.64083 208.0266 92.02007 212.365 C 94.14188 216.38197 97.79414 216.7189 99.5808 212.365" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_86">
+          <path d="M 85.67002 213.1282 C 87.58914 208.92234 87.95406 201.95936 86.48508 197.57594 C 85.01611 193.1925 82.26952 193.04856 80.3504 197.25444 C 78.43127 201.4603 78.06636 208.42327 79.53534 212.8067 C 81.00431 217.19014 83.7509 217.33408 85.67002 213.1282" fill="url(#Obj_Gradient_54)"/>
+          <path d="M 85.67002 213.1282 C 87.18216 208.77873 88.049 202.33406 86.48508 197.57594 C 85.07278 193.06214 82.08108 193.3557 80.3504 197.25444 C 78.21021 201.1519 77.87227 208.1836 79.53534 212.8067 C 80.66729 217.09717 83.52756 217.0373 85.67002 213.1282 M 85.67002 213.1282 C 87.24466 208.71623 88.1115 202.27156 86.54758 197.51344 C 85.13528 192.99964 82.14358 193.2932 80.4129 197.19194 C 78.27271 201.0894 77.93477 208.1211 79.59784 212.7442 C 80.72979 217.03467 83.59006 216.9748 85.73252 213.0657" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_85">
+          <ellipse cx="194.46132" cy="202.43827" rx="10.6925198498943" ry="11.0122297457383" fill="url(#Obj_Gradient_55)"/>
+          <path d="M 186.9006 210.22507 C 182.35208 206.09248 183.16157 198.87975 186.9006 194.65146 C 191.16391 189.92298 198.207 190.00388 202.02206 194.65146 C 206.05907 199.00627 206.0598 205.35048 202.02206 210.22507 C 198.12866 214.64011 191.3183 214.88798 186.9006 210.22507 M 186.9006 210.22507 C 182.41458 206.02998 183.22407 198.81725 186.9631 194.58896 C 191.22641 189.86048 198.2695 189.94138 202.08456 194.58896 C 206.12157 198.94377 206.1223 205.28798 202.08456 210.16257 C 198.19116 214.57761 191.3808 214.82548 186.9631 210.16257" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_84">
+          <ellipse cx="217.21327" cy="202.98888" rx="9.02181362334836" ry="11.0122297457384" fill="url(#Obj_Gradient_56)"/>
+          <path d="M 210.8339 210.77568 C 207.10854 206.95938 206.89458 200.02988 210.8339 195.20207 C 214.45155 191.3764 219.85304 191.00032 223.59264 195.20207 C 227.12447 199.97415 227.09337 206.81043 223.59264 210.77568 C 219.88642 215.40041 213.96277 214.99338 210.8339 210.77568 M 210.8339 210.77568 C 207.17104 206.89688 206.95708 199.96738 210.8964 195.13957 C 214.51405 191.3139 219.91554 190.93782 223.65514 195.13957 C 227.18697 199.91165 227.15587 206.74793 223.65514 210.71318 C 219.94892 215.33791 214.02527 214.93088 210.8964 210.71318" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_83">
+          <ellipse cx="236.95795" cy="203.53949" rx="7.68524864211156" ry="11.0122297457384" fill="url(#Obj_Gradient_57)"/>
+          <path d="M 231.52367 211.3263 C 228.46724 206.74352 228.40424 200.06233 231.52367 195.75268 C 234.6264 191.67356 239.7161 191.94215 242.39222 195.75268 C 245.53104 199.8465 245.47174 207.1117 242.39222 211.3263 C 239.84762 216.13828 234.61805 215.1535 231.52367 211.3263 M 231.52367 211.3263 C 228.52974 206.68102 228.46674 199.99983 231.58617 195.69018 C 234.6889 191.61106 239.7786 191.87965 242.45472 195.69018 C 245.59354 199.784 245.53424 207.0492 242.45472 211.2638 C 239.91012 216.07578 234.68055 215.091 231.58617 211.2638" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_82">
+          <ellipse cx="254.0295" cy="204.0901" rx="6.34868366087478" ry="11.0122297457384" fill="url(#Obj_Gradient_58)"/>
+          <path d="M 249.54031 211.8769 C 247.13706 207.6025 247.20883 200.15029 249.54031 196.3033 C 252.1274 191.99792 255.85532 191.84938 258.5187 196.3033 C 261.2507 200.78426 261.16622 207.43967 258.5187 211.8769 C 256.07448 215.8634 251.5552 216.34816 249.54031 211.8769 M 249.54031 211.8769 C 247.19956 207.54 247.27133 200.08779 249.60281 196.2408 C 252.1899 191.93542 255.91782 191.78688 258.5812 196.2408 C 261.3132 200.72176 261.22872 207.37717 258.5812 211.8144 C 256.13698 215.8009 251.6177 216.28566 249.60281 211.8144" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_81">
+          <ellipse cx="268.76207" cy="204.6407" rx="5.34625992494717" ry="11.0122297457383" fill="url(#Obj_Gradient_59)"/>
+          <path d="M 264.9817 212.4275 C 263.09063 208.43458 263.2863 201.22868 264.9817 196.8539 C 267.18462 192.34222 270.7598 192.76739 272.54243 196.8539 C 274.99164 200.73428 274.88295 207.78535 272.54243 212.4275 C 270.10592 216.61307 267.04626 216.53223 264.9817 212.4275 M 264.9817 212.4275 C 263.15313 208.37208 263.3488 201.16618 265.0442 196.7914 C 267.24712 192.27972 270.8223 192.70489 272.60493 196.7914 C 275.05414 200.67178 274.94545 207.72285 272.60493 212.365 C 270.16842 216.55057 267.10876 216.46973 265.0442 212.365" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_80">
+          <path d="M 278.82998 213.1282 C 276.91086 208.92234 276.54594 201.95936 278.01492 197.57594 C 279.4839 193.1925 282.23048 193.04856 284.1496 197.25444 C 286.06873 201.4603 286.43364 208.42327 284.96466 212.8067 C 283.4957 217.19014 280.7491 217.33408 278.82998 213.1282" fill="url(#Obj_Gradient_60)"/>
+          <path d="M 278.82998 213.1282 C 277.2206 208.56835 276.2427 201.60074 278.01492 197.57594 C 279.6061 192.78864 282.0676 192.68074 284.1496 197.25444 C 285.60767 201.40424 286.76567 208.81446 284.96466 212.8067 C 283.71324 217.2602 281.1366 217.72094 278.82998 213.1282 M 278.82998 213.1282 C 277.2831 208.50585 276.3052 201.53824 278.07742 197.51344 C 279.6686 192.72614 282.1301 192.61824 284.2121 197.19194 C 285.67017 201.34174 286.82817 208.75196 285.02716 212.7442 C 283.77574 217.1977 281.1991 217.65844 278.89248 213.0657" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_79">
+          <ellipse cx="182.42874" cy="171.22815" rx="10.929482033499" ry="10.0719187722354" fill="url(#Obj_Gradient_61)"/>
+          <path d="M 190.15703 178.35006 C 194.96415 174.31522 194.34816 168.20976 190.15703 164.10625 C 186.05596 160.576 179.34992 160.1503 174.70045 164.10625 C 169.99661 168.40895 170.95916 174.65292 174.70045 178.35006 C 178.77742 182.59895 185.72923 182.33172 190.15703 178.35006 M 190.15703 178.35006 C 195.02665 174.25272 194.41066 168.14726 190.21953 164.04375 C 186.11846 160.5135 179.41242 160.0878 174.76295 164.04375 C 170.05911 168.34645 171.02166 174.59042 174.76295 178.28756 C 178.83992 182.53645 185.79173 182.26922 190.21953 178.28756" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_78">
+          <ellipse cx="158.69073" cy="172.32398" rx="9.22175046576479" ry="10.0719187722354" fill="url(#Obj_Gradient_62)"/>
+          <path d="M 165.21148 179.44588 C 168.37914 175.73437 169.02093 168.79524 165.21148 165.20207 C 161.77635 161.40875 155.59321 161.65149 152.16999 165.20207 C 148.30005 168.81224 148.08739 175.49533 152.16999 179.44588 C 156.2355 183.87827 161.93652 183.02176 165.21148 179.44588 M 165.21148 179.44588 C 168.44164 175.67187 169.08343 168.73274 165.27398 165.13957 C 161.83885 161.34625 155.65571 161.58899 152.23249 165.13957 C 148.36255 168.74974 148.14989 175.43283 152.23249 179.38338 C 156.298 183.81577 161.99902 182.95926 165.27398 179.38338" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_77">
+          <ellipse cx="138.02664" cy="173.4198" rx="7.8555652115774" ry="10.0719187722354" fill="url(#Obj_Gradient_63)"/>
+          <path d="M 143.58135 180.5417 C 146.3724 176.11292 147.10475 170.44628 143.58135 166.2979 C 140.68079 162.28007 135.87656 162.10236 132.47193 166.2979 C 129.276 170.30688 129.04859 176.37317 132.47193 180.5417 C 135.57482 184.13978 140.26357 184.76246 143.58135 180.5417 M 143.58135 180.5417 C 146.4349 176.05042 147.16725 170.38378 143.64385 166.2354 C 140.74329 162.21757 135.93906 162.03986 132.53443 166.2354 C 129.3385 170.24438 129.11109 176.31067 132.53443 180.4792 C 135.63732 184.07728 140.32607 184.69996 143.64385 180.4792" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_76">
+          <ellipse cx="120.09491" cy="174.51562" rx="6.48937995739004" ry="10.0719187722354" fill="url(#Obj_Gradient_64)"/>
+          <path d="M 124.68359 181.63753 C 127.07917 177.5159 126.95417 171.09313 124.68359 167.39372 C 122.31724 163.17902 117.89286 163.56849 115.50624 167.39372 C 112.96727 171.75252 112.72721 177.27805 115.50624 181.63753 C 117.69906 185.43986 122.3298 185.48788 124.68359 181.63753 M 124.68359 181.63753 C 127.14167 177.4534 127.01667 171.03063 124.74609 167.33122 C 122.37974 163.11652 117.95536 163.50599 115.56874 167.33122 C 113.02977 171.69002 112.78971 177.21555 115.56874 181.57503 C 117.76156 185.37736 122.3923 185.42538 124.74609 181.57503" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_75">
+          <ellipse cx="104.554" cy="175.61145" rx="5.46474101674948" ry="10.0719187722354" fill="url(#Obj_Gradient_65)"/>
+          <path d="M 108.41815 182.73335 C 110.53527 178.88433 110.53418 172.67752 108.41815 168.48955 C 106.4552 164.98883 103.1344 164.9982 100.68986 168.48955 C 98.66169 172.27384 98.40653 179.0909 100.68986 182.73335 C 103.0344 186.71686 105.95852 186.25012 108.41815 182.73335 M 108.41815 182.73335 C 110.59777 178.82183 110.59668 172.61502 108.48065 168.42705 C 106.5177 164.92633 103.1969 164.9357 100.75236 168.42705 C 98.72419 172.21134 98.46903 179.0284 100.75236 182.67085 C 103.0969 186.65436 106.02102 186.18762 108.48065 182.67085" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_74">
+          <path d="M 93.31065 184.15871 C 95.51105 180.46603 96.28823 174.1364 95.04653 170.02108 C 93.80484 165.90574 91.01449 165.56313 88.8141 169.25583 C 86.6137 172.94852 85.83652 179.27815 87.07822 183.39347 C 88.3199 187.5088 91.11025 187.85142 93.31065 184.15871" fill="url(#Obj_Gradient_66)"/>
+          <path d="M 93.31065 184.15871 C 95.60578 180.80097 96.49571 173.9808 95.04653 170.02108 C 93.97942 166.13563 90.88678 165.45324 88.8141 169.25583 C 86.82157 173.13104 85.77472 179.36874 87.07822 183.39347 C 88.17812 187.72555 91.1788 187.98707 93.31065 184.15871 M 93.31065 184.15871 C 95.66828 180.73847 96.55821 173.9183 95.10903 169.95858 C 94.04192 166.07313 90.94928 165.39074 88.8766 169.19333 C 86.88407 173.06854 85.83722 179.30624 87.14072 183.33097 C 88.24062 187.66305 91.2413 187.92457 93.37315 184.09621" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_73">
+          <ellipse cx="206.16675" cy="172.32398" rx="9.22175046576479" ry="10.0719187722354" fill="url(#Obj_Gradient_67)"/>
+          <path d="M 199.646 179.44588 C 196.30001 175.17659 195.51447 169.51242 199.646 165.20207 C 203.4765 161.3236 209.46595 161.53593 212.6875 165.20207 C 216.67834 168.6993 216.3133 175.39071 212.6875 179.44588 C 209.5502 183.85723 202.73873 183.14565 199.646 179.44588 M 199.646 179.44588 C 196.36251 175.11409 195.57697 169.44992 199.7085 165.13957 C 203.539 161.2611 209.52845 161.47343 212.75 165.13957 C 216.74084 168.6368 216.3758 175.32821 212.75 179.38338 C 209.6127 183.79473 202.80123 183.08315 199.7085 179.38338" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_72">
+          <ellipse cx="226.83084" cy="173.4198" rx="7.85556521157741" ry="10.0719187722354" fill="url(#Obj_Gradient_68)"/>
+          <path d="M 221.27613 180.5417 C 218.57606 176.58885 217.97334 170.11944 221.27613 166.2979 C 224.57007 162.20042 229.17876 161.99428 232.38555 166.2979 C 235.9408 170.20124 235.57086 176.27532 232.38555 180.5417 C 229.3527 184.1201 224.3106 184.87833 221.27613 180.5417 M 221.27613 180.5417 C 218.63856 176.52635 218.03584 170.05694 221.33863 166.2354 C 224.63257 162.13792 229.24126 161.93178 232.44805 166.2354 C 236.0033 170.13874 235.63336 176.21282 232.44805 180.4792 C 229.4152 184.0576 224.3731 184.81583 221.33863 180.4792" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_71">
+          <ellipse cx="244.76257" cy="174.51562" rx="6.48937995739002" ry="10.0719187722354" fill="url(#Obj_Gradient_69)"/>
+          <path d="M 240.1739 181.63753 C 238.10547 177.96233 237.66397 171.72237 240.1739 167.39372 C 242.93134 163.1043 247.1588 163.4671 249.35124 167.39372 C 251.52242 171.65343 252.0845 178.12207 249.35124 181.63753 C 246.4754 185.4214 243.09188 185.59658 240.1739 181.63753 M 240.1739 181.63753 C 238.16797 177.89983 237.72647 171.65987 240.2364 167.33122 C 242.99384 163.0418 247.2213 163.4046 249.41374 167.33122 C 251.58492 171.59093 252.147 178.05957 249.41374 181.57503 C 246.5379 185.3589 243.15438 185.53408 240.2364 181.57503" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_70">
+          <ellipse cx="260.30348" cy="175.61145" rx="5.46474101674947" ry="10.0719187722354" fill="url(#Obj_Gradient_70)"/>
+          <path d="M 256.43933 182.73335 C 253.97137 178.41629 254.56258 172.38431 256.43933 168.48955 C 258.79747 164.91737 261.91704 164.90124 264.16762 168.48955 C 266.06494 172.17906 266.57692 179.00312 264.16762 182.73335 C 262.24378 186.69921 258.4423 186.35407 256.43933 182.73335 M 256.43933 182.73335 C 254.03387 178.35379 254.62508 172.32181 256.50183 168.42705 C 258.85997 164.85487 261.97954 164.83874 264.23012 168.42705 C 266.12744 172.11656 266.63942 178.94062 264.23012 182.67085 C 262.30628 186.63671 258.5048 186.29157 256.50183 182.67085" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_69">
+          <path d="M 271.54683 184.15871 C 269.34644 180.46603 268.56925 174.1364 269.81095 170.02108 C 271.05264 165.90574 273.843 165.56313 276.04338 169.25583 C 278.24378 172.94852 279.02096 179.27815 277.77927 183.39347 C 276.53758 187.5088 273.74723 187.85142 271.54683 184.15871" fill="url(#Obj_Gradient_71)"/>
+          <path d="M 271.54683 184.15871 C 269.13683 180.35138 268.18162 174.55886 269.81095 170.02108 C 271.278 166.067 274.16493 165.3601 276.04338 169.25583 C 278.1224 173.04 279.36683 179.28442 277.77927 183.39347 C 276.39565 187.7086 274.0025 188.08692 271.54683 184.15871 M 271.54683 184.15871 C 269.19933 180.28888 268.24412 174.49636 269.87345 169.95858 C 271.3405 166.0045 274.22743 165.2976 276.10588 169.19333 C 278.1849 172.9775 279.42933 179.22192 277.84177 183.33097 C 276.45815 187.6461 274.065 188.02442 271.60933 184.09621" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_68">
+          <ellipse cx="169.34405" cy="145.85593" rx="10.9406905890336" ry="8.43751348229728" fill="url(#Obj_Gradient_72)"/>
+          <path d="M 177.08027 151.82214 C 181.2292 148.70197 181.14858 143.2127 177.08027 139.88972 C 173.1033 136.56401 165.74994 136.74809 161.60784 139.88972 C 157.31605 143.7084 157.8717 148.29797 161.60784 151.82214 C 166.34971 155.57954 172.5275 155.00622 177.08027 151.82214 M 177.08027 151.82214 C 181.2917 148.63947 181.21108 143.1502 177.14277 139.82722 C 173.1658 136.50151 165.81244 136.68559 161.67034 139.82722 C 157.37855 143.6459 157.9342 148.23547 161.67034 151.75964 C 166.41221 155.51704 172.59 154.94372 177.14277 151.75964" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_67">
+          <ellipse cx="145.44317" cy="147.26099" rx="9.23120768449712" ry="8.43751348229727" fill="url(#Obj_Gradient_73)"/>
+          <path d="M 151.9706 153.2272 C 155.58987 150.379 155.64617 144.16039 151.9706 141.29478 C 148.64473 137.76102 142.89552 137.53135 138.91574 141.29478 C 135.4139 144.45704 134.91216 149.51023 138.91574 153.2272 C 142.55477 156.15547 148.54515 156.05377 151.9706 153.2272 M 151.9706 153.2272 C 155.65237 150.3165 155.70867 144.09789 152.0331 141.23228 C 148.70723 137.69852 142.95802 137.46885 138.97824 141.23228 C 135.4764 144.39454 134.97466 149.44773 138.97824 153.1647 C 142.61727 156.09297 148.60765 155.99127 152.0331 153.1647" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_66">
+          <ellipse cx="124.61935" cy="148.66605" rx="7.86362136086791" ry="8.43751348229728" fill="url(#Obj_Gradient_74)"/>
+          <path d="M 130.17976 154.63225 C 133.38023 151.11458 133.55138 146.08032 130.17976 142.69984 C 127.3769 138.99009 122.02924 139.31365 119.05895 142.69984 C 116.19434 146.21368 115.70587 151.6511 119.05895 154.63225 C 121.80089 157.76567 126.77304 158.0567 130.17976 154.63225 M 130.17976 154.63225 C 133.44273 151.05208 133.61388 146.01782 130.24226 142.63734 C 127.4394 138.92759 122.09174 139.25115 119.12145 142.63734 C 116.25684 146.15118 115.76837 151.5886 119.12145 154.56975 C 121.86339 157.70317 126.83554 157.9942 130.24226 154.56975" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_65">
+          <path d="M 108.66061 156.72097 C 111.73063 153.93004 112.65454 148.6903 110.72422 145.01768 C 108.79391 141.34505 104.74036 140.6303 101.67035 143.42124 C 98.60034 146.21217 97.67643 151.4519 99.60675 155.12453 C 101.53705 158.79716 105.5906 159.51191 108.66061 156.72097" fill="url(#Obj_Gradient_75)"/>
+          <path d="M 108.66061 156.72097 C 111.95715 153.9701 112.31874 148.38271 110.72422 145.01768 C 109.05064 141.61365 105.06639 140.8603 101.67035 143.42124 C 98.8928 145.89826 97.49525 151.5588 99.60675 155.12453 C 101.73187 158.81095 105.64926 159.31844 108.66061 156.72097 M 108.66061 156.72097 C 112.01965 153.9076 112.38124 148.32021 110.78672 144.95518 C 109.11314 141.55115 105.12889 140.7978 101.73285 143.35874 C 98.9553 145.83576 97.55775 151.4963 99.66925 155.06203 C 101.79437 158.74845 105.71176 159.25594 108.72311 156.65847" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_64">
+          <ellipse cx="194.95441" cy="145.85593" rx="10.9406905890337" ry="8.43751348229728" fill="url(#Obj_Gradient_76)"/>
+          <path d="M 187.2182 151.82214 C 183.37958 148.89797 182.79115 143.36153 187.2182 139.88972 C 191.8374 136.71091 198.30742 136.22291 202.69063 139.88972 C 207.47676 143.18533 206.82997 148.42912 202.69063 151.82214 C 198.2397 155.3467 190.96648 155.53814 187.2182 151.82214 M 187.2182 151.82214 C 183.44208 148.83547 182.85365 143.29903 187.2807 139.82722 C 191.8999 136.64841 198.36992 136.16041 202.75313 139.82722 C 207.53926 143.12283 206.89247 148.36662 202.75313 151.75964 C 198.3022 155.2842 191.02898 155.47564 187.2807 151.75964" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_63">
+          <ellipse cx="218.8553" cy="147.26099" rx="9.23120768449712" ry="8.43751348229727" fill="url(#Obj_Gradient_77)"/>
+          <path d="M 212.32787 153.2272 C 208.2651 149.57962 208.83854 144.2951 212.32787 141.29478 C 216.25816 137.89399 222.1705 138.03277 225.38273 141.29478 C 228.5963 144.96037 228.95974 149.62894 225.38273 153.2272 C 222.20234 156.9215 215.89142 156.53526 212.32787 153.2272 M 212.32787 153.2272 C 208.3276 149.51712 208.90104 144.2326 212.39037 141.23228 C 216.32066 137.83149 222.233 137.97027 225.44523 141.23228 C 228.6588 144.89787 229.02224 149.56644 225.44523 153.1647 C 222.26484 156.859 215.95392 156.47276 212.39037 153.1647" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_62">
+          <ellipse cx="239.67911" cy="148.66605" rx="7.86362136086791" ry="8.43751348229728" fill="url(#Obj_Gradient_78)"/>
+          <path d="M 234.1187 154.63225 C 230.742 151.27821 231.39008 146.20456 234.1187 142.69984 C 237.50028 139.11272 242.08455 139.77608 245.23952 142.69984 C 248.06064 145.77703 248.37007 151.76058 245.23952 154.63225 C 242.19982 157.57128 237.5509 157.5999 234.1187 154.63225 M 234.1187 154.63225 C 230.8045 151.21571 231.45258 146.14206 234.1812 142.63734 C 237.56278 139.05022 242.14705 139.71358 245.30202 142.63734 C 248.12314 145.71453 248.43257 151.69808 245.30202 154.56975 C 242.26232 157.50878 237.6134 157.5374 234.1812 154.56975" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_61">
+          <path d="M 255.63786 156.72097 C 252.56784 153.93004 251.64393 148.6903 253.57425 145.01768 C 255.50456 141.34505 259.5581 140.6303 262.6281 143.42124 C 265.69813 146.21217 266.62204 151.4519 264.69172 155.12453 C 262.7614 158.79716 258.70786 159.51191 255.63786 156.72097" fill="url(#Obj_Gradient_79)"/>
+          <path d="M 255.63786 156.72097 C 252.3934 154.12083 251.3465 148.49715 253.57425 145.01768 C 255.8005 141.72661 259.8994 140.45646 262.6281 143.42124 C 265.5704 146.32584 266.75564 151.65965 264.69172 155.12453 C 262.45823 158.6319 258.5788 159.72747 255.63786 156.72097 M 255.63786 156.72097 C 252.4559 154.05833 251.409 148.43465 253.63675 144.95518 C 255.863 141.66411 259.9619 140.39396 262.6906 143.35874 C 265.6329 146.26334 266.81814 151.59715 264.75422 155.06203 C 262.52073 158.5694 258.6413 159.66497 255.70036 156.65847" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_60">
+          <ellipse cx="182.42874" cy="123.1898" rx="10.298042255765" ry="8.1405266256632" fill="url(#Obj_Gradient_80)"/>
+          <path d="M 189.71054 128.946 C 193.6491 125.28027 193.63284 120.922 189.71054 117.43359 C 186.06668 114.50453 179.08236 114.42761 175.14694 117.43359 C 171.09401 120.11622 171.3876 125.79846 175.14694 128.946 C 179.4091 132.1219 185.98408 132.00513 189.71054 128.946 M 189.71054 128.946 C 193.7116 125.21777 193.69534 120.8595 189.77304 117.37109 C 186.12918 114.44203 179.14486 114.36511 175.20944 117.37109 C 171.15651 120.05372 171.4501 125.73596 175.20944 128.8835 C 179.4716 132.0594 186.04658 131.94263 189.77304 128.8835" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_59">
+          <ellipse cx="160.06217" cy="124.07549" rx="8.68897315330173" ry="8.1405266256632" fill="url(#Obj_Gradient_81)"/>
+          <path d="M 166.20619 129.8317 C 169.64424 126.48592 169.75258 121.34601 166.20619 118.31928 C 163.16658 115.16614 157.70247 114.71908 153.91816 118.31928 C 150.61128 121.40036 150.851 126.47698 153.91816 129.8317 C 157.15755 133.1902 162.5631 132.55159 166.20619 129.8317 M 166.20619 129.8317 C 169.70674 126.42342 169.81508 121.28351 166.26869 118.25678 C 163.22908 115.10364 157.76497 114.65658 153.98066 118.25678 C 150.67378 121.33786 150.9135 126.41448 153.98066 129.7692 C 157.22005 133.1277 162.6256 132.48909 166.26869 129.7692" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_58">
+          <path d="M 145.0852 131.31231 C 148.34164 128.50922 148.9698 123.39335 146.48821 119.88571 C 144.00665 116.37806 139.35508 115.80692 136.09865 118.61004 C 132.84221 121.41314 132.21406 126.529 134.69564 130.03664 C 137.17721 133.54429 141.82877 134.11543 145.0852 131.31231" fill="url(#Obj_Gradient_82)"/>
+          <path d="M 145.0852 131.31231 C 148.49406 128.60903 149.33606 123.71189 146.48821 119.88571 C 144.34358 116.21644 139.29074 115.7429 136.09865 118.61004 C 133.02809 121.64812 132.59691 126.17796 134.69564 130.03664 C 137.55062 133.87858 141.97896 134.22668 145.0852 131.31231 M 145.0852 131.31231 C 148.55656 128.54653 149.39856 123.64939 146.55071 119.82321 C 144.40608 116.15394 139.35324 115.6804 136.16115 118.54754 C 133.09059 121.58562 132.65941 126.11546 134.75814 129.97414 C 137.61312 133.81608 142.04146 134.16418 145.1477 131.24981" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_57">
+          <path d="M 125.48761 132.20405 C 128.18768 129.7514 129.57447 124.91694 128.58509 121.40596 C 127.59572 117.89497 124.60484 117.03702 121.90477 119.48968 C 119.20469 121.94232 117.8179 126.77679 118.80729 130.28777 C 119.79666 133.79876 122.78754 134.65671 125.48761 132.20405" fill="url(#Obj_Gradient_83)"/>
+          <path d="M 125.48761 132.20405 C 128.41133 130.05166 129.34669 124.84774 128.58509 121.40596 C 127.89038 117.6002 124.91834 117.25868 121.90477 119.48968 C 119.45252 121.68864 117.48256 127.0481 118.80729 130.28777 C 119.82182 133.49604 122.509 134.47629 125.48761 132.20405 M 125.48761 132.20405 C 128.47383 129.98916 129.40919 124.78524 128.64759 121.34346 C 127.95288 117.5377 124.98084 117.19618 121.96727 119.42718 C 119.51502 121.62614 117.54506 126.9856 118.86979 130.22527 C 119.88432 133.43354 122.5715 134.41379 125.55011 132.14155" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_56">
+          <ellipse cx="204.7953" cy="124.07549" rx="8.68897315330173" ry="8.1405266256632" fill="url(#Obj_Gradient_84)"/>
+          <path d="M 198.6513 129.8317 C 195.66326 126.38012 195.2109 121.90719 198.6513 118.31928 C 202.43114 115.49357 207.485 114.84462 210.93932 118.31928 C 214.76327 121.52726 213.99332 126.79424 210.93932 129.8317 C 207.20613 132.80722 202.10187 133.36037 198.6513 129.8317 M 198.6513 129.8317 C 195.72576 126.31762 195.2734 121.84469 198.7138 118.25678 C 202.49364 115.43107 207.5475 114.78212 211.00182 118.25678 C 214.82577 121.46476 214.05582 126.73174 211.00182 129.7692 C 207.26863 132.74472 202.16437 133.29787 198.7138 129.7692" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_55">
+          <path d="M 219.77228 131.31231 C 216.51584 128.50922 215.8877 123.39335 218.36927 119.88571 C 220.85084 116.37806 225.5024 115.80692 228.75883 118.61004 C 232.01527 121.41314 232.64342 126.529 230.16184 130.03664 C 227.68027 133.54429 223.0287 134.11543 219.77228 131.31231" fill="url(#Obj_Gradient_85)"/>
+          <path d="M 219.77228 131.31231 C 216.14198 128.51126 216.0689 123.3711 218.36927 119.88571 C 221.21823 116.51901 225.8796 115.8589 228.75883 118.61004 C 231.65995 121.7654 232.41142 126.47113 230.16184 130.03664 C 227.88172 133.52467 222.60341 134.1147 219.77228 131.31231 M 219.77228 131.31231 C 216.20448 128.44876 216.1314 123.3086 218.43177 119.82321 C 221.28073 116.45651 225.9421 115.7964 228.82133 118.54754 C 231.72245 121.7029 232.47392 126.40863 230.22434 129.97414 C 227.94422 133.46217 222.66591 134.0522 219.83478 131.24981" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Graphic_54">
+          <path d="M 239.22664 132.24514 C 236.44746 129.81519 235.06067 124.98072 236.12916 121.44705 C 237.19764 117.91336 240.31677 117.01862 243.09595 119.4486 C 245.87513 121.87854 247.2619 126.71301 246.19343 130.24668 C 245.12495 133.78037 242.00582 134.6751 239.22664 132.24514" fill="url(#Obj_Gradient_86)"/>
+          <path d="M 239.22664 132.24514 C 236.22164 130.03505 235.4095 124.61789 236.12916 121.44705 C 237.52202 117.875 240.2751 117.34263 243.09595 119.4486 C 245.66096 121.72256 247.1326 126.50114 246.19343 130.24668 C 245.00267 133.90827 241.96782 134.3963 239.22664 132.24514 M 239.22664 132.24514 C 236.28414 129.97255 235.472 124.55539 236.19166 121.38455 C 237.58452 117.8125 240.3376 117.28013 243.15845 119.3861 C 245.72346 121.66006 247.1951 126.43864 246.25593 130.18418 C 245.06517 133.84577 242.03032 134.3338 239.28914 132.18264" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

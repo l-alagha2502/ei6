@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="38.381847 65.51563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 65.51563 L 402.53773 65.51563 C 402.53773 65.51563 402.6006 108.24096 402.6006 211.2844 C 402.6006 314.32785 316.7932 434.629 220.39472 502.0156 C 123.9309 434.629 38.437823 314.8305 38.437823 211.2844 C 38.437823 107.7383 38.381847 65.51563 38.381847 65.51563 Z"/>
+    </clipPath>
+    <font-face font-family="Cochin" font-size="12" panose-1="2 0 6 3 2 0 0 2 0 3" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="372" cap-height="658" ascent="897.0032" descent="-250" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Cochin"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-12-05 07:25:04 +0000</dc:date>
+  </metadata>
+  <g id="Chief_Potenty" stroke-opacity="1" fill-opacity="1" stroke="none" stroke-dasharray="none" fill="none">
+    <title>Chief Potenty</title>
+    <g id="Chief_Potenty: Layer 3" clip-path="url(#artboard_clip_path)">
+      <title>Layer 3</title>
+      <g id="Graphic_6">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+      <g id="Graphic_4">
+        <text transform="translate(36 562)" fill="black">
+          <tspan font-family="Cochin" font-size="12" font-weight="400" fill="black" x="0" y="11">Peripheral ordinary.</tspan>
+        </text>
+      </g>
+      <g id="Graphic_18">
+        <path d="M 39.414636 183.16667 L 66.53019 183.16667 L 66.53019 165.16667 L 48.417687 165.16667 L 48.417687 147.16667 L 102.75519 147.16667 L 102.75519 165.16667 L 84.64269 165.16667 L 84.64269 183.16667 L 111.81144 183.16667 L 138.98019 183.16667 L 138.98019 165.16667 L 120.86769 165.16667 L 120.86769 147.16667 L 175.20519 147.16667 L 175.20519 165.16667 L 157.09269 165.16667 L 157.09269 183.16667 L 184.26144 183.16667 L 211.43019 183.16667 L 211.43019 165.16667 L 193.31769 165.16667 L 193.31769 147.16667 L 247.6552 147.16667 L 247.6552 165.16667 L 229.5427 165.16667 L 229.5427 183.16667 L 256.71144 183.16667 L 283.8802 183.16667 L 283.8802 165.16667 L 265.7677 165.16667 L 265.7677 147.16667 L 320.1052 147.16667 L 320.1052 165.16667 L 301.9927 165.16667 L 301.9927 183.16667 L 329.16144 183.16667 L 356.3302 183.16667 L 356.3302 165.16667 L 338.2177 165.16667 L 338.2177 147.16667 L 392.5552 147.16667 L 392.5552 165.16667 L 374.4427 165.16667 L 374.4427 183.16667 L 401.6107 183.16667 C 401.60003 105.67407 401.556 70.31778 401.551 66.5 L 39.361437 66.5 C 39.36595 70.29902 39.405166 105.34942 39.414636 183.16667 Z" fill="#f3f3f3"/>
+        <path d="M 39.414636 183.16667 L 66.53019 183.16667 L 66.53019 165.16667 L 48.417687 165.16667 L 48.417687 147.16667 L 102.75519 147.16667 L 102.75519 165.16667 L 84.64269 165.16667 L 84.64269 183.16667 L 111.81144 183.16667 L 138.98019 183.16667 L 138.98019 165.16667 L 120.86769 165.16667 L 120.86769 147.16667 L 175.20519 147.16667 L 175.20519 165.16667 L 157.09269 165.16667 L 157.09269 183.16667 L 184.26144 183.16667 L 211.43019 183.16667 L 211.43019 165.16667 L 193.31769 165.16667 L 193.31769 147.16667 L 247.6552 147.16667 L 247.6552 165.16667 L 229.5427 165.16667 L 229.5427 183.16667 L 256.71144 183.16667 L 283.8802 183.16667 L 283.8802 165.16667 L 265.7677 165.16667 L 265.7677 147.16667 L 320.1052 147.16667 L 320.1052 165.16667 L 301.9927 165.16667 L 301.9927 183.16667 L 329.16144 183.16667 L 356.3302 183.16667 L 356.3302 165.16667 L 338.2177 165.16667 L 338.2177 147.16667 L 392.5552 147.16667 L 392.5552 165.16667 L 374.4427 165.16667 L 374.4427 183.16667 L 401.6107 183.16667 C 401.60003 105.67407 401.556 70.31778 401.551 66.5 L 39.361437 66.5 C 39.36595 70.29902 39.405166 105.34942 39.414636 183.16667 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge: Master layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_22">
+        <line x1="40.416667" y1="67.5" x2="33.666667" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_21">
+        <line x1="220.41667" y1="67.5" x2="220.41667" y2="58.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_20">
+        <line x1="400.41667" y1="67.5" x2="407.16667" y2="60.75" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_19">
+        <line x1="89.35417" y1="378.5625" x2="96.10417" y2="371.8125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_18">
+        <line x1="351.486" y1="378.5625" x2="344.736" y2="371.8125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_17">
+        <line x1="220.41667" y1="508.5" x2="220.41667" y2="499.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_16">
+        <line x1="42.666667" y1="247.5" x2="33.666667" y2="247.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_15">
+        <line x1="407.16667" y1="247.5" x2="398.16667" y2="247.5" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_3">
+        <path d="M 39.361014 66.5 L 401.5485 66.5 C 401.5485 66.5 401.611 109 401.611 211.5 C 401.611 314 316.26745 433.66667 220.39004 500.6979 C 124.44764 433.66667 39.416687 314.5 39.416687 211.5 C 39.416687 108.5 39.361014 66.5 39.361014 66.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

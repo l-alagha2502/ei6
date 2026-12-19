@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="34 60.85403 296.5 288" width="296.5" height="288">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 34 60.85403 L 330.5 60.85403 L 330.5 348.85403 L 34 348.85403 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Cross_Swallowtailed_(1)" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Cross Swallowtailed (1)</title>
+    <g id="Cross_Swallowtailed_(1)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_30">
+        <title>g8</title>
+        <g id="Group_31">
+          <title>shape2-1</title>
+          <g id="Graphic_32">
+            <title>path15</title>
+            <path d="M 328.5 171.63934 L 328.5 171.58389 L 218.28957 171.58389 L 218.28957 63 L 217.99384 63 L 182.24692 124.90711 L 146.50616 63 L 146.20427 63 L 146.20427 171.58389 L 36 171.58389 L 36 171.63934 L 93.52654 204.85403 L 36 238.06872 L 36 238.12417 L 146.20427 238.12417 L 146.20427 346.70806 L 182.24692 284.32654 L 218.26493 346.70806 L 218.28957 238.12417 L 328.5 238.12417 L 328.5 238.06872 L 270.9673 204.85403 Z" fill="#f3f3f3"/>
+            <path d="M 328.5 171.63934 L 328.5 171.58389 L 218.28957 171.58389 L 218.28957 63 L 217.99384 63 L 182.24692 124.90711 L 146.50616 63 L 146.20427 63 L 146.20427 171.58389 L 36 171.58389 L 36 171.63934 L 93.52654 204.85403 L 36 238.06872 L 36 238.12417 L 146.20427 238.12417 L 146.20427 346.70806 L 182.24692 284.32654 L 218.26493 346.70806 L 218.28957 238.12417 L 328.5 238.12417 L 328.5 238.06872 L 270.9673 204.85403 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

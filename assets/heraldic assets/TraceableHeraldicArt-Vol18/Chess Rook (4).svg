@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="36 112.5 292.5 252" width="292.5" height="252">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 36 112.5 L 328.5 112.5 L 328.5 364.5 L 36 364.5 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Chess_Rook_(4)" fill-opacity="1" fill="none" stroke="none" stroke-dasharray="none" stroke-opacity="1">
+    <title>Chess Rook (4)</title>
+    <g id="Chess_Rook_(4)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Graphic_53">
+        <path d="M 292.29896 360 L 72.20104 360 C 72.20104 360 73.53947 206.52632 41.56579 117 C 118.30263 123.39474 182.25 204.8435 182.25 204.8435 C 182.25 204.8435 246.19737 123.39474 322.9342 117 C 290.96053 206.52632 292.29896 360 292.29896 360 Z" fill="#f3f3f3"/>
+        <path d="M 292.29896 360 L 72.20104 360 C 72.20104 360 73.53947 206.52632 41.56579 117 C 118.30263 123.39474 182.25 204.8435 182.25 204.8435 C 182.25 204.8435 246.19737 123.39474 322.9342 117 C 290.96053 206.52632 292.29896 360 292.29896 360 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

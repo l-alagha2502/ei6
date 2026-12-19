@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="38.381847 62.01563 364.21875 436.5" width="364.21875" height="436.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 38.381847 62.01563 L 402.53773 62.01563 C 402.53773 62.01563 402.6006 104.74096 402.6006 207.7844 C 402.6006 310.82785 316.7932 431.129 220.39472 498.5156 C 123.9309 431.129 38.437823 311.3305 38.437823 207.7844 C 38.437823 104.2383 38.381847 62.01563 38.381847 62.01563 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mount" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Mount</title>
+    <g id="Mount_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Graphic_5">
+        <text transform="translate(36 543)" fill="black">
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="11" xml:space="preserve">A hill. </tspan>
+          <tspan font-family="Cochin" font-size="12" fill="black" x="0" y="30" xml:space="preserve">Default orientation: issuant from base. Proper coloration: vert.</tspan>
+        </text>
+      </g>
+      <g id="Graphic_4">
+        <path d="M 96.20804 369.55683 C 129.23121 419.2397 173.50792 464.4432 220.39004 497.1979 C 267.23102 464.44975 311.55776 419.13847 344.64684 369.40357 C 343.58756 368.2864 342.51032 367.18007 341.41513 366.08487 C 274.63552 299.30493 166.36448 299.30493 99.58487 366.08487 C 98.43962 367.23012 97.314 368.38758 96.20803 369.5568 Z" fill="#f3f3f3"/>
+        <path d="M 96.20804 369.55683 C 129.23121 419.2397 173.50792 464.4432 220.39004 497.1979 C 267.23102 464.44975 311.55776 419.13847 344.64684 369.40357 C 343.58756 368.2864 342.51032 367.18007 341.41513 366.08487 C 274.63552 299.30493 166.36448 299.30493 99.58487 366.08487 C 98.43962 367.23012 97.314 368.38758 96.20803 369.5568 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      </g>
+    </g>
+    <g id="Esc____Badge_Master_layer" clip-path="url(#artboard_clip_path)">
+      <title>Master layer</title>
+      <g id="Line_22">
+        <line x1="40.416667" y1="64.125" x2="33.666667" y2="57.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".25"/>
+      </g>
+      <g id="Line_21">
+        <line x1="220.41667" y1="64.125" x2="220.41667" y2="55.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_20">
+        <line x1="400.41667" y1="64.125" x2="407.16667" y2="57.375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_19">
+        <line x1="89.35417" y1="375.1875" x2="96.10417" y2="368.4375" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_18">
+        <line x1="351.486" y1="375.1875" x2="344.736" y2="368.4375" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_17">
+        <line x1="220.41667" y1="505.125" x2="220.41667" y2="496.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_16">
+        <line x1="42.666667" y1="244.125" x2="33.666667" y2="244.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_15">
+        <line x1="407.16667" y1="244.125" x2="398.16667" y2="244.125" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Graphic_14">
+        <path d="M 39.361014 63 L 401.5485 63 C 401.5485 63 401.611 105.5 401.611 208 C 401.611 310.5 316.26745 430.16666 220.39004 497.1979 C 124.44764 430.16666 39.416687 311 39.416687 208 C 39.416687 105 39.361014 63 39.361014 63 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

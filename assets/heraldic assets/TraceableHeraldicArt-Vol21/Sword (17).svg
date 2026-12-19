@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="72 63 81 351" width="81" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 72 63 L 153 63 L 153 414 L 72 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Sword_(17)" fill-opacity="1" stroke="none" stroke-dasharray="none" stroke-opacity="1" fill="none">
+    <title>Sword (17)</title>
+    <g id="Sword_(17)_Art" clip-path="url(#artboard_clip_path)">
+      <title>Art</title>
+      <g id="Group_766">
+        <g id="Graphic_770">
+          <path d="M 112.5 315.01076 C 127.47226 336.4373 127.47226 365.14603 112.5 386.57258 C 97.52774 365.14603 97.52774 336.4373 112.5 315.01076 Z" fill="#e1e1e1"/>
+          <path d="M 112.5 315.01076 C 127.47226 336.4373 127.47226 365.14603 112.5 386.57258 C 97.52774 365.14603 97.52774 336.4373 112.5 315.01076 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_769">
+          <circle cx="112.5" cy="395.70833" r="16.0416922996762" fill="#e1e1e1"/>
+          <circle cx="112.5" cy="395.70833" r="16.0416922996762" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_768">
+          <path d="M 77 321.91667 L 148 321.91667 C 149.65685 321.91667 151 320.57352 151 318.91667 L 151 312.08333 C 151 310.42648 149.65685 309.08333 148 309.08333 L 77 309.08333 C 75.34315 309.08333 74 310.42648 74 312.08333 L 74 318.91667 C 74 320.57352 75.34315 321.91667 77 321.91667 Z" fill="#e1e1e1"/>
+          <path d="M 77 321.91667 L 148 321.91667 C 149.65685 321.91667 151 320.57352 151 318.91667 L 151 312.08333 C 151 310.42648 149.65685 309.08333 148 309.08333 L 77 309.08333 C 75.34315 309.08333 74 310.42648 74 312.08333 L 74 318.91667 C 74 320.57352 75.34315 321.91667 77 321.91667 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Graphic_767">
+          <path d="M 101.27083 309.08333 C 101.27083 309.08333 109.69271 71.66667 112.5 65.25 C 115.30729 71.66667 123.72917 309.08333 123.72917 309.08333 Z" fill="#f3f3f3"/>
+          <path d="M 101.27083 309.08333 C 101.27083 309.08333 109.69271 71.66667 112.5 65.25 C 115.30729 71.66667 123.72917 309.08333 123.72917 309.08333 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

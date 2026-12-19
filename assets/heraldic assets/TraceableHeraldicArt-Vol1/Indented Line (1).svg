@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="315 69 42 432" width="42" height="432">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 315 69 L 357 69 L 357 501 L 315 501 Z"/>
+    </clipPath>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.11.5 
+    <dc:date>2021-03-20 06:28:53 +0000</dc:date>
+  </metadata>
+  <g id="Indented_Line_(1)" stroke-dasharray="none" stroke="none" fill-opacity="1" stroke-opacity="1" fill="none">
+    <title>Indented Line (1)</title>
+    <g id="Indented_Line_(1): Layer 2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_320">
+        <g id="Graphic_322"/>
+        <g id="Line_321">
+          <path d="M 318.44366 142.85918 C 318.44366 142.85918 353.87325 107.42959 353.87325 107.42959 C 353.87325 107.42959 318.44366 72 318.44366 72" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_317">
+        <g id="Graphic_319"/>
+        <g id="Line_318">
+          <path d="M 318.44366 213.71836 C 318.44366 213.71836 353.87325 178.28877 353.87325 178.28877 C 353.87325 178.28877 318.44366 142.85918 318.44366 142.85918" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_314">
+        <g id="Graphic_316"/>
+        <g id="Line_315">
+          <path d="M 318.44366 284.57754 C 318.44366 284.57754 353.87325 249.14795 353.87325 249.14795 C 353.87325 249.14795 318.44366 213.71836 318.44366 213.71836" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_311">
+        <g id="Graphic_313"/>
+        <g id="Line_312">
+          <path d="M 318.44366 355.4367 C 318.44366 355.4367 353.87325 320.00713 353.87325 320.00713 C 353.87325 320.00713 318.44366 284.57754 318.44366 284.57754" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_308">
+        <g id="Graphic_310"/>
+        <g id="Line_309">
+          <path d="M 318.44366 426.2959 C 318.44366 426.2959 353.87325 390.8663 353.87325 390.8663 C 353.87325 390.8663 318.44366 355.4367 318.44366 355.4367" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="Group_305">
+        <g id="Graphic_307"/>
+        <g id="Line_306">
+          <path d="M 318.44366 497.1551 C 318.44366 497.1551 353.87325 461.7255 353.87325 461.7255 C 353.87325 461.7255 318.44366 426.2959 318.44366 426.2959" stroke="black" stroke-linecap="square" stroke-linejoin="round" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

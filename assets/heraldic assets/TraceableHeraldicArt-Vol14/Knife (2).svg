@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="67.5 63 90 351" width="90" height="351">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 67.5 63 L 157.5 63 L 157.5 414 L 67.5 414 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Knife_(2)" stroke="none" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" fill="none">
+    <title>Knife (2)</title>
+    <g id="Knife_(2)_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Group_115">
+        <g id="Graphic_120">
+          <path d="M 138.65315 409.5 L 152.81267 409.5 L 152.81267 267 L 129.34335 252.75 L 152.81267 252.75 L 152.81267 74.625 L 138.65315 67.5 C 138.65315 67.5 65.57666 188.625 72.65642 245.625 C 79.73617 302.625 110.33412 324 110.33412 324 L 129.95097 314.64495 L 130.06394 386.26663 L 117.41388 386.26663 L 117.18767 397.92188 C 117.18767 397.92188 123.62991 397.4057 130.06394 402.375 C 136.49798 407.3443 138.65315 409.5 138.65315 409.5 Z" fill="#f3f3f3"/>
+          <path d="M 138.65315 409.5 L 152.81267 409.5 L 152.81267 267 L 129.34335 252.75 L 152.81267 252.75 L 152.81267 74.625 L 138.65315 67.5 C 138.65315 67.5 65.57666 188.625 72.65642 245.625 C 79.73617 302.625 110.33412 324 110.33412 324 L 129.95097 314.64495 L 130.06394 386.26663 L 117.41388 386.26663 L 117.18767 397.92188 C 117.18767 397.92188 123.62991 397.4057 130.06394 402.375 C 136.49798 407.3443 138.65315 409.5 138.65315 409.5 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_119">
+          <path d="M 129.93486 317.4412 L 129.93486 311.32285 L 107.96299 322.0041" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_118">
+          <path d="M 119.49982 397.9389 L 119.65444 388.86686 L 130.02933 388.7208 L 130.0423 386.3357" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_117">
+          <path d="M 152.66002 250.04458 L 125.63239 250.04458 L 129.6162 252.706" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <g id="Line_116">
+          <line x1="117.47923" y1="386.34375" x2="119.65444" y2="388.86686" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

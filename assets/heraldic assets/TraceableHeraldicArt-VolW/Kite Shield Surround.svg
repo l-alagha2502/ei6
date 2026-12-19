@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="180.375 161.75 251.25 450.5" width="251.25" height="450.5">
+  <defs>
+    <clipPath id="artboard_clip_path">
+      <path d="M 180.375 161.75 L 431.625 161.75 L 431.625 612.25 L 180.375 612.25 Z"/>
+    </clipPath>
+  </defs>
+  <g id="Kite_Shield" stroke="none" fill="none" fill-opacity="1" stroke-opacity="1" stroke-dasharray="none">
+    <title>Kite Shield</title>
+    <g id="Kite_Shield_Layer_2" clip-path="url(#artboard_clip_path)">
+      <title>Layer 2</title>
+      <g id="Line_8">
+        <line x1="306" y1="612" x2="306" y2="603" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_19">
+        <line x1="306" y1="612" x2="306" y2="162" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Line_17">
+        <line x1="180.625" y1="362.29122" x2="431.375" y2="362.29122" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+      </g>
+      <g id="Group_20">
+        <g id="Line_18">
+          <line x1="391.3476" y1="497" x2="204.5976" y2="202.25" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+        <g id="Line_16">
+          <line x1="220.6524" y1="497" x2="407.4024" y2="202.25" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width=".5"/>
+        </g>
+      </g>
+    </g>
+    <g id="Kite_Shield_Layer_1" clip-path="url(#artboard_clip_path)">
+      <title>Layer 1</title>
+      <g id="Graphic_5">
+        <path d="M 306.08734 171 C 243.08734 171 188.94865 203.5 188.94865 306 C 188.94865 408.5 244.11008 537.16667 306.08003 604.1979 C 368.09198 537.16667 423.05135 409 423.05135 306 C 423.05135 203 369.08734 171 306.08734 171 Z" fill="white"/>
+        <path d="M 306.08734 171 C 243.08734 171 188.94865 203.5 188.94865 306 C 188.94865 408.5 244.11008 537.16667 306.08003 604.1979 C 368.09198 537.16667 423.05135 409 423.05135 306 C 423.05135 203 369.08734 171 306.08734 171 Z" stroke="black" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>
