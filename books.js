@@ -271,4 +271,204 @@ window.BOOKS = [
     shortBio: "Set in California's Salinas Valley, the novel traces two families in a sweeping retelling of Cain and Abel centered on moral choice.",
     bio: " Set primarily in California's Salinas Valley from the Civil War through World War I, the novel intertwines the fortunes of two families\u2014the Hamiltons (loosely drawn from Steinbeck's own maternal ancestry) and the Trasks\u2014in a sweeping retelling of the Genesis story of Cain and Abel. At its center is Adam Trask, his manipulative, emotionally absent wife Cathy Ames, and their twin sons, Cal and Aron, whose rivalry plays out under the moral guidance of the family's Chinese-American servant, Lee. Through its famous philosophical debate over the Hebrew word timshel (\"thou mayest\"), Steinbeck argues against rigid determinism, framing human choice and moral agency as an ongoing struggle rather than an inherited fate. Steinbeck regarded it as his most ambitious work, and it became an immediate bestseller upon release."
   }
+  {
+    id: "beloved-toni-morrison",
+    title: "Beloved",
+    author: "Toni Morrison",
+    genres: ["Horror & Dark", "History & Society"],
+    cover: "assets/covers/beloved-by-toni-morrison.jpg",
+    pdf: "https://ieas-szeged.hu/downtherabbithole/wp-content/uploads/2020/02/Toni-Morrison.-Beloved.pdf",
+    shortBio: "Inspired by the 1856 Margaret Garner case, Sethe confronts slavery's trauma and a vengeful ghost in post-Civil War Ohio.",
+    bio: "Inspired by the real-life 1856 case of Margaret Garner, the novel is set in post-Civil War Ohio around 124 Bluestone Road, a house haunted by the vengeful spirit of a baby. Its protagonist, Sethe, escaped slavery on the Kentucky plantation Sweet Home and committed an act of desperate infanticide rather than allow her children to be returned to bondage. The arrival of Paul D, a fellow Sweet Home survivor, and a mysterious young woman calling herself Beloved forces Sethe and her daughter Denver to confront repressed memory, communal trauma, and the cost of survival. Morrison structures the book like a polyphonic elegy—shifting perspectives, fragmenting chronology, and culminating in a four-voice stream-of-consciousness section—before ending on a hauntingly contested reclamation of name and story."
+  },
+  {
+    id: "invisible-man-ralph-ellison",
+    title: "Invisible Man",
+    author: "Ralph Ellison",
+    genres: ["General Fiction", "History & Society"],
+    cover: "assets/covers/invisible-man-by-ralph-ellison.jpg",
+    pdf: "https://mseffie.com/assignments/invisible_man/Invisible%20Man%20-%20Full%20Text.pdf",
+    shortBio: "From a cellar wired with 1,369 lightbulbs, an unnamed narrator dissects American identity, ideology, and social invisibility.",
+    bio: "Framed by a prologue and epilogue spoken from an underground cellar wired with 1,369 lightbulbs, the novel follows an unnamed Black narrator whose journey moves from a Southern all-Black college to Harlem in New York City. Expelled after a disastrous tour with a wealthy white trustee, he enters the city's labor and political currents—taking a job at a paint factory and later becoming a fiery orator for a radical organization called the Brotherhood. Across surreal encounters, betrayals, and riots, the narrator realizes that institutions, ideologies, and crowds alike refuse to see him as a complex individual—treating him as a symbol, a scapegoat, or a pawn. Retreating underground to write his memoir, he uses jazz-inflected irony, folklore, and symbolism (such as Sambo banks, liberty paint, and his grandfather's deathbed riddle) to dissect American identity and social invisibility."
+  },
+  {
+    id: "the-sound-and-the-fury-william-faulkner",
+    title: "The Sound and the Fury",
+    author: "William Faulkner",
+    genres: ["General Fiction", "History & Society"],
+    cover: "assets/covers/the-sound-and-the-fury-by-william-faulkner.jpg",
+    pdf: "https://antilogicalism.com/wp-content/uploads/2018/04/sound-and-fury.pdf",
+    shortBio: "Four non-chronological perspectives trace the collapse of the Compson family in Jefferson, Mississippi.",
+    bio: "Set in Jefferson, Mississippi—the fictional county seat of Faulkner's Yoknapatawpha County—the novel chronicles the slow collapse of the aristocratic Compson family across four non-chronological sections, each anchored to a specific date between 1928 and 1910: 1. April 7, 1928 (Benjy): A fragmented, sensory stream-of-consciousness monologue from the intellectually disabled youngest brother. 2. June 2, 1910 (Quentin): An obsessive, time-haunted meditation by the eldest son at Harvard on the eve of his suicide. 3. April 6, 1928 (Jason): A bitter, first-person diatribe by the cynical middle brother managing the household's remains. 4. April 8, 1928 (Compson / Dilsey): A third-person reckoning centered on Dilsey, the steadfast Black housekeeper holding the household together. At the emotional core of all four perspectives is Caddy Compson, whose sexuality, marriage, and eventual exile fracture her brothers' illusions of Southern honor and lineage. Faulkner later added an \"Appendix\" (1946) to clarify the family's timeline and fates."
+  },
+  {
+    id: "the-stranger-albert-camus",
+    title: "The Stranger",
+    author: "Albert Camus",
+    genres: ["General Fiction", "Horror & Dark"],
+    cover: "assets/covers/the-stranger-by-albert-camus.jpg",
+    pdf: "https://www.macobo.com/essays/epdf/CAMUS,%20Albert%20-%20The%20Stranger.pdf",
+    shortBio: "A detached clerk in Algiers confronts absurdity and social judgment after a sun-blinded killing.",
+    bio: "Set in French-ruled Algiers, the novel follows Meursault, a detached clerk whose flat, matter-of-fact prose registers sensory details—heat, glare, cigarette smoke, tides—without feigning conventional grief or moral enthusiasm. It opens with \"Maman died today\" and moves through a casual affair with Marie Cardona, an entanglement with his neighbor Raymond Sintès, and an impulsive, sun-blinded killing of an unnamed Arab man on a beach. In Part II, the murder trial shifts away from forensic motive toward Meursault's refusal to perform sorrow at his mother's funeral or profess faith before the prison chaplain. Camus pairs the work with his essay The Myth of Sisyphus (1942) as a cornerstone of absurdist literature: confronting a silent, indifferent universe without illusion or fabricated meaning."
+  },
+  {
+    id: "the-metamorphosis-franz-kafka",
+    title: "The Metamorphosis",
+    author: "Franz Kafka",
+    genres: ["Horror & Dark", "General Fiction"],
+    cover: "assets/covers/the-metamorphosis-by-franz-kafka.jpg",
+    pdf: "https://www.planetebook.com/free-ebooks/the-metamorphosis.pdf",
+    shortBio: "Gregor Samsa wakes transformed into monstrous vermin, exposing alienation and commodified labor inside his family.",
+    bio: "Opening with one of world literature's most famous premises, the novella follows Gregor Samsa, a traveling salesman who wakes up one morning transformed into a monstrous insect-like vermin (ungeheures Ungeziefer). Rather than dwelling on supernatural mechanics, Kafka treats the transformation with clinical, bureaucratic dread: Gregor worries first about missed trains, late paychecks, and his employer's disapproval. Confined to his bedroom as his family's finances unravel, Gregor shifts from indispensable breadwinner to an economic burden and source of shame. His younger sister Grete initially cares for him before turning against him, culminating in a stark domestic reckoning that exposes alienation, commodified labor, and guilt inside the modern family."
+  },
+  {
+    id: "the-trial-franz-kafka",
+    title: "The Trial",
+    author: "Franz Kafka",
+    genres: ["Horror & Dark", "Mystery & Thriller"],
+    cover: "assets/covers/the-trial-by-franz-kafka.jpg",
+    pdf: "https://www.planetebook.com/free-ebooks/the-trial.pdf",
+    shortBio: "Josef K. navigates an opaque, bureaucratic arrest without ever learning the charge against him.",
+    bio: "On his thirtieth birthday, Josef K., a chief clerk at a bank, is arrested by two unidentified agents for a charge that is never disclosed. Allowed to continue his normal work and life while his case proceeds in secret, K. tries to navigate a labyrinthine, disorienting legal apparatus housed in squalid attics, back-alley offices, and dim corridors. Every ally—from his uncle and a hired lawyer to an erratic court painter and a priest in a cathedral—reveals how little anyone actually understands the court's authority. Rather than resolving into a conventional verdict, the novel builds toward an inescapable, ritualized execution that turns bureaucratic procedure into existential dread."
+  },
+  {
+    id: "lolita-vladimir-nabokov",
+    title: "Lolita",
+    author: "Vladimir Nabokov",
+    genres: ["Dark R. & Romance", "Mystery & Thriller"],
+    cover: "assets/covers/lolita-by-vladimir-nabokov.jpg",
+    pdf: "https://mrbeland.weebly.com/uploads/3/0/5/5/30558007/lolita.pdf",
+    shortBio: "An unreliable prison memoir dissecting obsession, artifice, and moral culpability across America.",
+    bio: "Framed as a prison memoir written by Humbert Humbert, a European literature scholar awaiting trial, the novel recounts his obsession with and abuse of twelve-year-old Dolores Haze (whom he calls \"Lolita\"). After lodging in the small New England town of Ramsdale, Humbert marries Dolores's widowed mother, Charlotte Haze, solely to gain access to the girl—and after Charlotte's sudden death, takes Dolores on a cross-country motel road trip across the United States. Nabokov's prose is famously ornate, allusive, and unreliable: Humbert deploys lyricism, wordplay, and pseudo-romantic rationalization to mask predatory coercion, while subtle textual clues expose Dolores's real suffering and agency. The book's final movement pivots from flight to a reckoning with the playwright Clare Quilty, sharpening the novel's enduring study of artifice, self-deception, and moral culpability."
+  },
+  {
+    id: "middlemarch-george-eliot",
+    title: "Middlemarch",
+    author: "George Eliot",
+    genres: ["General Fiction", "History & Society"],
+    cover: "assets/covers/middlemarch-by-george-eliot.jpg",
+    pdf: "https://www.planetebook.com/free-ebooks/middlemarch.pdf",
+    shortBio: "Interlocking provincial lives examine marriage, reform, ambition, and moral compromise before 1832.",
+    bio: "Set in a fictional provincial English town just before the Reform Act of 1832, the novel weaves together multiple interconnected plotlines to examine marriage, vocation, reform, and moral compromise. At its center is Dorothea Brooke, an idealistic young woman whose desire for higher purpose leads her into a suffocating marriage with the pedantic scholar Edward Casaubon, before her path crosses that of Casaubon's bohemian cousin, Will Ladislaw. Running alongside Dorothea's story is the tragic arc of Dr. Tertius Lydgate, an ambitious physician whose plans to modernize local medicine and build a fever hospital collide with town politics, debt, and his volatile marriage to Rosamond Vincy. Secondary threads—including Fred Vincy and Mary Garth, as well as the banker Nicholas Bulstrode—expand Eliot's portrait of how private choices reverberate through a web of social interdependence."
+  },
+  {
+    id: "madame-bovary-gustave-flaubert",
+    title: "Madame Bovary",
+    author: "Gustave Flaubert",
+    genres: ["Dark R. & Romance", "General Fiction"],
+    cover: "assets/covers/madame-bovary-by-gustave-flaubert.jpg",
+    pdf: "https://www.planetebook.com/free-ebooks/madame-bovary.pdf",
+    shortBio: "Romantic illusions and mounting debt pull Emma Bovary past the limits of bourgeois Normandy life.",
+    bio: "Set in provincial Normandy, the novel follows Emma Bovary, a doctor's wife whose romantic fantasies—fed by sentimental novels and provincial boredom—collide with the limits of bourgeois marriage and small-town life. Married to the devoted, unimaginative Charles Bovary, Emma seeks escape through two affairs (first with Rodolphe Boulanger, then with Léon Dupuis) and escalating luxury credit from the usurer Lheureux. Its 1857 serialization triggered a high-profile French obscenity prosecution—Flaubert was acquitted, turning the trial into a landmark for literary realism—and cemented his le mot juste craft, especially his pioneering use of free indirect discourse."
+  },
+  {
+    id: "the-portrait-of-a-lady-henry-james",
+    title: "The Portrait of a Lady",
+    author: "Henry James",
+    genres: ["General Fiction", "Dark R. & Romance"],
+    cover: "assets/covers/the-portrait-of-a-lady-by-henry-james.jpg",
+    pdf: "https://www.planetebook.com/free-ebooks/the-portrait-of-a-lady.pdf",
+    shortBio: "Isabel Archer inherits wealth in Europe and faces manipulation, loyalty, and a moral reckoning.",
+    bio: "The novel follows Isabel Archer, a spirited, independent young American woman who travels to Europe to experience life on her own terms. After turning down marriage proposals from both an American businessman (Caspar Goodwood) and an English aristocrat (Lord Warburton), she inherits a substantial fortune engineered by her sickly, sympathetic cousin Ralph Touchett. Wealth—meant to grant Isabel total freedom—instead makes her a target for social manipulation. She marries Gilbert Osmond, a cold, aestheticized expatriate collector whose apparent refinement conceals cruelty and vanity, and gradually uncovers his history with Madame Merle, forcing Isabel into a wrenching moral reckoning between loyalty, conscience, and escape."
+  },
+  {
+    id: "heart-of-darkness-joseph-conrad",
+    title: "Heart of Darkness",
+    author: "Joseph Conrad",
+    genres: ["Action & Adventure", "Horror & Dark"],
+    cover: "assets/covers/heart-of-darkness-by-joseph-conrad.jpg",
+    pdf: "https://www.planetebook.com/free-ebooks/heart-of-darkness.pdf",
+    shortBio: "A river voyage into the Congo Free State exposes colonial brutality and the unraveling of Kurtz.",
+    bio: "Framed as a shipboard narrative aboard the Nellie on the Thames, the story centers on Charles Marlow, an English sailor who takes command of a river steamboat for a Belgian trading company operating in the Congo Free State. As Marlow travels upriver from the coastal stations into the interior, Conrad exposes the gap between European \"civilizing\" rhetoric and the reality of forced labor, administrative cruelty, and extractive violence. Marlow's journey focuses on Kurtz, an ivory agent once celebrated as a genius of trade and eloquence who has become an erratic, godlike tyrant deep in the jungle. By the time Marlow reaches him and returns to Europe to face Kurtz's \"Intended,\" the novella turns inward—questioning empire, moral restraint, and the fragility of human sanity."
+  },
+  {
+    id: "brave-new-world-aldous-huxley",
+    title: "Brave New World",
+    author: "Aldous Huxley",
+    genres: ["Fantasy & Sci-Fi", "History & Society"],
+    cover: "assets/covers/brave-new-world-by-aldous-huxley.jpg",
+    pdf: "https://dn790000.ca.archive.org/0/items/BraveNewWorld-and-BraveNewWorldRevisited/Brave-New-World_-_Aldous-Huxley.pdf",
+    shortBio: "Genetic engineering and manufactured pleasure pacify a future society until an outsider questions the cost.",
+    bio: "Far in the future, the World Controllers have created the ideal society. Through clever use of genetic engineering, brainwashing and recreational sex and drugs all its members are happy consumers. Bernard Marx seems alone harbouring an ill-defined longing to break free. A visit to one of the few remaining Savage Reservations where the old, imperfect life still continues, may be the cure for his distress..."
+  },
+  {
+    id: "fahrenheit-451-ray-bradbury",
+    title: "Fahrenheit 451",
+    author: "Ray Bradbury",
+    genres: ["Fantasy & Sci-Fi", "Mystery & Thriller"],
+    cover: "assets/covers/fahrenheit-451-by-ray-bradbury.jpg",
+    pdf: "https://dn790000.ca.archive.org/0/items/fahrenheit451_202004/Fahrenheit%20451.pdf",
+    shortBio: "A fireman tasked with burning books turns toward resistance in a numbed, screen-saturated future.",
+    bio: "Follows Guy Montag, a fireman who burns books without questioning the destruction his work causes, returning each day to a bland life and his wife, Mildred, who spends her days with her television \"family.\" Meeting an eccentric young neighbor, Clarisse, challenges his assumptions and leads him toward resistance in a dystopian future."
+  },
+  {
+    id: "the-fellowship-of-the-ring-jrr-tolkien",
+    title: "The Fellowship of The Ring",
+    author: "J.R.R. Tolkien",
+    genres: ["Fantasy & Sci-Fi", "Action & Adventure"],
+    cover: "assets/covers/the-fellowship-of-the-ring-by-jrr-tolkien.jpg",
+    pdf: "https://ia803107.us.archive.org/35/items/j-r-r-tolkien-lord-of-the-rings-01-the-fellowship-of-the-ring-retail-pdf/j-r-r-tolkien-lord-of-the-rings-01-the-fellowship-of-the-ring-retail-pdf.pdf",
+    shortBio: "Frodo sets out across Middle-earth to carry the One Ring toward its destruction.",
+    bio: "Begin your journey through Middle-earth... The inspiration for the original series on Prime Video, The Lord of the Rings: The Rings of Power. The Fellowship of the Ring is the first part of J.R.R. Tolkien's epic adventure The Lord of the Rings... Frodo must leave his home and make a perilous journey across Middle-earth to the Cracks of Doom, there to destroy the Ring and foil the Dark Lord in his evil purpose."
+  },
+  {
+    id: "dune-frank-herbert",
+    title: "Dune",
+    author: "Frank Herbert",
+    genres: ["Fantasy & Sci-Fi", "Action & Adventure"],
+    cover: "assets/covers/dune-by-frank-herbert.jpg",
+    pdf: "https://www.hetako.ee/kamp/ulme/Frank%20Herbert%20-%20Dune%201%20-%20Dune.pdf",
+    shortBio: "Paul Atreides navigates betrayal, desert survival, and prophecy on Arrakis.",
+    bio: "Frames Dune as the opening novel of the Dune saga and one of science fiction's defining epics, set on the desert world Arrakis—the sole source of the spice melange required for interstellar navigation—as young Paul Atreides navigates political betrayal, ecological survival, and messianic prophecy among the Fremen."
+  },
+  {
+    id: "foundation-isaac-asimov",
+    title: "Foundation",
+    author: "Isaac Asimov",
+    genres: ["Fantasy & Sci-Fi", "History & Society"],
+    cover: "assets/covers/foundation-by-isaac-asimov.jpg",
+    pdf: "https://s3.us-west-1.wasabisys.com/luminist/EB/A/Asimov%20-%20Foundation.pdf",
+    shortBio: "A dying Galactic Empire sparks an effort to preserve knowledge across centuries of decline.",
+    bio: "The first novel in Isaac Asimov's classic science-fiction masterpiece, the Foundation series. THE EPIC SAGA THAT INSPIRED THE APPLE TV+ SERIES FOUNDATION... For twelve thousand years the Galactic Empire has ruled supreme. Now it is dying... In Foundation, Asimov has written a timely and timeless novel of the best—and worst—that lies in humanity, and the power of even a few courageous souls to shine a light in a universe of darkness."
+  },
+  {
+    id: "enders-game-orson-scott-card",
+    title: "Ender's Game",
+    author: "Orson Scott Card",
+    genres: ["Fantasy & Sci-Fi", "Action & Adventure"],
+    cover: "assets/covers/enders-game-by-orson-scott-card.jpg",
+    pdf: "https://resources.finalsite.net/images/v1563819368/rcsdms/zubpw0ly7e6g3rm1n3fk/EndersGame.pdf",
+    shortBio: "Gifted children train through escalating zero-gravity simulations for an interstellar war.",
+    bio: "Frames Ender's Game as the opening volume of the Ender Saga and a New York Times bestseller about young Andrew \"Ender\" Wiggin's recruitment into Earth's interstellar war against an alien threat, where gifted children train through escalating simulations and zero-gravity war games."
+  },
+  {
+    id: "neuromancer-william-gibson",
+    title: "Neuromancer",
+    author: "William Gibson",
+    genres: ["Fantasy & Sci-Fi", "Tech & Business"],
+    cover: "assets/covers/neuromancer-by-william-gibson.jpg",
+    pdf: "https://dn720006.ca.archive.org/0/items/neuromancer_202209/neuromancer.pdf",
+    shortBio: "Foundational cyberpunk fiction exploring cyberspace, AI, and high-tech alienation.",
+    bio: "Neuromancer was the first fully-realized glimpse of humankind's digital future—a shocking vision that has challenged our assumptions about technology and ourselves, reinvented the way we speak and think, and forever altered the landscape of our imaginations."
+  },
+  {
+    id: "the-handmaids-tale-margaret-atwood",
+    title: "The Handmaid's Tale",
+    author: "Margaret Atwood",
+    genres: ["Fantasy & Sci-Fi", "History & Society"],
+    cover: "assets/covers/the-handmaids-tale-by-margaret-atwood.jpg",
+    pdf: "https://dn790000.ca.archive.org/0/items/the-handmaids-tale_pdf/the-handmaids-tale_ForLibrary.pdf",
+    shortBio: "In totalitarian Gilead, Offred clings to memory and survival under rigid state control.",
+    bio: "In Margaret Atwood's dystopian future, environmental disasters and declining birthrates have led to a Second American Civil War. The result is the rise of the Republic of Gilead, a totalitarian regime that enforces rigid social roles and enslaves the few remaining fertile women. Offred is one of these, a Handmaid bound to produce children for one of Gilead's commanders. Deprived of her husband, her child, her freedom, and even her own name, Offred clings to her memories and her will to survive. At once a scathing satire, an ominous warning, and a tour de force of narrative suspense, The Handmaid's Tale is a modern classic."
+  },
+  {
+    id: "catch-22-joseph-heller",
+    title: "Catch 22",
+    author: "Joseph Heller",
+    genres: ["General Fiction", "History & Society"],
+    cover: "assets/covers/catch-22-by-joseph-heller.jpg",
+    pdf: "https://dn721603.ca.archive.org/0/items/RichardBach2024/Joseph%20Heller/Catch-22%20.pdf",
+    shortBio: "Satirical wartime absurdity exposes bureaucratic traps and survival logic.",
+    bio: "Highlights the book's reputation as \"the greatest satirical work in the English language\" (attributed to the Observer) and notes that Heller spent eight years completing it before its 1961 debut, with editions featuring an introduction by Howard Jacobson."
+  }
 ];
